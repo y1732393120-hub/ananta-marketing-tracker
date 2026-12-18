@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -53,6 +53,98 @@
     }
   ],
   "items": [
+    {
+      "id": "ananta-action-2026-12-19-07",
+      "date": "2026-12-19",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "YouTube 创作者（频道名未显示）",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Ananta Is Everything GTA 6 PC Players Wanted... (Here's the Catch)",
+      "summary": "视频将《无限大》与 GTA 6 对比，强调其 PC/PS5/移动端同步免费上线、1700 万预注册与 12 月 7 日新预告，同时指出战斗、城市、付费与完成度仍待验证。💡 策略拆解：借 GTA 6 话题做对比型内容，吸引 PC 开放世界玩家关注并制造“免费替代”讨论。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=-hS_Jj9gQZw"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-19-06",
+      "date": "2026-12-19",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "YouTube 创作者（频道名未显示）",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Ananta – The Upcoming Open-World Game! (Jan 15, 2027)",
+      "summary": "视频以时间轴形式梳理《无限大》2027 年 1 月 15 日上线、PS5/PC/iOS/Android 平台、新启与凌云双城、驾驶/摆荡/功夫战斗及“无角色抽卡”等核心卖点。💡 策略拆解：面向信息型玩家的清单式内容，强化“无抽卡+免费”差异化认知。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=mBjKV-jODPo"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-19-05",
+      "date": "2026-12-19",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "YouTube 创作者（频道名未显示）",
+      "views": "",
+      "is_sponsored": true,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA - New Gameplay Details, 100+ NPC Stories & Launch Rewards!",
+      "summary": "该视频为《无限大》官方赞助内容，汇总开发者采访、中文/日文玩法信息、角色养成、开放世界活动、PC 配置与预注册奖励，并明确标注“This video is sponsored by ANANTA”。💡 策略拆解：以深度信息整合型商单覆盖硬核调研用户，强化上线前信息密度与预注册转化。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=pRKePb5Ly_I"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-19-04",
+      "date": "2026-12-19",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "YouTube 创作者（频道名未显示）",
+      "views": "",
+      "is_sponsored": true,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "I Can't Believe What I Just Saw in the ANANTA Trailer!",
+      "summary": "该视频为《无限大》官方赞助的预告片 Reaction，拆解城市探索、功夫战斗、摆荡与角色专属玩法，并明确标注“ANANTA for sponsoring this video”。💡 策略拆解：以 Reaction 形式做付费商单，借情绪化标题与“什么都能做”卖点触达开放世界泛用户。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=7RTDykzCXIw"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
     {
       "id": "ananta-action-2026-12-18-12",
       "date": "2026-12-18",
@@ -296,6 +388,75 @@
           "url": "https://www.youtube.com/shorts/ZV2_SxJYVTQ"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-19-12",
+      "date": "2026-12-13",
+      "end_date": "",
+      "region": "overseas",
+      "type": "community",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "X"
+      ],
+      "title": "Red 在 X 转发《无限大》预注册链接",
+      "summary": "用户 Red 在 X 发布《无限大》预注册链接，卡片显示官网“Urban Open World RPG，2027 年 1 月 15 日全球上线”信息。💡 策略拆解：KOC/普通用户自发转发预注册链接，属于低成本社交裂变触点。",
+      "sources": [
+        {
+          "name": "X",
+          "url": "https://x.com/redsolus/status/2132056383357165709"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "社区活动"
+    },
+    {
+      "id": "ananta-action-2026-12-19-09",
+      "date": "2026-12-13",
+      "end_date": "",
+      "region": "overseas",
+      "type": "community",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Facebook"
+      ],
+      "title": "GameHero 发布《无限大》3000 万预注册与“动漫版 GTA”社区帖",
+      "summary": "GameHero 在 Facebook 发帖称《无限大》预注册超 3000 万，强调双城灵感来自上海/东京/杭州、角色不锁抽卡、8 分钟实机预告 YouTube 播放超 500 万，并引导 2027 年 1 月 15 日免费上线。💡 策略拆解：借高热度社区页放大预注册里程碑与“无抽卡”卖点，触达 GTA/开放世界泛用户。",
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/TopWarzoneMoments/posts/over-30-million-players-have-already-pre-registered-for-ananta-an-upcoming-free-/1868096948217330"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "社区活动"
+    },
+    {
+      "id": "ananta-action-2026-12-19-03",
+      "date": "2026-12-13",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "Kratos1 (1.76K订阅)",
+      "views": "184",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA The Next GTA Style Open World Game Coming to Mobile!",
+      "summary": "Kratos1 发布视频将《无限大》定位为“动漫版 GTA 风格开放世界手游”，强调 2027 年 1 月 15 日全球上线与免费游玩。💡 策略拆解：借 GTA 类比降低认知门槛，面向移动端泛用户做预注册转化。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=UplbSRnASSI"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
     },
     {
       "id": "ananta-action-2026-12-18-05",
