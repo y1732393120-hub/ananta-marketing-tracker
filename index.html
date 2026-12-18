@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>《无限大（ANANTA）》全球市场动作追踪看板</title>
+  <title>《无限大（ANANTA）》全球市场动作与网红社区追踪看板</title>
   <style>
     :root {
       --bg: #f1f5f9;
@@ -13,7 +13,6 @@
       --border: #e2e8f0;
       --accent: #1d4ed8;
       --accent-soft: #dbeafe;
-      --cyan: #0891b2;
       --emerald: #059669;
       --emerald-soft: #d1fae5;
       --amber: #d97706;
@@ -37,13 +36,13 @@
 
     .container { max-width: 1280px; margin: 0 auto; }
 
-    /* Hero Header */
+    /* Hero */
     .hero {
       background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0e7490 100%);
       color: #fff;
       border-radius: 18px;
-      padding: 26px 28px;
-      margin-bottom: 18px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -59,61 +58,95 @@
       padding: 3px 10px;
       border-radius: 999px;
       margin-bottom: 8px;
-      letter-spacing: 0.4px;
     }
 
-    .hero h1 {
-      font-size: 26px;
-      font-weight: 800;
-      letter-spacing: -0.3px;
-    }
-
-    .hero-sub {
-      font-size: 13px;
-      color: rgba(255, 255, 255, 0.8);
-      margin-top: 6px;
-    }
+    .hero h1 { font-size: 25px; font-weight: 800; letter-spacing: -0.3px; }
+    .hero-sub { font-size: 13px; color: rgba(255, 255, 255, 0.82); margin-top: 6px; }
 
     .countdown-box {
       background: rgba(255, 255, 255, 0.14);
       border: 1px solid rgba(255, 255, 255, 0.25);
       border-radius: 14px;
-      padding: 14px 22px;
+      padding: 12px 22px;
       text-align: center;
-      min-width: 190px;
+      min-width: 180px;
     }
 
-    .countdown-label { font-size: 12px; color: rgba(255, 255, 255, 0.85); }
-    .countdown-num { font-size: 30px; font-weight: 800; line-height: 1.2; margin: 2px 0; }
+    .countdown-label { font-size: 12px; color: rgba(255, 255, 255, 0.86); }
+    .countdown-num { font-size: 28px; font-weight: 800; line-height: 1.25; }
     .countdown-date { font-size: 11px; color: rgba(255, 255, 255, 0.78); }
 
     /* KPI Grid */
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 12px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .kpi-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 14px 18px;
+      padding: 13px 16px;
     }
 
     .kpi-title { font-size: 12px; color: var(--muted); }
-    .kpi-val { font-size: 24px; font-weight: 800; margin-top: 2px; color: var(--ink); }
+    .kpi-val { font-size: 23px; font-weight: 800; margin-top: 2px; color: var(--ink); }
     .kpi-val.accent { color: var(--accent); }
+    .kpi-val.rose { color: var(--rose); }
     .kpi-val.emerald { color: var(--emerald); }
+
+    /* Community Channels Strip */
+    .channels-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      margin-bottom: 16px;
+    }
+
+    .channels-head {
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .channels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 10px;
+    }
+
+    .ch-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      transition: all 0.15s;
+    }
+
+    .ch-card:hover {
+      border-color: var(--accent);
+      background: #eff6ff;
+    }
+
+    .ch-name { font-size: 13px; font-weight: 700; color: var(--accent); }
+    .ch-handle { font-size: 11px; color: #334155; margin-top: 2px; }
+    .ch-stat { font-size: 11px; font-weight: 600; color: var(--emerald); margin-top: 4px; }
+    .ch-note { font-size: 11px; color: var(--muted); margin-top: 3px; line-height: 1.4; }
 
     /* Filter Panel */
     .panel {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 16px 20px;
-      margin-bottom: 18px;
+      padding: 15px 18px;
+      margin-bottom: 16px;
     }
 
     .filter-row {
@@ -130,22 +163,16 @@
       border-top: 1px dashed var(--border);
     }
 
-    .pill-group {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-
+    .pill-group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .group-label { font-size: 12px; color: var(--muted); margin-right: 2px; }
 
     .pill {
       border: 1px solid var(--border);
       background: #f8fafc;
       color: #334155;
-      padding: 6px 13px;
+      padding: 6px 12px;
       border-radius: 999px;
-      font-size: 13px;
+      font-size: 12px;
       cursor: pointer;
       transition: all 0.15s;
     }
@@ -156,6 +183,11 @@
       border-color: var(--accent);
       color: #fff;
       font-weight: 600;
+    }
+
+    .pill.ad-toggle.active {
+      background: var(--rose);
+      border-color: var(--rose);
     }
 
     .view-switch {
@@ -170,9 +202,9 @@
       border: none;
       background: transparent;
       color: var(--muted);
-      padding: 6px 13px;
+      padding: 6px 12px;
       border-radius: 7px;
-      font-size: 13px;
+      font-size: 12px;
       cursor: pointer;
       font-weight: 500;
     }
@@ -181,17 +213,17 @@
       background: #fff;
       color: var(--accent);
       box-shadow: 0 1px 4px rgba(0,0,0,0.08);
-      font-weight: 600;
+      font-weight: 700;
     }
 
-    .search-box { display: flex; gap: 8px; align-items: center; }
+    .search-box { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 
     .search-box input {
       border: 1px solid var(--border);
       border-radius: 999px;
       padding: 6px 14px;
-      font-size: 13px;
-      width: 240px;
+      font-size: 12px;
+      width: 210px;
       outline: none;
     }
 
@@ -206,8 +238,6 @@
       font-size: 12px;
       cursor: pointer;
     }
-
-    .btn-ghost:hover { border-color: var(--ink); color: var(--ink); }
 
     .status-line {
       display: flex;
@@ -233,21 +263,9 @@
       display: flex;
       flex-direction: column;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
-      transition: transform 0.15s, box-shadow 0.15s;
     }
 
-    .card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.07);
-    }
-
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 10px;
-    }
+    .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 10px; }
 
     .badge {
       font-size: 11px;
@@ -263,392 +281,11 @@
     .badge-type-content { background: var(--accent-soft); color: var(--accent); }
 
     .badge-region { background: #e2e8f0; color: #334155; }
+    .badge-ad { background: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; }
+    .badge-organic { background: #f0fdf4; color: #15803d; border: 1px solid #86efac; }
     .badge-live { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
     .badge-done { background: #f1f5f9; color: #64748b; }
 
     .card-date { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
-
-    .card-title {
-      font-size: 16px;
-      font-weight: 700;
-      line-height: 1.45;
-      margin-bottom: 10px;
-      color: var(--ink);
-    }
-
-    .card-summary {
-      font-size: 14px;
-      color: #334155;
-      line-height: 1.68;
-      margin-bottom: 14px;
-      flex: 1;
-    }
-
-    .insight-break { display: block; height: 8px; }
-    .insight-label { color: var(--accent); font-weight: 700; }
-
-    .platforms {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 12px;
-    }
-
-    .plat-tag {
-      font-size: 11px;
-      color: #475569;
-      background: #f1f5f9;
-      border-radius: 6px;
-      padding: 2px 8px;
-    }
-
-    .card-footer {
-      border-top: 1px dashed var(--border);
-      padding-top: 12px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .source-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      text-decoration: none;
-      font-size: 12px;
-      font-weight: 600;
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
-
-    .source-link:hover { background: var(--accent); color: #fff; }
-
-    /* Timeline View */
-    .timeline {
-      position: relative;
-      padding-left: 28px;
-      border-left: 2px solid #cbd5e1;
-      margin-left: 8px;
-    }
-
-    .tl-item {
-      position: relative;
-      margin-bottom: 18px;
-    }
-
-    .tl-dot {
-      position: absolute;
-      left: -35px;
-      top: 18px;
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background: var(--accent);
-      border: 2px solid #fff;
-      box-shadow: 0 0 0 2px var(--accent-soft);
-    }
-
-    .empty-box {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 36px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    @media (max-width: 640px) {
-      .grid { grid-template-columns: 1fr; }
-      .search-box input { width: 170px; }
-      .hero h1 { font-size: 21px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <header class="hero">
-      <div>
-        <div class="hero-tag">Naked Rain · NetEase Games · 自动化竞品市场追踪</div>
-        <h1>《无限大（ANANTA）》全球市场动作看板</h1>
-        <div class="hero-sub" id="subtitle">正在加载最新市场动作...</div>
-      </div>
-      <div class="countdown-box">
-        <div class="countdown-label">距全球全平台公测</div>
-        <div class="countdown-num" id="countdownNum">-- 天</div>
-        <div class="countdown-date" id="countdownDate">2027-01-15</div>
-      </div>
-    </header>
-
-    <section class="kpi-grid" id="kpiGrid"></section>
-
-    <section class="panel">
-      <div class="filter-row">
-        <div class="pill-group" id="regionTabs">
-          <span class="group-label">地区</span>
-          <button class="pill active" data-region="all">全部地区</button>
-          <button class="pill" data-region="domestic">国内</button>
-          <button class="pill" data-region="overseas">海外</button>
-          <button class="pill" data-region="global">全球同步</button>
-        </div>
-        <div class="view-switch">
-          <button class="view-btn active" data-view="grid">卡片看板</button>
-          <button class="view-btn" data-view="timeline">时间轴复盘</button>
-        </div>
-      </div>
-
-      <div class="filter-row">
-        <div class="pill-group" id="typeTabs">
-          <span class="group-label">动作类型</span>
-          <button class="pill active" data-type="all">全部类型</button>
-          <button class="pill" data-type="community">社区活动</button>
-          <button class="pill" data-type="collab">跨界联动</button>
-          <button class="pill" data-type="influencer">网红/KOL</button>
-          <button class="pill" data-type="offline">线下与展会</button>
-          <button class="pill" data-type="content">官方宣发</button>
-        </div>
-        <div class="search-box">
-          <button class="pill" id="liveOnlyBtn">仅看进行中</button>
-          <input type="text" id="searchInput" placeholder="搜索平台、城市、联动方..." />
-          <button class="btn-ghost" id="resetBtn">重置</button>
-        </div>
-      </div>
-    </section>
-
-    <div class="status-line">
-      <span id="statusText">显示 0 条动作</span>
-      <span>每日自动抓取国内/海外公开动态并附原始链接</span>
-    </div>
-
-    <main id="contentArea"></main>
-  </div>
-
-  <script>
-    let allItems = [];
-    let launchDate = "2027-01-15";
-    let state = {
-      region: "all",
-      type: "all",
-      liveOnly: false,
-      view: "grid",
-      keyword: ""
-    };
-
-    const TYPE_LABELS = {
-      community: "社区活动",
-      collab: "跨界联动",
-      influencer: "网红/KOL",
-      offline: "线下与展会",
-      content: "官方宣发"
-    };
-
-    const REGION_LABELS = {
-      domestic: "国内",
-      overseas: "海外",
-      global: "全球同步"
-    };
-
-    function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#39;");
-    }
-
-    function getTodayStr() {
-      const now = new Date();
-      const y = now.getFullYear();
-      const m = String(now.getMonth() + 1).padStart(2, "0");
-      const d = String(now.getDate()).padStart(2, "0");
-      return `${y}-${m}-${d}`;
-    }
-
-    function isOngoing(it) {
-      if (!it.end_date) return false;
-      return it.end_date >= getTodayStr();
-    }
-
-    function formatSummary(text) {
-      const safe = escapeHtml(text || "");
-      return safe.replace(
-        /💡\s*策略拆解([：:])/g,
-        '<span class="insight-break"></span>💡 <strong class="insight-label">策略拆解$1</strong>'
-      );
-    }
-
-    function renderCountdown() {
-      const target = new Date(launchDate + "T00:00:00");
-      const now = new Date(getTodayStr() + "T00:00:00");
-      const diff = Math.round((target - now) / 86400000);
-      const numEl = document.getElementById("countdownNum");
-      document.getElementById("countdownDate").textContent = launchDate;
-      if (diff > 0) numEl.textContent = `${diff} 天`;
-      else if (diff === 0) numEl.textContent = "今日公测";
-      else numEl.textContent = `已上线 ${Math.abs(diff)} 天`;
-    }
-
-    function renderKpis() {
-      const total = allItems.length;
-      const domestic = allItems.filter(i => i.region === "domestic").length;
-      const overseasGlobal = allItems.filter(i => i.region === "overseas" || i.region === "global").length;
-      const ongoing = allItems.filter(isOngoing).length;
-      const collabAndInf = allItems.filter(i => i.type === "collab" || i.type === "influencer").length;
-
-      document.getElementById("kpiGrid").innerHTML = `
-        <div class="kpi-card"><div class="kpi-title">累计追踪动作</div><div class="kpi-val">${total}</div></div>
-        <div class="kpi-card"><div class="kpi-title">国内市场动作</div><div class="kpi-val accent">${domestic}</div></div>
-        <div class="kpi-card"><div class="kpi-title">海外 / 全球动作</div><div class="kpi-val">${overseasGlobal}</div></div>
-        <div class="kpi-card"><div class="kpi-title">联动 & KOL / 激励</div><div class="kpi-val">${collabAndInf}</div></div>
-        <div class="kpi-card"><div class="kpi-title">当前进行中</div><div class="kpi-val emerald">${ongoing}</div></div>
-      `;
-    }
-
-    function getFiltered() {
-      return allItems.filter(it => {
-        if (state.region !== "all" && it.region !== state.region) return false;
-        if (state.type !== "all" && it.type !== state.type) return false;
-        if (state.liveOnly && !isOngoing(it)) return false;
-        if (state.keyword) {
-          const kw = state.keyword.toLowerCase();
-          const plats = (it.platforms || []).join(" ");
-          const srcs = (it.sources || []).map(s => s.name).join(" ");
-          const blob = `${it.title || ""} ${it.summary || ""} ${plats} ${srcs}`.toLowerCase();
-          if (!blob.includes(kw)) return false;
-        }
-        return true;
-      });
-    }
-
-    function buildCardHtml(it) {
-      const live = isOngoing(it);
-      const typeKey = it.type || "content";
-      const typeLabel = it.type_label || TYPE_LABELS[typeKey] || "市场动作";
-      const regionLabel = it.region_label || REGION_LABELS[it.region] || "全球同步";
-      const dateText = it.end_date ? `${it.date} ～ ${it.end_date}` : `${it.date}`;
-      const statusBadge = it.end_date
-        ? (live ? '<span class="badge badge-live">● 进行中</span>' : '<span class="badge badge-done">已截止</span>')
-        : "";
-      const plats = (it.platforms || []).map(p => `<span class="plat-tag">${escapeHtml(p)}</span>`).join("");
-      const links = (it.sources || []).map(s => `
-        <a class="source-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">
-          ${escapeHtml(s.name || "查看原文")} ↗
-        </a>
-      `).join("");
-
-      return `
-        <article class="card">
-          <div class="badges">
-            <span class="badge badge-type-${escapeHtml(typeKey)}">${escapeHtml(typeLabel)}</span>
-            <span class="badge badge-region">${escapeHtml(regionLabel)}</span>
-            ${statusBadge}
-          </div>
-          <div class="card-date">节点时间：${escapeHtml(dateText)}</div>
-          <h3 class="card-title">${escapeHtml(it.title)}</h3>
-          <p class="card-summary">${formatSummary(it.summary)}</p>
-          ${plats ? `<div class="platforms">${plats}</div>` : ""}
-          <div class="card-footer">${links}</div>
-        </article>
-      `;
-    }
-
-    function renderContent() {
-      const items = getFiltered();
-      document.getElementById("statusText").textContent = `当前筛选显示 ${items.length} 条市场动作`;
-      const area = document.getElementById("contentArea");
-
-      if (!items.length) {
-        area.innerHTML = `<div class="empty-box">当前筛选条件下暂无记录，试试重置筛选或搜索其他关键词。</div>`;
-        return;
-      }
-
-      if (state.view === "timeline") {
-        area.innerHTML = `<div class="timeline">${items.map(it => `
-          <div class="tl-item">
-            <span class="tl-dot"></span>
-            ${buildCardHtml(it)}
-          </div>
-        `).join("")}</div>`;
-      } else {
-        area.innerHTML = `<div class="grid">${items.map(buildCardHtml).join("")}</div>`;
-      }
-    }
-
-    function bindEvents() {
-      document.getElementById("regionTabs").addEventListener("click", e => {
-        const btn = e.target.closest(".pill");
-        if (!btn) return;
-        document.querySelectorAll("#regionTabs .pill").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        state.region = btn.dataset.region;
-        renderContent();
-      });
-
-      document.getElementById("typeTabs").addEventListener("click", e => {
-        const btn = e.target.closest(".pill");
-        if (!btn) return;
-        document.querySelectorAll("#typeTabs .pill").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        state.type = btn.dataset.type;
-        renderContent();
-      });
-
-      document.querySelectorAll(".view-btn").forEach(btn => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".view-btn").forEach(b => b.classList.remove("active"));
-          btn.classList.add("active");
-          state.view = btn.dataset.view;
-          renderContent();
-        });
-      });
-
-      document.getElementById("liveOnlyBtn").addEventListener("click", e => {
-        state.liveOnly = !state.liveOnly;
-        e.target.classList.toggle("active", state.liveOnly);
-        renderContent();
-      });
-
-      document.getElementById("searchInput").addEventListener("input", e => {
-        state.keyword = e.target.value.trim();
-        renderContent();
-      });
-
-      document.getElementById("resetBtn").addEventListener("click", () => {
-        state.region = "all";
-        state.type = "all";
-        state.liveOnly = false;
-        state.keyword = "";
-        document.getElementById("searchInput").value = "";
-        document.getElementById("liveOnlyBtn").classList.remove("active");
-        document.querySelectorAll("#regionTabs .pill").forEach(b => b.classList.toggle("active", b.dataset.region === "all"));
-        document.querySelectorAll("#typeTabs .pill").forEach(b => b.classList.toggle("active", b.dataset.type === "all"));
-        renderContent();
-      });
-    }
-
-    async function init() {
-      try {
-        const resp = await fetch("actions.json?t=" + Date.now());
-        const data = await resp.json();
-        allItems = Array.isArray(data.items) ? data.items : [];
-        allItems.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-        if (data.launch_date) launchDate = data.launch_date;
-        document.getElementById("subtitle").textContent =
-          `最后更新：${data.updated_at || "-"} · 涵盖社区活动 / 跨界联动 / 网红KOL / 线下展会 / 官方宣发`;
-        renderCountdown();
-        renderKpis();
-        bindEvents();
-        renderContent();
-      } catch (err) {
-        document.getElementById("subtitle").textContent = "数据加载失败，请稍后刷新。";
-        console.error(err);
-      }
-    }
-
-    init();
-  </script>
-</body>
-</html>
+    .card-title { font-size: 16px; font-weight: 700; line-height: 1.45; margin-bottom: 10px; }
+    .card-summary { font-size: 14px;
