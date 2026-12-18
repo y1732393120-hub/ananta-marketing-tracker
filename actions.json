@@ -10,12 +10,62 @@
       "region_label": "海外",
       "type": "community",
       "type_label": "社区活动",
-      "platforms": ["X (@Ananta_EN)"],
+      "platforms": [
+        "X (@Ananta_EN)"
+      ],
       "title": "海外官方账号连载「混沌」世界观档案与新角色介绍",
       "summary": "12月12日至16日，@Ananta_EN 在 X 平台接连释出“混沌（Chaos）”核心世界观基础档案及角色 Anonym 介绍，持续承接预告片流量并维持上线前日常讨论度。💡 策略拆解：公测前一个月用轻量化图文连载高频“喂料”，低成本维系海外核心粉丝活跃度并为二创提供人设素材。",
       "sources": [
-        {"name": "Ananta Cafe 汇总", "url": "https://ananta.cafe/news/"}
+        {
+          "name": "Ananta Cafe 汇总",
+          "url": "https://ananta.cafe/news/"
+        }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-18-04",
+      "date": "2026-12-15",
+      "end_date": "",
+      "region": "overseas",
+      "type": "content",
+      "platforms": [
+        "PlayStation Blog"
+      ],
+      "title": "PlayStation Blog 2026节日贺卡收录 NetEase (Ananta)",
+      "summary": "PlayStation Blog 12月15日发布2026节日贺卡合集，NetEase (Ananta) 作为合作方之一出现在官方节日贺卡名单中。💡 策略拆解：借PS官方节日内容获得主机平台背书曝光，强化《无限大》PS5限时独占的主机端存在感，触达海外主机核心用户。",
+      "sources": [
+        {
+          "name": "PlayStation.Blog",
+          "url": "https://blog.playstation.com/2026/12/15/seasons-greetings-2026-from-playstation-blog-and-friends"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-18-01",
+      "date": "2026-12-13",
+      "end_date": "",
+      "region": "global",
+      "type": "community",
+      "platforms": [
+        "官网",
+        "社交媒体"
+      ],
+      "title": "《无限大》全球预约突破3000万，解锁里程碑奖励并冲刺3500万限定服装",
+      "summary": "网易宣布《无限大》全球预约人数突破3000万，解锁全体预约用户100万象券奖励，并将下一目标设为3500万，达成后发放限定角色服装；预约里程碑共设1500万至3500万五档奖励。💡 策略拆解：以阶梯式预约奖励制造社交裂变与倒计时紧迫感，将上线前蓄水转化为可量化的用户留存与开服转化。",
+      "sources": [
+        {
+          "name": "扬帆出海",
+          "url": "https://www.yfchuhai.com/article/10229764.html"
+        },
+        {
+          "name": "中华网科技",
+          "url": "https://tech.china.com/articles/20261214/202612141995882.html"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "社区活动"
     },
     {
       "id": "ananta-netease-cloud-4k-20261209",
@@ -25,12 +75,41 @@
       "region_label": "国内",
       "type": "collab",
       "type_label": "跨界联动",
-      "platforms": ["网易云游戏"],
+      "platforms": [
+        "网易云游戏"
+      ],
       "title": "网易云游戏联动：上线新 PV 同款免费 4K 壁纸与云端秒玩入口",
       "summary": "新 PV 与 8 分钟实机发布次日，网易云游戏推出免费 4K 壁纸下载与免下载云端秒玩专题，承接玩家讨论热度。💡 策略拆解：依托集团内部云游戏渠道做低门槛转化与桌面渗透，既放大美术卖点又提前铺垫低配机型玩家承接。",
       "sources": [
-        {"name": "网易云游戏", "url": "https://cg.163.com/static/content/6b19b440444ac23bf1bfc41d"}
+        {
+          "name": "网易云游戏",
+          "url": "https://cg.163.com/static/content/6b19b440444ac23bf1bfc41d"
+        }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-18-03",
+      "date": "2026-12-08",
+      "end_date": "",
+      "region": "domestic",
+      "type": "content",
+      "platforms": [
+        "B站"
+      ],
+      "title": "《无限大》发布8分钟实机演示与《游戏内容介绍》，B站两天观看近900万",
+      "summary": "12月8日官方发布《游戏内容介绍》及8分钟实机演示，展示新启、重霄两座城市、载具驾驶、多角色切换与动作战斗，B站两天观看量接近900万。💡 策略拆解：以高密度实机内容承接3000万预约热度，用都市生态与玩法细节强化“非传统二游”差异化认知，为上线前最后一个月维持声量。",
+      "sources": [
+        {
+          "name": "东方财富网",
+          "url": "https://finance.eastmoney.com/a/202612123953948262.html"
+        },
+        {
+          "name": "什么值得买",
+          "url": "https://post.smzdm.com/p/a82w2vdl"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "官方宣发"
     },
     {
       "id": "ananta-bilibili-creator-20261208",
@@ -40,12 +119,21 @@
       "region_label": "国内",
       "type": "influencer",
       "type_label": "网红/KOL",
-      "platforms": ["B站", "社区投稿"],
+      "platforms": [
+        "B站",
+        "社区投稿"
+      ],
       "title": "启动 B站「无限大 UP 主激励计划」创作者征集",
       "summary": "主题为“做你想做，玩个大的”，活动时间为 2026-12-08 至 2027-01-14（公测前夕），创作者需带话题 #无限大1月15日全球公测# 投稿。💡 策略拆解：把腰尾部 UP 主和二创内容周期精准卡在上线前 37 天，集中制造实机解析与玩梗传播矩阵。",
       "sources": [
-        {"name": "B站游戏活动", "url": "https://game.bilibili.com/platform/activity"},
-        {"name": "巴哈姆特整理", "url": "https://forum.gamer.com.tw/C.php?bsn=78332&snA=127"}
+        {
+          "name": "B站游戏活动",
+          "url": "https://game.bilibili.com/platform/activity"
+        },
+        {
+          "name": "巴哈姆特整理",
+          "url": "https://forum.gamer.com.tw/C.php?bsn=78332&snA=127"
+        }
       ]
     },
     {
@@ -56,13 +144,25 @@
       "region_label": "国内",
       "type": "offline",
       "type_label": "线下与展会",
-      "platforms": ["上海", "官网招募"],
+      "platforms": [
+        "上海",
+        "官网招募"
+      ],
       "title": "上海线下试玩会招募开启（2027年1月8日—9日实机体验）",
       "summary": "官网与海内外社媒同步开放限量线下试玩报名，报名窗口为 2026年12月8日至12月18日，正式试玩定于公测前一周（2027年1月8日—9日）在上海举办。💡 策略拆解：用上线前最后一次线下实机闭门体验蓄力种子玩家与第一批实机口碑，直接为 1月15日公测造势。",
       "sources": [
-        {"name": "无限大官网", "url": "https://ananta.163.com/news/activity/20261208/41315_1322250.html"},
-        {"name": "繁体官网", "url": "https://www.anantagame.com/zh-cht/news/activity/20261208/43808_1322255.html"},
-        {"name": "什么值得买", "url": "https://post.m.smzdm.com/p/aggooled/"}
+        {
+          "name": "无限大官网",
+          "url": "https://ananta.163.com/news/activity/20261208/41315_1322250.html"
+        },
+        {
+          "name": "繁体官网",
+          "url": "https://www.anantagame.com/zh-cht/news/activity/20261208/43808_1322255.html"
+        },
+        {
+          "name": "什么值得买",
+          "url": "https://post.m.smzdm.com/p/aggooled/"
+        }
       ]
     },
     {
@@ -73,13 +173,26 @@
       "region_label": "全球同步",
       "type": "content",
       "type_label": "官方宣发",
-      "platforms": ["YouTube", "PS5", "X (@Ananta_EN)"],
+      "platforms": [
+        "YouTube",
+        "PS5",
+        "X (@Ananta_EN)"
+      ],
       "title": "发布 8 分钟实机总览预告，同步开启 PS5 预购及社媒转发互动",
       "summary": "官方释出 8 分钟 Game Overview 实机总览预告，展现重霄与新启双城生活及武学/多角色协作战斗，PlayStation Blog 同步官宣预购开启，X 官方账号发起“转发+关注+评论”互动扩散。💡 策略拆解：在公测倒计时节点用超长实机打消观望疑虑，叠加主机商店预购与社媒裂变动作收拢转化。",
       "sources": [
-        {"name": "PlayStation Blog", "url": "https://blog.zh-hant.playstation.com/2026/12/08/20261208-ananta/"},
-        {"name": "Gematsu", "url": "https://www.gematsu.com/games/ananta"},
-        {"name": "Ananta Cafe", "url": "https://ananta.cafe/news/"}
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.zh-hant.playstation.com/2026/12/08/20261208-ananta/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/games/ananta"
+        },
+        {
+          "name": "Ananta Cafe",
+          "url": "https://ananta.cafe/news/"
+        }
       ]
     },
     {
@@ -90,11 +203,17 @@
       "region_label": "海外",
       "type": "community",
       "type_label": "社区活动",
-      "platforms": ["X (@Ananta_EN)", "Golden Joystick"],
+      "platforms": [
+        "X (@Ananta_EN)",
+        "Golden Joystick"
+      ],
       "title": "入围 2026 金摇杆奖「最受期待游戏」，发动海外社区拉票",
       "summary": "官方账号 @Ananta_EN 宣布游戏获得 Golden Joystick Awards 2026“Most Wanted Game”提名，并贴出投票入口引导玩家参与投票。💡 策略拆解：借势欧美老牌玩家票选奖项背书，同时用“共同荣誉感”动员海外社区二次传播，巩固长线期待值。",
       "sources": [
-        {"name": "Ananta Cafe", "url": "https://ananta.cafe/news/"}
+        {
+          "name": "Ananta Cafe",
+          "url": "https://ananta.cafe/news/"
+        }
       ]
     },
     {
@@ -105,13 +224,26 @@
       "region_label": "全球同步",
       "type": "offline",
       "type_label": "线下与展会",
-      "platforms": ["Gamescom", "Steam", "全平台预约"],
+      "platforms": [
+        "Gamescom",
+        "Steam",
+        "全平台预约"
+      ],
       "title": "科隆游戏展开幕夜官宣定档 2027-01-15，开放全平台预约与里程碑奖励",
       "summary": "在 Gamescom 2026 开幕夜发布定档预告片，明确 2027年1月15日全球多端上线（PC 官网/Steam、PS5、iOS、Android），同步上线 Steam 商店页并公布全平台预约里程碑奖励。💡 策略拆解：重返 2023 年首曝舞台完成闭环定档，借助全球顶流展会窗口集中开启全渠道预约漏斗。",
       "sources": [
-        {"name": "Gematsu", "url": "https://www.gematsu.com/2026/08/ananta-launches-january-15-2027"},
-        {"name": "AnantaDex", "url": "https://anantadex.com/guides/ananta-gamescom-2026/"},
-        {"name": "网易官网", "url": "https://ananta.163.com/news/official/20260819/41313_1311616.html"}
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/08/ananta-launches-january-15-2027"
+        },
+        {
+          "name": "AnantaDex",
+          "url": "https://anantadex.com/guides/ananta-gamescom-2026/"
+        },
+        {
+          "name": "网易官网",
+          "url": "https://ananta.163.com/news/official/20260819/41313_1311616.html"
+        }
       ]
     },
     {
@@ -122,12 +254,21 @@
       "region_label": "全球同步",
       "type": "collab",
       "type_label": "跨界联动",
-      "platforms": ["NVIDIA", "PC"],
+      "platforms": [
+        "NVIDIA",
+        "PC"
+      ],
       "title": "与 NVIDIA 展开技术合作联动，发布 DLSS 4.5 与光线追踪宣传片",
       "summary": "NVIDIA 在科隆展技术公告中宣布《无限大》首发支持光线追踪与 DLSS 4.5（含超分辨率与动态多帧生成），并同步释出定制技术预告片。💡 策略拆解：绑定全球头部显卡厂商背书，强化“高规格都市开放世界”的硬核技术心智并精准触达欧美 PC 核心玩家。",
       "sources": [
-        {"name": "AnantaDex", "url": "https://anantadex.com/guides/ananta-gamescom-2026/"},
-        {"name": "Ananta Cafe", "url": "https://ananta.cafe/news/"}
+        {
+          "name": "AnantaDex",
+          "url": "https://anantadex.com/guides/ananta-gamescom-2026/"
+        },
+        {
+          "name": "Ananta Cafe",
+          "url": "https://ananta.cafe/news/"
+        }
       ]
     },
     {
@@ -138,12 +279,21 @@
       "region_label": "国内",
       "type": "collab",
       "type_label": "跨界联动",
-      "platforms": ["微博/社区", "沪杭文旅"],
+      "platforms": [
+        "微博/社区",
+        "沪杭文旅"
+      ],
       "title": "「重霄」上海/杭州真实地标取景逻辑曝光，引发文旅圈层联动讨论",
       "summary": "新预告展示第二大城市“重霄”的现实地标映射（如东方明珠塔、西湖三潭印月等地标元素），带动上海与杭州文旅话题发酵与玩家考据。💡 策略拆解：利用现实熟悉地标制造“本地认同感”与打卡话题，有效把传播声量从二游圈层外溢至大众泛娱乐与文旅圈。",
       "sources": [
-        {"name": "360娱乐", "url": "https://yule.360.com/detail/5171733"},
-        {"name": "Ananta Guides", "url": "https://anantagameguides.com/guides/ananta-trailers/"}
+        {
+          "name": "360娱乐",
+          "url": "https://yule.360.com/detail/5171733"
+        },
+        {
+          "name": "Ananta Guides",
+          "url": "https://anantagameguides.com/guides/ananta-trailers/"
+        }
       ]
     },
     {
@@ -154,13 +304,25 @@
       "region_label": "海外",
       "type": "offline",
       "type_label": "线下与展会",
-      "platforms": ["TGS 2025", "YouTube"],
+      "platforms": [
+        "TGS 2025",
+        "YouTube"
+      ],
       "title": "亮相东京电玩展 TGS 2025 开放试玩，巨型物料出圈并获未来部门奖",
       "summary": "展会前接连发布 7 分钟与 10 分钟实机演示，现场开放试玩，展台巨大气球与定制双肩包物料引发大量打卡传播，并斩获日本游戏大奖未来部门奖。💡 策略拆解：抢占日本核心二次元线下高地，用高辨识度实体周边放大展会现场人流与社媒自发拍照扩散效应。",
       "sources": [
-        {"name": "36氪", "url": "https://m.36kr.com/p/4004405684850818"},
-        {"name": "Gematsu", "url": "https://www.gematsu.com/games/ananta"},
-        {"name": "Ananta Guides", "url": "https://anantagameguides.com/guides/ananta-trailers/"}
+        {
+          "name": "36氪",
+          "url": "https://m.36kr.com/p/4004405684850818"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/games/ananta"
+        },
+        {
+          "name": "Ananta Guides",
+          "url": "https://anantagameguides.com/guides/ananta-trailers/"
+        }
       ]
     },
     {
@@ -171,12 +333,23 @@
       "region_label": "全球同步",
       "type": "content",
       "type_label": "官方宣发",
-      "platforms": ["X", "TikTok", "YouTube", "Discord"],
+      "platforms": [
+        "X",
+        "TikTok",
+        "YouTube",
+        "Discord"
+      ],
       "title": "正式更名为《无限大（ANANTA）》并建立海外全矩阵社媒",
       "summary": "原代号 Project Mugen 正式定名为 ANANTA（无限大），发布官方公布预告片，同步启用 X、TikTok、YouTube 与 Discord 全球社区阵地。💡 策略拆解：统一简洁且具记忆点的全球品牌名，前置搭建跨平台社媒矩阵为后续多轮内容投放打地基。",
       "sources": [
-        {"name": "Gematsu", "url": "https://www.gematsu.com/games/ananta"},
-        {"name": "ANANTA 官网", "url": "https://www.anantagame.com/news/official/20250924/41397_1261256.html"}
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/games/ananta"
+        },
+        {
+          "name": "ANANTA 官网",
+          "url": "https://www.anantagame.com/news/official/20250924/41397_1261256.html"
+        }
       ]
     }
   ]
