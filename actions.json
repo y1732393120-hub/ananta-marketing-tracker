@@ -374,6 +374,47 @@
       ]
     },
     {
+      "id": "ananta-action-2026-12-19-12",
+      "date": "2026-12-15",
+      "end_date": "",
+      "region": "overseas",
+      "type": "community",
+      "platforms": [
+        "Facebook"
+      ],
+      "title": "GTA 6 Daily Digest 社群转发《无限大》3000万预约并引发付费对比讨论",
+      "summary": "Facebook 群组 GTA 6 Daily Digest 转发《无限大》突破3000万预约、无抽卡与1月15日上线信息，获251赞、96评论、20分享；评论区出现“3000万免费预约 vs GTA6 3250万付费预购”的对比讨论。💡 策略拆解：借GTA社群的高活跃度实现跨圈层曝光，免费预约与付费预购的对比讨论反而强化了《无限大》的性价比认知。",
+      "sources": [
+        {
+          "name": "Facebook - GTA 6 Daily Digest",
+          "url": "https://www.facebook.com/gta6dailydigest/posts/ananta-the-free-open-world-game-everyone-calls-anime-gta-just-passed-30-million-/122125629375410046"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "社区活动"
+    },
+    {
+      "id": "ananta-action-2026-12-19-03",
+      "date": "2026-12-15",
+      "end_date": "",
+      "region": "overseas",
+      "type": "content",
+      "platforms": [
+        "YouTube",
+        "PlayStation Store"
+      ],
+      "title": "PlayStation Asia 发布《无限大》PS5实机预告并开启PS5预购",
+      "summary": "PlayStation Asia 官方频道发布《无限大》PS5 Gameplay Trailer，宣布PS5全球预购开启，视频播放量约23.6万、点赞3.8K；预告展示队长身份、影响力成长、武术战斗与角色切换等核心玩法。💡 策略拆解：借PlayStation第一方渠道背书强化主机端可信度，预购开启配合预告投放直接承接预约流量向付费转化。",
+      "sources": [
+        {
+          "name": "YouTube - PlayStation Asia",
+          "url": "https://www.youtube.com/watch?v=nzeg4tW_6U4"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "官方宣发"
+    },
+    {
       "id": "ananta-action-2026-12-18-02",
       "date": "2026-12-15",
       "end_date": "",
@@ -415,6 +456,84 @@
           "url": "https://www.youtube.com/shorts/ZV2_SxJYVTQ"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-19-08",
+      "date": "2026-12-14",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "비이퐁 BiiiPong (2.45K订阅)",
+      "views": "1,148",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "韩语频道 BiiiPong 将《无限大》列入2027年1月新作总览并确认韩语配音字幕",
+      "summary": "韩国频道 BiiiPong 在2027年1月新作游戏总览中介绍《无限大》1月15日上线、PC/PS5/安卓/iOS平台及韩语语音与字幕支持，播放量1,148。💡 策略拆解：韩语区新作盘点内容承担区域市场认知教育，韩语本地化信息是韩国玩家决策关键，属自然传播。",
+      "sources": [
+        {
+          "name": "YouTube - 비이퐁 BiiiPong",
+          "url": "https://www.youtube.com/watch?v=BmKNPYhYxbE"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-19-05",
+      "date": "2026-12-14",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "Kaixi",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Kaixi 周报预览：无抽卡机制与1月15日全球上线信息汇总",
+      "summary": "Kaixi 在周报预览视频中介绍《无限大》1月15日全球上线、无角色抽卡、扮演对策局局长并靠成为网红拯救世界等核心卖点，播放量未标注。💡 策略拆解：面向泛二次元用户的“信息汇总型”内容，以无抽卡为钩子降低入坑门槛认知，属于自然传播。",
+      "sources": [
+        {
+          "name": "YouTube - Kaixi",
+          "url": "https://www.youtube.com/watch?v=3B7dSDwwF_4"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-19-01",
+      "date": "2026-12-13",
+      "end_date": "",
+      "region": "global",
+      "type": "content",
+      "platforms": [
+        "官网",
+        "Steam",
+        "PlayStation Store",
+        "App Store",
+        "Google Play"
+      ],
+      "title": "《无限大》全球预约突破3000万，解锁100万象券并冲刺3500万角色服装档位",
+      "summary": "网易宣布《无限大》全球预约人数突破3000万，解锁100万象券奖励，并将下一目标定为3500万预约以解锁限定角色服装；游戏定档2027年1月15日全球上线，登陆PS5、PC、iOS和安卓，免费游玩。💡 策略拆解：以阶梯式预约里程碑制造社交传播与FOMO，将预约量转化为上线首日DAU蓄水池，同时用外观奖励强化“非抽卡”商业化认知。",
+      "sources": [
+        {
+          "name": "网易订阅",
+          "url": "https://www.163.com/dy/article/LE2I1ONO0526K1KN.html"
+        },
+        {
+          "name": "中华网",
+          "url": "https://tech.china.com/articles/20261214/202612141995882.html"
+        },
+        {
+          "name": "出海网",
+          "url": "https://www.yfchuhai.com/article/10229764.html"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
     },
     {
       "id": "ananta-action-2026-12-19-12",
