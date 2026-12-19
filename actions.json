@@ -54,6 +54,29 @@
   ],
   "items": [
     {
+      "id": "ananta-action-2026-12-19-06",
+      "date": "2026-12-19",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "YouTube 频道（未具名）",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA Killed Character Gacha!! Here's How",
+      "summary": "YouTube 频道发布《无限大》商业化分析视频，聚焦“无角色抽卡”模式如何通过外观付费盈利，并讨论其对竞品的威胁与潜在风险。💡 策略拆解：第三方观点内容放大“不抽卡”差异化卖点，帮助官方在核心二游受众中建立“行业颠覆者”认知。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=32vUfxCCcHI"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2026-12-19-07",
       "date": "2026-12-19",
       "end_date": "",
@@ -94,6 +117,10 @@
         {
           "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=mBjKV-jODPo"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=7QmtuGin2LA"
         }
       ],
       "region_label": "海外",
@@ -543,6 +570,29 @@
       ],
       "region_label": "全球同步",
       "type_label": "社区活动"
+    },
+    {
+      "id": "ananta-action-2026-12-19-01",
+      "date": "2026-12-12",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "Tashbunny ✨ (@_tashbunny)",
+      "views": "3 likes / 16 comments",
+      "is_sponsored": true,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "Anime GTA 6 IS HEEEREEEEEEEE!!! #ananta #ad",
+      "summary": "Instagram 网红 Tashbunny 发布《无限大》Reel 短视频，以“Anime GTA 6”为噱头并明确标注 #ad 付费合作标签，互动量较低（3 赞、16 评论）。💡 策略拆解：通过中小型网红以“动漫版 GTA”标签进行低成本付费种草，瞄准 GTA 与二次元交叉受众，但互动数据表明该条投放转化效率有限。",
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/Dg2QVZnBcX2"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
     },
     {
       "id": "ananta-kol-duktv-ad-20261211",
