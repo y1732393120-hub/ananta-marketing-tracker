@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -53,6 +53,27 @@
     }
   ],
   "items": [
+    {
+      "id": "ananta-action-2026-12-20-12",
+      "date": "2026-12-19",
+      "end_date": "",
+      "region": "overseas",
+      "type": "community",
+      "platforms": [
+        "Threads",
+        "Discord"
+      ],
+      "title": "Threads 玩家自建《无限大》Discord社群招募",
+      "summary": "Threads用户@vchkgames发帖邀请玩家加入《无限大》Discord群组，频道涵盖组队养成、主线与活动剧情讨论、二创动画漫画、官方消息、兑换码与漫展联动资讯，并预告1月15日全球同步开服。💡 策略拆解：玩家自发社群在公测前完成用户沉淀，为上线首日的组队与联机活动预建关系链。",
+      "sources": [
+        {
+          "name": "Threads",
+          "url": "https://www.threads.com/@vchkgames"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "社区活动"
+    },
     {
       "id": "ananta-action-2026-12-19-06",
       "date": "2026-12-19",
@@ -354,6 +375,30 @@
       ]
     },
     {
+      "id": "ananta-action-2026-12-20-11",
+      "date": "2026-12-16",
+      "end_date": "",
+      "region": "overseas",
+      "type": "community",
+      "platforms": [
+        "Facebook"
+      ],
+      "title": "PS5 Game News / PS5 Gamers 群组转发《Ananta》全球上线信息",
+      "summary": "Sadhana Verma在PS5 Game News与PS5 Gamers两个Facebook群组发帖，列出《Ananta》免费游玩、PS5/PC/iOS/Android平台与2027年1月15日发售信息及核心玩法要点（帖文标题误写为1月14日）。💡 策略拆解：通过主机玩家群组的低成本转发覆盖PS5潜在用户，为平台预购导流。",
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/groups/1922159275269618/posts/2409327673219440"
+        },
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/groups/665865596237233/posts/1003450489145407"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "社区活动"
+    },
+    {
       "id": "ananta-x-worldview-20261216",
       "date": "2026-12-16",
       "end_date": "2027-01-14",
@@ -502,6 +547,32 @@
       ],
       "region_label": "海外",
       "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-20-02",
+      "date": "2026-12-13",
+      "end_date": "",
+      "region": "global",
+      "type": "community",
+      "platforms": [
+        "官网",
+        "腾讯新闻",
+        "17173"
+      ],
+      "title": "全球预约突破3000万，解锁100万象券并冲刺3500万角色服装",
+      "summary": "官方宣布全球预约人数突破3000万，解锁对应里程碑的100万象券奖励，并将下一目标定为发售前3500万预约，达成后发放限定角色服装；预约增长轨迹为8月gamescom 1700万→11月1日2600万→12月8日2790万→12月13日3000万。💡 策略拆解：用阶梯式里程碑奖励制造社交传播与紧迫感，把预约数字转化为上线前的持续声量。",
+      "sources": [
+        {
+          "name": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261214A0FMEK00"
+        },
+        {
+          "name": "17173",
+          "url": "https://news.17173.com/content/12142026/110023362.shtml"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "社区活动"
     },
     {
       "id": "ananta-action-2026-12-19-01",
@@ -873,6 +944,51 @@
           "url": "https://www.youtube.com/@vyncentremethar"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-20-04",
+      "date": "2026-12-08",
+      "end_date": "",
+      "region": "global",
+      "type": "content",
+      "platforms": [
+        "YouTube",
+        "PlayStation"
+      ],
+      "title": "官方游戏内容介绍视频与PS5预购补给包上线",
+      "summary": "官方发布约8-18分钟游戏内容介绍视频，展示新启、凌云（重霄）两座城市、飞索摆荡、翼装滑翔、载具驾驶与功夫战斗；PS5预购补给包自12月8日起在PlayStation Store发售（香港商店84港元），本体免费。💡 策略拆解：用长实机内容回应「画饼」质疑，并以低价可选补给包在免费本体之外测试核心玩家付费意愿。",
+      "sources": [
+        {
+          "name": "bilibili话题",
+          "url": "https://www.bilibili.com/v/topic/detail?topic_id=1352501"
+        },
+        {
+          "name": "Endgame Tools",
+          "url": "https://endgametools.com/zh-CN/ananta/release"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-20-01",
+      "date": "2026-12-08",
+      "end_date": "2027-01-14",
+      "region": "domestic",
+      "type": "community",
+      "platforms": [
+        "bilibili"
+      ],
+      "title": "B站「无限大1月15日全球公测」话题与创作者激励计划",
+      "summary": "B站上线《无限大》公测话题页，同步开启「做你想做，玩个大的」创作者激励计划，投稿截止2027-01-14；话题下已聚集官方内容介绍视频（919.7万播放）及多支UP主解读视频，评论区围绕「不抽卡」付费模式展开讨论。💡 策略拆解：以激励计划撬动UGC二创与口碑发酵，在公测前一个月把B站做成核心讨论场，锁定二次元核心用户。",
+      "sources": [
+        {
+          "name": "bilibili话题",
+          "url": "https://www.bilibili.com/v/topic/detail?topic_id=1352501"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "社区活动"
     },
     {
       "id": "ananta-kol-braxophone-20261208",
