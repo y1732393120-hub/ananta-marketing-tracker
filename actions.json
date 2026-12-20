@@ -54,6 +54,75 @@
   ],
   "items": [
     {
+      "id": "ananta-action-2026-12-20-11",
+      "date": "2026-12-20",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "ANANTA Explained: Everything About This MASSIVE Open World RPG（YouTube频道）",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "网红全景解析视频：覆盖世界观、角色切换、声望成长与商业化",
+      "summary": "视频系统讲解《无限大》的新启与重霄世界、ACD 对策局剧情、可玩角色与切换、声望成长、NPC 日常与关系、武术与环境战斗、载具探索、支线活动、自定义与商业化。💡 策略拆解：以长视频深度解析满足核心玩家信息饥渴，强化“内容密度高”的认知并为上线前预约蓄水。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=-9a6mCS6ILI"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-20-08",
+      "date": "2026-12-20",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "Ananta Explained: China's Free Answer to GTA 6（YouTube频道）",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "网红对比视频：将《无限大》定位为“免费版 GTA 6”，并列出上线四大风险",
+      "summary": "视频以2700万预约数据切入，讨论《无限大》是否真像 GTA、摆荡玩法、是否抽卡、开发团队，以及上线可能出问题的四个环节，并提到商店页存在随机道具。💡 策略拆解：借 GTA 6 话题势能抢占“免费开放世界”心智，同时以风险清单建立客观人设，吸引观望型 PC 玩家首发试玩。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=c3Nq2lVVRes"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-20-07",
+      "date": "2026-12-20",
+      "end_date": "",
+      "region": "overseas",
+      "type": "influencer",
+      "creator": "Can Your PC or Phone Even Run ANANTA?（YouTube频道）",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "网红配置解析视频：上线前 Steam 配置仍为 TBD，移动端要求未公布",
+      "summary": "视频指出距上线不足一个月，Steam 最低与推荐配置仍显示 TBD，官方也未公布 Android 硬件要求，仅 App Store 标注 iOS 15 或更高，并讨论存储与移动端现实问题。💡 策略拆解：抓住玩家最关心的“能不能跑”决策痛点，以配置悬念制造讨论热度，同时倒逼官方尽快释放配置信息以稳定首发预期。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=mwNMtMB7yMs"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2026-12-20-12",
       "date": "2026-12-19",
       "end_date": "",
@@ -373,6 +442,34 @@
           "url": "https://www.reddit.com/r/AnantaOfficial/"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-20-12",
+      "date": "2026-12-16",
+      "end_date": "",
+      "region": "overseas",
+      "type": "community",
+      "platforms": [
+        "Facebook"
+      ],
+      "title": "Facebook 游戏群组与主页密集转发《无限大》3000万预约与上线信息",
+      "summary": "PS5 Game News、PS5 Gamers、GTA 6 Community 等 Facebook 群组及 GameHero、GTA 6 Daily Digest 等主页密集转发《无限大》3000万预约、无抽卡与1月15日上线信息，评论区围绕“免费预约 vs 付费预购”展开争论。💡 策略拆解：借 GTA 6 相关社群的高活跃讨论完成低成本扩散，用“免费 vs 付费”对比话题放大声量并触达主机与开放世界泛用户。",
+      "sources": [
+        {
+          "name": "Facebook - PS5 Game News",
+          "url": "https://www.facebook.com/groups/1922159275269618/posts/2409327673219440"
+        },
+        {
+          "name": "Facebook - GameHero",
+          "url": "https://www.facebook.com/TopWarzoneMoments/posts/over-30-million-players-have-already-pre-registered-for-ananta-an-upcoming-free/1868096948217330"
+        },
+        {
+          "name": "Facebook - GTA 6 Daily Digest",
+          "url": "https://www.facebook.com/gta6dailydigest/posts/ananta-the-free-open-world-game-everyone-calls-anime-gta-just-passed-30-million-/122125629375410046"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "社区活动"
     },
     {
       "id": "ananta-action-2026-12-20-11",
