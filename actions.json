@@ -419,6 +419,35 @@
       ]
     },
     {
+      "id": "ananta-action-2026-12-20-10",
+      "date": "2026-12-15",
+      "end_date": "",
+      "region": "overseas",
+      "type": "community",
+      "platforms": [
+        "Facebook",
+        "Instagram"
+      ],
+      "title": "海外社群与媒体账号密集转发3000万预约与「无角色抽卡」卖点",
+      "summary": "GameHero、GTA 6 Daily Digest、noobs 等账号在 Facebook/Instagram 转发3000万预约与「角色不锁抽卡」信息，评论区围绕「免费注册 vs GTA6 付费预售」展开对比讨论（单帖233赞、75评论）。💡 策略拆解：借 GTA6 话题流量做免费 vs 付费的对比叙事，把预约数字变成海外玩家自发争论的社交货币。",
+      "sources": [
+        {
+          "name": "Facebook - GameHero",
+          "url": "https://www.facebook.com/TopWarzoneMoments/posts/over-30-million-players-have-already-pre-registered-for-ananta-an-upcoming-free-/1868096948217330"
+        },
+        {
+          "name": "Facebook - GTA 6 Daily Digest",
+          "url": "https://www.facebook.com/gta6dailydigest/posts/ananta-the-free-open-world-game-everyone-calls-anime-gta-just-passed-30-million/122125629375410046"
+        },
+        {
+          "name": "Instagram - noobs",
+          "url": "https://www.instagram.com/reel/Dg5OHn3NZFr"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "社区活动"
+    },
+    {
       "id": "ananta-action-2026-12-19-12",
       "date": "2026-12-15",
       "end_date": "",
