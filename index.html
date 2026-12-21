@@ -780,7 +780,8 @@
           : "";
         detailHtml = `
           <div class="insight-grid">
-            ${tagHtml}${ins.hook ? `<div class="ins-row"><span class="ins-label">核心钩子</span>${escapeHtml(cleanMd(ins.hook))}</div>` : ""}
+            ${tagHtml}
+            ${ins.hook ? `<div class="ins-row"><span class="ins-label">核心钩子</span>${escapeHtml(cleanMd(ins.hook))}</div>` : ""}
             ${ins.audience ? `<div class="ins-row"><span class="ins-label">切入受众</span>${escapeHtml(cleanMd(ins.audience))}${ins.sentiment ? ` · 情绪：${escapeHtml(cleanMd(ins.sentiment))}` : ""}</div>` : ""}
             ${ins.risk ? `<div class="ins-row"><span class="ins-label">预期风险</span>${escapeHtml(cleanMd(ins.risk))}</div>` : ""}
             ${ins.cta ? `<div class="ins-row"><span class="ins-label">引导 CTA</span>${escapeHtml(cleanMd(ins.cta))}</div>` : ""}
@@ -797,4 +798,234 @@
       return `
         <article class="card">
           <div class="badges">
-            <span class="badge badge-type-${escapeHtml(typeKey)}">${escapeHtml
+            <span class="badge badge-type-${escapeHtml(typeKey)}">${escapeHtml(typeLabel)}</span>
+            <span class="badge ${regionCls}">${escapeHtml(regionLabel)}</span>
+            ${formatBadge}
+            ${sponsorBadge}
+            ${statusBadge}
+          </div>
+          <div class="card-date">${escapeHtml(dateText)}${it.creator ? ` · ${escapeHtml(it.creator)}` : ""}</div>
+          <h3 class="card-title" dir="auto">${escapeHtml(it.title)}</h3>
+          ${parts.fact ? `<p class="card-summary" dir="auto">${escapeHtml(parts.fact)}</p>` : ""}
+          ${detailHtml}
+          ${(plats || viewsTag) ? `<div class="platforms">${plats}${viewsTag}</div>` : ""}
+          <div class="card-footer">${renderLinksHtml(it.sources)}</div>
+        </article>
+      `;
+    }
+
+    function renderKolTable(items) {
+      if (!items.length) return `<div class="empty-box">暂无符合条件的网红/KOL 记录，试试重置筛选或切换地区。</div>`;
+      const rows = items.map(it => {
+        const ins = it.content_insight || {};
+        const sponsorCell = it.is_sponsored === true
+          ? '<span class="badge badge-ad">商单/激励</span>'
+          : '<span class="badge badge-organic">自然扩散</span>';
+        const regionCls = it.region === "mena" ? "badge-region-mena" : "badge-region";
+        const regionLabel = it.region_label || REGION_LABELS[it.region] || "海外";
+        const hookChips = Array.isArray(ins.hook_tags)
+          ? `<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px;">${ins.hook_tags.map(t => `<span class="hook-chip">${escapeHtml(t)}</span>`).join("")}</div>`
+          : "";
+        return `
+          <tr>
+            <td style="white-space:nowrap;">${escapeHtml(it.date)}</td>
+            <td>
+              <strong>${escapeHtml(it.creator || "创作者")}</strong>
+              <div style="font-size:11px;color:#6b7280;margin-top:3px;">${escapeHtml((it.platforms || []).join(" / "))}</div>
+              <div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px;">
+                ${sponsorCell}
+                <span class="badge ${regionCls}">${escapeHtml(regionLabel)}</span>
+              </div>
+            </td>
+            <td style="white-space:nowrap;">
+              <div><strong>${escapeHtml(it.views || "-")}</strong></div>
+              ${ins.format ? `<div style="margin-top:4px;"><span class="badge badge-format">${escapeHtml(ins.format)}</span></div>` : ""}
+            </td>
+            <td>
+              <div dir="auto" style="font-weight:700;margin-bottom:4px;">${escapeHtml(it.title)}</div>
+              ${hookChips}
+              ${ins.hook ? `<div style="font-size:12px;color:#374151;">${escapeHtml(cleanMd(ins.hook))}</div>` : ""}
+            </td>
+            <td>
+              ${ins.audience ? `<div><strong>受众：</strong>${escapeHtml(cleanMd(ins.audience))}</div>` : ""}
+              ${ins.sentiment ? `<div style="margin-top:2px;"><strong>情绪：</strong>${escapeHtml(cleanMd(ins.sentiment))}</div>` : ""}
+              ${ins.risk ? `<div style="margin-top:2px;color:#9f1239;"><strong>风险：</strong>${escapeHtml(cleanMd(ins.risk))}</div>` : ""}
+              ${ins.cta ? `<div style="margin-top:2px;color:#374151;"><strong>CTA：</strong>${escapeHtml(cleanMd(ins.cta))}</div>` : ""}
+            </td>
+            <td>
+              ${ins.mena_tip
+                ? `<div class="ins-tip" style="margin:0;">${escapeHtml(cleanMd(ins.mena_tip))}</div>`
+                : `<div style="color:#6b7280;">${escapeHtml(cleanMd(it.summary || ""))}</div>`}
+            </td>
+            <td><div style="display:flex;flex-direction:column;gap:5px;">${renderLinksHtml(it.sources)}</div></td>
+          </tr>
+        `;
+      }).join("");
+
+      return `
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:92px;">发布日期</th>
+                <th style="width:165px;">创作者 / 性质</th>
+                <th style="width:102px;">热度 / 形态</th>
+                <th style="width:230px;">标题与核心钩子</th>
+                <th style="width:210px;">受众 / 风险 / CTA</th>
+                <th style="width:240px;">💡 中东 Brief 改编建议</th>
+                <th style="width:130px;">原始链接</th>
+              </tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderContent() {
+      renderHookChart();
+      const items = getFiltered();
+      document.getElementById("statusText").textContent =
+        state.view === "kol_table"
+          ? `网红洞察台账共显示 ${items.length} 条记录`
+          : `当前筛选显示 ${items.length} 条记录`;
+
+      const hookWrap = document.getElementById("activeHookWrap");
+      hookWrap.innerHTML = state.hookTag
+        ? `<button type="button" class="active-hook-chip" id="clearHookBtn">当前钩子：${escapeHtml(state.hookTag)} ✕</button>`
+        : `<span>已接入阿语 YouTube / TikTok / Instagram 关键词追踪</span>`;
+
+      const area = document.getElementById("contentArea");
+      if (state.view === "kol_table") {
+        area.innerHTML = renderKolTable(items);
+        return;
+      }
+      if (!items.length) {
+        area.innerHTML = `<div class="empty-box">当前筛选条件下暂无记录，试试重置筛选或切换其他视图。</div>`;
+        return;
+      }
+      if (state.view === "timeline") {
+        area.innerHTML = `<div class="timeline">${items.map(it => `
+          <div class="tl-item"><span class="tl-dot"></span>${buildCardHtml(it)}</div>
+        `).join("")}</div>`;
+      } else {
+        area.innerHTML = `<div class="grid">${items.map(buildCardHtml).join("")}</div>`;
+      }
+    }
+
+    function bindEvents() {
+      document.getElementById("regionTabs").addEventListener("click", e => {
+        const btn = e.target.closest(".pill");
+        if (!btn) return;
+        document.querySelectorAll("#regionTabs .pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.region = btn.dataset.region;
+        renderContent();
+      });
+
+      document.getElementById("typeTabs").addEventListener("click", e => {
+        const btn = e.target.closest(".pill");
+        if (!btn) return;
+        document.querySelectorAll("#typeTabs .pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.type = btn.dataset.type;
+        if (state.view === "kol_table" && state.type !== "influencer" && state.type !== "all") {
+          state.view = "grid";
+          document.querySelectorAll(".view-btn").forEach(b => b.classList.toggle("active", b.dataset.view === "grid"));
+        }
+        renderContent();
+      });
+
+      document.getElementById("formatTabs").addEventListener("click", e => {
+        const btn = e.target.closest(".pill");
+        if (!btn) return;
+        document.querySelectorAll("#formatTabs .pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.format = btn.dataset.format;
+        renderContent();
+      });
+
+      document.getElementById("hookBars").addEventListener("click", e => {
+        const btn = e.target.closest(".hook-bar-item");
+        if (!btn) return;
+        const tag = btn.dataset.hook;
+        state.hookTag = state.hookTag === tag ? null : tag;
+        renderContent();
+      });
+
+      document.getElementById("activeHookWrap").addEventListener("click", e => {
+        if (e.target.closest("#clearHookBtn")) {
+          state.hookTag = null;
+          renderContent();
+        }
+      });
+
+      document.querySelectorAll(".view-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".view-btn").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.view = btn.dataset.view;
+          renderContent();
+        });
+      });
+
+      document.getElementById("adOnlyBtn").addEventListener("click", e => {
+        state.adOnly = !state.adOnly;
+        e.target.classList.toggle("active", state.adOnly);
+        renderContent();
+      });
+
+      document.getElementById("liveOnlyBtn").addEventListener("click", e => {
+        state.liveOnly = !state.liveOnly;
+        e.target.classList.toggle("active", state.liveOnly);
+        renderContent();
+      });
+
+      document.getElementById("searchInput").addEventListener("input", e => {
+        state.keyword = e.target.value.trim();
+        renderContent();
+      });
+
+      document.getElementById("resetBtn").addEventListener("click", () => {
+        state.region = "all";
+        state.type = "all";
+        state.format = "all";
+        state.hookTag = null;
+        state.adOnly = false;
+        state.liveOnly = false;
+        state.keyword = "";
+        document.getElementById("searchInput").value = "";
+        document.getElementById("adOnlyBtn").classList.remove("active");
+        document.getElementById("liveOnlyBtn").classList.remove("active");
+        document.querySelectorAll("#regionTabs .pill").forEach(b => b.classList.toggle("active", b.dataset.region === "all"));
+        document.querySelectorAll("#typeTabs .pill").forEach(b => b.classList.toggle("active", b.dataset.type === "all"));
+        document.querySelectorAll("#formatTabs .pill").forEach(b => b.classList.toggle("active", b.dataset.format === "all"));
+        renderContent();
+      });
+    }
+
+    async function init() {
+      try {
+        const resp = await fetch("actions.json?t=" + Date.now());
+        const data = await resp.json();
+        allItems = Array.isArray(data.items) ? data.items : [];
+        channels = Array.isArray(data.community_channels) ? data.community_channels : [];
+        allItems.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+        if (data.launch_date) launchDate = data.launch_date;
+        document.getElementById("subtitle").textContent =
+          `最后更新：${data.updated_at || "-"} · 6 维内容拆解 / 商单短链追踪 / 中东阿语圈雷达`;
+        renderCountdown();
+        renderKpis();
+        renderChannels();
+        bindEvents();
+        renderContent();
+      } catch (err) {
+        document.getElementById("subtitle").textContent = "数据加载失败，请稍后刷新。";
+        console.error(err);
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
