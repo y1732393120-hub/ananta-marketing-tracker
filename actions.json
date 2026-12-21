@@ -348,4 +348,232 @@
       },
       "sources": [
         {"name": "B站游戏活动", "url": "https://game.bilibili.com/platform/activity"},
-        {"name": "巴哈姆特整理", "url": "https
+        {"name": "巴哈姆特整理", "url": "https://forum.gamer.com.tw/C.php?bsn=78332&snA=127"}
+      ]
+    },
+    {
+      "id": "ananta-shanghai-playtest-20261208",
+      "date": "2026-12-08",
+      "end_date": "2026-12-18",
+      "region": "domestic",
+      "region_label": "国内",
+      "type": "offline",
+      "type_label": "线下与展会",
+      "platforms": ["上海", "官网招募"],
+      "title": "上海线下试玩会招募开启（2027年1月8日—9日实机体验）",
+      "summary": "官网与海内外社媒同步开放限量线下试玩报名，报名窗口为 2026年12月8日至12月18日，正式试玩定于公测前一周（2027年1月8日—9日）在上海举办。💡 策略拆解：公测前一周线下实机势必产出大量第一手口碑切片，可提前盯紧并整理成中东博主的参考素材。",
+      "sources": [
+        {"name": "无限大官网", "url": "https://ananta.163.com/news/activity/20261208/41315_1322250.html"},
+        {"name": "繁体官网", "url": "https://www.anantagame.com/zh-cht/news/activity/20261208/43808_1322255.html"},
+        {"name": "什么值得买", "url": "https://post.m.smzdm.com/p/aggooled/"}
+      ]
+    },
+    {
+      "id": "ananta-overview-trailer-20261208",
+      "date": "2026-12-08",
+      "end_date": "",
+      "region": "global",
+      "region_label": "全球同步",
+      "type": "content",
+      "type_label": "官方宣发",
+      "platforms": ["YouTube", "PS5", "X (@Ananta_EN)"],
+      "title": "发布 8 分钟实机总览预告，同步开启 PS5 预购及多平台社媒联动",
+      "summary": "官方释出 8 分钟 Game Overview 实机总览预告（GameSpot 同步转发获 3.1 万播放），PlayStation Blog 官宣 PS5 预购包上线，并依托 Facebook（ananta.en）、X、Instagram 与 TikTok 矩阵扩散。💡 策略拆解：高信息密度总览片是当下海外 Reaction 与深度拆解博主最重要的二创弹药源。",
+      "sources": [
+        {"name": "PlayStation Blog", "url": "https://blog.zh-hant.playstation.com/2026/12/08/20261208-ananta/"},
+        {"name": "GameSpot 转发", "url": "https://www.youtube.com/watch?v=0o2RxCYn2OQ"},
+        {"name": "Gematsu", "url": "https://www.gematsu.com/games/ananta"}
+      ]
+    },
+    {
+      "id": "ananta-facebook-matrix-20261204",
+      "date": "2026-12-04",
+      "end_date": "",
+      "region": "overseas",
+      "region_label": "海外",
+      "type": "community",
+      "type_label": "社区活动",
+      "platforms": ["Facebook (ananta.en)", "Instagram", "TikTok"],
+      "title": "Google Play 商店页更新，强化 Facebook 等海外社媒矩阵预约闭环",
+      "summary": "12月4日 Google Play 商店页更新并完整导流至 Facebook 官方主页（facebook.com/ananta.en）、Instagram、TikTok 与 Reddit；官网预约协议明确将通过 Facebook 粉丝页与 Discord 开展活动通知、问卷与福利互动。💡 策略拆解：Facebook 偏重承接东南亚/港台及泛手游受众，与偏核心的 Discord/Reddit 形成互补。",
+      "sources": [
+        {"name": "Facebook 官方主页", "url": "https://www.facebook.com/ananta.en/"},
+        {"name": "Google Play 商店页", "url": "https://play.google.com/store/apps/details?id=com.netease.anantana"},
+        {"name": "官网预注册页", "url": "https://www.anantagame.com/fab/"}
+      ]
+    },
+    {
+      "id": "ananta-gja-vote-20260927",
+      "date": "2026-09-27",
+      "end_date": "2026-10-31",
+      "region": "overseas",
+      "region_label": "海外",
+      "type": "community",
+      "type_label": "社区活动",
+      "platforms": ["X (@Ananta_EN)", "Golden Joystick"],
+      "title": "入围 2026 金摇杆奖「最受期待游戏」，发动海外社区拉票",
+      "summary": "官方账号 @Ananta_EN 宣布游戏获得 Golden Joystick Awards 2026“Most Wanted Game”提名，并贴出投票入口引导玩家参与投票。💡 策略拆解：可作为中东博主口播时的权威信任背书素材。",
+      "sources": [
+        {"name": "Ananta Cafe", "url": "https://ananta.cafe/news/"}
+      ]
+    },
+    {
+      "id": "ananta-x-giveaway-20260915",
+      "date": "2026-09-15",
+      "end_date": "",
+      "region": "overseas",
+      "region_label": "海外",
+      "type": "community",
+      "type_label": "社区活动",
+      "platforms": ["X (@Ananta_EN)", "官网公告"],
+      "title": "官方定档预告转发抽奖开奖（发放数字 Amazon 礼品卡）",
+      "summary": "官网发布“Launch Date Trailer Repost Giveaway”中奖名单，奖品为数字 Amazon 礼品卡，由 @Ananta_EN 私信联系且须在 7 个自然日内回复领取。此前 2025-10-09 也曾围绕实机预告举办 Amazon 礼品卡与现金抽奖。💡 策略拆解：中东博主商单可借鉴“低门槛互动 + 通用礼品卡抽奖”提高评论和转发转化。",
+      "sources": [
+        {"name": "官方开奖公告", "url": "https://www.anantagame.com/news/official/20260915/41397_1313976.html"},
+        {"name": "历次抽奖汇总", "url": "https://anantabuilder.com/codes/"}
+      ]
+    },
+    {
+      "id": "ananta-kol-ign-stix-20260829",
+      "date": "2026-08-29",
+      "end_date": "",
+      "region": "overseas",
+      "region_label": "海外",
+      "language": "en",
+      "type": "influencer",
+      "type_label": "网红/KOL",
+      "creator": "IGN / Stix",
+      "views": "24.7万+ (合计)",
+      "is_sponsored": false,
+      "platforms": ["YouTube"],
+      "title": "科隆展后 IGN 试玩与制作人专访引爆讨论，Stix 等垂类博主跟进",
+      "summary": "IGN 放出 Gamescom 2026 试玩评价（14.7 万播放）并专访网易 GM 与市场负责人 Riten Huang 阐释“为何不做抽卡、仅靠外观付费”（8.1 万播放）；垂类博主 Stix 也发布多支解析视频跟进热度。",
+      "content_insight": {
+        "format": "试玩评测",
+        "hook_tags": ["无抽卡/付费", "试玩/槽点评测"],
+        "hook": "试玩抛出优缺点悬念，专访直击「无抽卡 + 外观变现」最敏感核心卖点",
+        "audience": "欧美主流主机媒体受众与关注商业化机制的核心二游玩家",
+        "sentiment": "争议讨论",
+        "risk": "「取消抽卡」极易激发皮肤定价和后续长线产出的审视与辩论",
+        "cta": "借助权威媒体公信力定调商业卖点，打消传统抽卡玩家的抵触心理",
+        "mena_tip": "「无抽卡（بدون قاتشا）」是中东极强的差异化沟通武器，可引导博主在脚本里自然对比传统抽卡痛点并制造良性讨论。"
+      },
+      "sources": [
+        {"name": "IGN 试玩视频", "url": "https://www.youtube.com/watch?v=iepsWxx2MBo"},
+        {"name": "IGN 专访视频", "url": "https://www.youtube.com/watch?v=JQ7wnIVo-UY"},
+        {"name": "Stix 解析", "url": "https://www.youtube.com/watch?v=HTWeUM-yXhg"}
+      ]
+    },
+    {
+      "id": "ananta-kol-jp-pr-20260826",
+      "date": "2026-08-26",
+      "end_date": "",
+      "region": "overseas",
+      "region_label": "海外",
+      "language": "ja",
+      "type": "influencer",
+      "type_label": "网红/KOL",
+      "creator": "ぶいきゃす（日本 #PR 合作）",
+      "views": "直播ミラー",
+      "is_sponsored": true,
+      "platforms": ["YouTube", "日本 VTuber"],
+      "title": "日本付费推广 #PR：ぶいきゃす 同步镜像直播 Gamescom ONL 定档发布",
+      "summary": "日本频道 ぶいきゃす 在 YouTube 发起带 #無限大ANANTA 与 #PR 标签的 Gamescom Opening Night Live 2026 同步观看镜像直播，实时承接日本区观众讨论。",
+      "content_insight": {
+        "format": "同步直播",
+        "hook_tags": ["线下/展会现场", "公测/预约福利"],
+        "hook": "紧扣全球大展会开幕夜节点做本土化同步镜像围观，制造实时社交氛围",
+        "audience": "日本区 VTuber 与重磅展会围观受众",
+        "sentiment": "正向期待",
+        "risk": "直播长尾沉淀弱于点播长视频，不剪辑切片则浪费核心高光",
+        "cta": "统一话题标签 #無限大ANANTA 与 #PR 聚合实时热度",
+        "mena_tip": "可复制到沙特/阿联酋晚间黄金档：重大节点或公测当晚安排本土主播同步观看直播，并约定次日必出精华 Shorts 切片。"
+      },
+      "sources": [
+        {"name": "YouTube #PR 直播", "url": "https://www.youtube.com/watch?v=RtK9Skcb4tY"}
+      ]
+    },
+    {
+      "id": "ananta-gamescom-launch-date-20260825",
+      "date": "2026-08-25",
+      "end_date": "",
+      "region": "global",
+      "region_label": "全球同步",
+      "type": "offline",
+      "type_label": "线下与展会",
+      "platforms": ["Gamescom", "Steam", "全平台预约"],
+      "title": "科隆游戏展开幕夜官宣定档 2027-01-15，开放全平台预约与里程碑奖励",
+      "summary": "在 Gamescom 2026 开幕夜发布定档预告片，明确 2027年1月15日全球多端上线（PC 官网/Steam、PS5、iOS、Android），同步上线 Steam 商店页并公布全平台预约里程碑奖励。💡 策略拆解：里程碑预约奖励是所有博主视频结尾引导「立即预约」的核心利益钩子。",
+      "sources": [
+        {"name": "Gematsu", "url": "https://www.gematsu.com/2026/08/ananta-launches-january-15-2027"},
+        {"name": "AnantaDex", "url": "https://anantadex.com/guides/ananta-gamescom-2026/"},
+        {"name": "网易官网", "url": "https://ananta.163.com/news/official/20260819/41313_1311616.html"}
+      ]
+    },
+    {
+      "id": "ananta-nvidia-dlss-20260825",
+      "date": "2026-08-25",
+      "end_date": "",
+      "region": "global",
+      "region_label": "全球同步",
+      "type": "collab",
+      "type_label": "跨界联动",
+      "platforms": ["NVIDIA", "PC"],
+      "title": "与 NVIDIA 展开技术合作联动，发布 DLSS 4.5 与光线追踪宣传片",
+      "summary": "NVIDIA 在科隆展技术公告中宣布《无限大》首发支持光线追踪与 DLSS 4.5（含超分辨率与动态多帧生成），并同步释出定制技术预告片。💡 策略拆解：绑定显卡大厂背书，适合分发给中东 PC 硬件/装机垂类博主做画质实测切片。",
+      "sources": [
+        {"name": "AnantaDex", "url": "https://anantadex.com/guides/ananta-gamescom-2026/"},
+        {"name": "Ananta Cafe", "url": "https://ananta.cafe/news/"}
+      ]
+    },
+    {
+      "id": "ananta-shanghai-hangzhou-tourism-20260825",
+      "date": "2026-08-25",
+      "end_date": "",
+      "region": "domestic",
+      "region_label": "国内",
+      "type": "collab",
+      "type_label": "跨界联动",
+      "platforms": ["微博/社区", "沪杭文旅"],
+      "title": "「重霄」上海/杭州真实地标取景逻辑曝光，引发文旅圈层联动讨论",
+      "summary": "新预告展示第二大城市“重霄”的现实地标映射（东方明珠塔、西湖三潭印月等地标元素），带动沪杭文旅话题发酵。💡 策略拆解：国内主打城市认同，给中东博主沟通时可转化为“东方赛博未来都市旅游/打卡”奇观视角。",
+      "sources": [
+        {"name": "360娱乐", "url": "https://yule.360.com/detail/5171733"},
+        {"name": "Ananta Guides", "url": "https://anantagameguides.com/guides/ananta-trailers/"}
+      ]
+    },
+    {
+      "id": "ananta-tgs-2025",
+      "date": "2025-09-25",
+      "end_date": "2025-09-28",
+      "region": "overseas",
+      "region_label": "海外",
+      "type": "offline",
+      "type_label": "线下与展会",
+      "platforms": ["TGS 2025", "YouTube"],
+      "title": "亮相东京电玩展 TGS 2025 开放试玩，巨型物料出圈并获未来部门奖",
+      "summary": "展会前接连发布 7 分钟与 10 分钟实机演示，现场开放试玩，展台巨大气球与定制双肩包物料引发大量打卡传播，并斩获日本游戏大奖未来部门奖。💡 策略拆解：高辨识度实体周边与奖项荣誉可直接打包进中东创作者礼盒或粉丝抽奖脚本。",
+      "sources": [
+        {"name": "36氪", "url": "https://m.36kr.com/p/4004405684850818"},
+        {"name": "Gematsu", "url": "https://www.gematsu.com/games/ananta"},
+        {"name": "Ananta Guides", "url": "https://anantagameguides.com/guides/ananta-trailers/"}
+      ]
+    },
+    {
+      "id": "ananta-rename-20241204",
+      "date": "2024-12-04",
+      "end_date": "",
+      "region": "global",
+      "region_label": "全球同步",
+      "type": "content",
+      "type_label": "官方宣发",
+      "platforms": ["X", "TikTok", "YouTube", "Discord"],
+      "title": "正式更名为《无限大（ANANTA）》并建立海外全矩阵社媒",
+      "summary": "原代号 Project Mugen 正式定名为 ANANTA（无限大），发布官方公布预告片，同步启用 X、TikTok、YouTube 与 Discord 全球社区阵地。💡 策略拆解：统一品牌名并前置搭建跨平台阵地，方便后续海外与阿语博主统一话题标签。",
+      "sources": [
+        {"name": "Gematsu", "url": "https://www.gematsu.com/games/ananta"},
+        {"name": "ANANTA 官网", "url": "https://www.anantagame.com/news/official/20250924/41397_1261256.html"}
+      ]
+    }
+  ]
+}
