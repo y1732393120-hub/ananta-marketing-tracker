@@ -4,8 +4,6 @@ on:
   schedule:
     # 每天 3 次错峰保底（北京时间 08:23、12:23、18:23）
     - cron: "23 0 * * *"
-    - cron: "23 4 * * *"
-    - cron: "23 10 * * *"
   workflow_dispatch:
 
 permissions:
