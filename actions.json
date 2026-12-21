@@ -54,404 +54,6 @@
   ],
   "items": [
     {
-      "id": "ananta-action-2026-12-21-06",
-      "date": "2026-12-21",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "Kaixi（電獺少女）",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube",
-        "Facebook"
-      ],
-      "title": "電獺少女 Kaixi 发布《無限大 ANANTA》全球上线前瞻与每周五直播预告",
-      "summary": "電獺少女在YouTube与Facebook同步发布《無限大 ANANTA》1月15日全球上线介绍，强调“当对策局队长靠成为网红拯救世界、角色不用抽卡”，并预告每周五晚9点《週末玩什麼》直播。💡 策略拆解：台港澳科技生活类KOL以“无抽卡”卖点触达泛用户，配合固定直播栏目把一次性曝光转为持续社群陪伴。",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=3B7dSDwwF_4"
-        },
-        {
-          "name": "Facebook - 電獺少女",
-          "url": "https://www.facebook.com/aottergirls/videos/%E7%8D%BA%E5%8F%8B%E5%80%91%E5%AE%89%E5%AE%89-%E6%88%91%E6%98%AF%E6%84%B7%E5%B8%8C-%CF%89-%CC%81-%E7%B6%B2%E6%98%93%E9%83%BD%E5%B8%82%E9%96%8B%E6%94%BE%E4%B8%96%E7%95%8C%E6%96%B0%E4%BD%9C%E7%84%A1%E9%99%90%E5%A4%A7-ananta1-%E6%9C%88-15-%E6%97%A5%E5%85%A8%E7%90%83%E5%90%8C%E6%AD%A5%E4%B8%8A%E7%B7%9A%E9%80%99%E6%AC%A1%E8%A6%81%E7%95%B6%E5%B0%8D%E7%AD%96%E5%B1%80%E9%9A%8A%E9%95%B7%E9%9D%A0%E6%88%90%E7%82%BA%E7%B6%B2%E7%B4%85%E4%BE%86%E6%8B%AF%E6%95%91%E4%B8%96%E7%95%8C%E8%A7%92%E8%89%B2%E9%82%84%E4%B8%8D%E7%94%A8%E6%8A%BD%E5%8D%A1-%E9%81%8A%E6%88%B2%E5%9F%BA%E6%9C%AC/1202141865685634"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-20-11",
-      "date": "2026-12-20",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "ANANTA Explained: Everything About This MASSIVE Open World RPG（YouTube频道）",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "网红全景解析视频：覆盖世界观、角色切换、声望成长与商业化",
-      "summary": "视频系统讲解《无限大》的新启与重霄世界、ACD 对策局剧情、可玩角色与切换、声望成长、NPC 日常与关系、武术与环境战斗、载具探索、支线活动、自定义与商业化。💡 策略拆解：以长视频深度解析满足核心玩家信息饥渴，强化“内容密度高”的认知并为上线前预约蓄水。",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=-9a6mCS6ILI"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-20-08",
-      "date": "2026-12-20",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "Ananta Explained: China's Free Answer to GTA 6（YouTube频道）",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "网红对比视频：将《无限大》定位为“免费版 GTA 6”，并列出上线四大风险",
-      "summary": "视频以2700万预约数据切入，讨论《无限大》是否真像 GTA、摆荡玩法、是否抽卡、开发团队，以及上线可能出问题的四个环节，并提到商店页存在随机道具。💡 策略拆解：借 GTA 6 话题势能抢占“免费开放世界”心智，同时以风险清单建立客观人设，吸引观望型 PC 玩家首发试玩。",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=c3Nq2lVVRes"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-20-07",
-      "date": "2026-12-20",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "Can Your PC or Phone Even Run ANANTA?（YouTube频道）",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "网红配置解析视频：上线前 Steam 配置仍为 TBD，移动端要求未公布",
-      "summary": "视频指出距上线不足一个月，Steam 最低与推荐配置仍显示 TBD，官方也未公布 Android 硬件要求，仅 App Store 标注 iOS 15 或更高，并讨论存储与移动端现实问题。💡 策略拆解：抓住玩家最关心的“能不能跑”决策痛点，以配置悬念制造讨论热度，同时倒逼官方尽快释放配置信息以稳定首发预期。",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=mwNMtMB7yMs"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-20-12",
-      "date": "2026-12-19",
-      "end_date": "",
-      "region": "overseas",
-      "type": "community",
-      "platforms": [
-        "Threads",
-        "Discord"
-      ],
-      "title": "Threads 玩家自建《无限大》Discord社群招募",
-      "summary": "Threads用户@vchkgames发帖邀请玩家加入《无限大》Discord群组，频道涵盖组队养成、主线与活动剧情讨论、二创动画漫画、官方消息、兑换码与漫展联动资讯，并预告1月15日全球同步开服。💡 策略拆解：玩家自发社群在公测前完成用户沉淀，为上线首日的组队与联机活动预建关系链。",
-      "sources": [
-        {
-          "name": "Threads",
-          "url": "https://www.threads.com/@vchkgames"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "社区活动"
-    },
-    {
-      "id": "ananta-action-2026-12-19-06",
-      "date": "2026-12-19",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "YouTube 频道（未具名）",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "ANANTA Killed Character Gacha!! Here's How",
-      "summary": "YouTube 频道发布《无限大》商业化分析视频，聚焦“无角色抽卡”模式如何通过外观付费盈利，并讨论其对竞品的威胁与潜在风险。💡 策略拆解：第三方观点内容放大“不抽卡”差异化卖点，帮助官方在核心二游受众中建立“行业颠覆者”认知。",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=32vUfxCCcHI"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-19-07",
-      "date": "2026-12-19",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "YouTube 创作者（频道名未显示）",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Ananta Is Everything GTA 6 PC Players Wanted... (Here's the Catch)",
-      "summary": "视频将《无限大》与 GTA 6 对比，强调其 PC/PS5/移动端同步免费上线、1700 万预注册与 12 月 7 日新预告，同时指出战斗、城市、付费与完成度仍待验证。💡 策略拆解：借 GTA 6 话题做对比型内容，吸引 PC 开放世界玩家关注并制造“免费替代”讨论。",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=-hS_Jj9gQZw"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-19-06",
-      "date": "2026-12-19",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "YouTube 创作者（频道名未显示）",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Ananta – The Upcoming Open-World Game! (Jan 15, 2027)",
-      "summary": "视频以时间轴形式梳理《无限大》2027 年 1 月 15 日上线、PS5/PC/iOS/Android 平台、新启与凌云双城、驾驶/摆荡/功夫战斗及“无角色抽卡”等核心卖点。💡 策略拆解：面向信息型玩家的清单式内容，强化“无抽卡+免费”差异化认知。",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=mBjKV-jODPo"
-        },
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=7QmtuGin2LA"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-19-05",
-      "date": "2026-12-19",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "YouTube 创作者（频道名未显示）",
-      "views": "",
-      "is_sponsored": true,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "ANANTA - New Gameplay Details, 100+ NPC Stories & Launch Rewards!",
-      "summary": "该视频为《无限大》官方赞助内容，汇总开发者采访、中文/日文玩法信息、角色养成、开放世界活动、PC 配置与预注册奖励，并明确标注“This video is sponsored by ANANTA”。💡 策略拆解：以深度信息整合型商单覆盖硬核调研用户，强化上线前信息密度与预注册转化。",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=pRKePb5Ly_I"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-19-04",
-      "date": "2026-12-19",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "YouTube 创作者（频道名未显示）",
-      "views": "",
-      "is_sponsored": true,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "I Can't Believe What I Just Saw in the ANANTA Trailer!",
-      "summary": "该视频为《无限大》官方赞助的预告片 Reaction，拆解城市探索、功夫战斗、摆荡与角色专属玩法，并明确标注“ANANTA for sponsoring this video”。💡 策略拆解：以 Reaction 形式做付费商单，借情绪化标题与“什么都能做”卖点触达开放世界泛用户。",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=7RTDykzCXIw"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-18-12",
-      "date": "2026-12-18",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "REACTING to Ananta Gameplay Trailer (YouTube)",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Reaction 视频评论区出现“发售仅剩5周、看起来疯狂”的高期待情绪",
-      "summary": "YouTube 视频《REACTING to Ananta Gameplay Trailer》评论区出现“Most Excited I've Been for a Game in a While!”与“Ananta Releases in 5 Weeks and Looks Insane”等高期待留言。💡 策略拆解：Reaction 生态的评论区情绪可作为发售前热度温度计，官方可借势在同类视频下投放预约链接或激励计划扩大转化。",
-      "sources": [
-        {
-          "name": "YouTube - REACTING to Ananta Gameplay Trailer",
-          "url": "https://www.youtube.com/watch?v=EaVrS--q0ww"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-18-11",
-      "date": "2026-12-18",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "REACTION TO ANANTA (YouTube)",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Reaction 视频称“手握超一小时素材”，预热2027上线",
-      "summary": "YouTube 视频《REACTION TO ANANTA - Gameplay Trailer before 2027 Release》以“2027快到了，ANANTA也快来了”为情绪钩子，创作者称拥有超过一小时的素材可供后续内容。💡 策略拆解：Reaction 类内容以“倒计时+素材储备”建立追更预期，适合在发售前一个月持续占据推荐流，但转化路径较弱。",
-      "sources": [
-        {
-          "name": "YouTube - REACTION TO ANANTA",
-          "url": "https://www.youtube.com/watch?v=KTtdyLCKjqE"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-18-10",
-      "date": "2026-12-18",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "VTuber Nanally Colucci",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "VTuber Nanally Colucci 发布《无限大》实机预告 Reaction，关注角色切换与武器选择",
-      "summary": "VTuber Nanally Colucci 发布对《无限大》实机预告的首次反应视频，重点讨论城市、角色切换、武器选择与小游戏等要素。💡 策略拆解：VTuber Reaction 内容以人格化情绪反应触达二次元受众，属于低成本高亲和力的口碑扩散，但缺乏深度信息增量。",
-      "sources": [
-        {
-          "name": "YouTube - VTuber Nanally Colucci",
-          "url": "https://www.youtube.com/watch?v=JJEtZQjdWFc"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-18-09",
-      "date": "2026-12-18",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "IGN",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "IGN"
-      ],
-      "title": "IGN 发布《无限大》预告拆解，确认非角色抽卡、聚焦外观与载具",
-      "summary": "IGN 视频《ANANTA Gameplay Trailer Breakdown & Burning Questions》分析最新实机，涵盖摆荡与“失控马桶”等移动机制、可定制载具、武术连招，以及 ACD 特工 Taffy、Richie、Seymour 的独特玩法；并引述 Naked Rain 确认本作不做角色抽卡，转向服装、载具与家园外观付费。💡 策略拆解：借权威媒体背书固化“非抽卡”商业模式认知，降低玩家对网易付费套路的戒心，同时用猎奇移动机制制造社交传播点。",
-      "sources": [
-        {
-          "name": "IGN",
-          "url": "https://www.ign.com/videos/ananta-gameplay-trailer-breakdown-burning-questions"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-18-08",
-      "date": "2026-12-18",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "ANANTA Before Launch (YouTube)",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "上线前解析视频拆解 PS5 9.99美元补给包、Spotlight Invitations 与联机机制",
-      "summary": "YouTube 视频《ANANTA Before Launch: The PS5 Pack, Spotlight Invitations and Co-op》分章节解析免费游戏的9.99美元 PS5 包内容、未说明用途的“Spotlight Invitations”道具，以及 Steam 与 PlayStation 联机差异，并附上一期抽奖获奖者公布。💡 策略拆解：针对付费包与联机规则的信息真空做“购买决策辅助”内容，既服务高意向主机玩家，也通过抽奖互动维持频道粘性。",
-      "sources": [
-        {
-          "name": "YouTube - ANANTA Before Launch",
-          "url": "https://www.youtube.com/watch?v=wT5djGmJzac"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-18-07",
-      "date": "2026-12-18",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "Ananta COMPLETE Launch Guide (YouTube)",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "上线指南视频强调“告别抽卡自动巡航”，主打双城与武术战斗",
-      "summary": "YouTube 视频《Ananta COMPLETE Launch Guide! Everything You Need To Know Before Playing!》介绍《无限大》为 Naked Rain 与网易出品的免费都市开放世界 RPG，首发含 Nova City 与 Chongxiao 两座城市、环境万物皆可作武器的武术战斗，并对比传统抽卡游戏的“体力/50-50 卡池”疲劳感，强调本作走非抽卡路线。💡 策略拆解：以“反抽卡”为差异化卖点精准打击二次元抽卡疲劳人群，上线指南形式承接搜索流量并引导 PS5 预购。",
-      "sources": [
-        {
-          "name": "YouTube - Ananta COMPLETE Launch Guide",
-          "url": "https://www.youtube.com/watch?v=E3tS9A-SMaU"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-18-06",
-      "date": "2026-12-18",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "MAC's Tempest (YouTube)",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "MAC's Tempest 将8分钟官方预告浓缩为3分钟玩法展示，并导流 Discord 社区",
-      "summary": "YouTube 频道 MAC's Tempest 发布《Is ANANTA the Open-World Anime RPG We've Been Waiting For?》，把8分钟 Game Overview Trailer 剪辑为3分钟玩法集锦，展示 Nova City 探索与队长玩法，并邀请观众加入其 Discord 服务器“MAC's Tempest”及预约游戏。💡 策略拆解：以“浓缩版预告”降低新观众观看门槛，同时用 Discord 社群沉淀高意向用户，属于创作者自建私域的中层 KOL 打法。",
-      "sources": [
-        {
-          "name": "YouTube - MAC's Tempest",
-          "url": "https://www.youtube.com/watch?v=kBqtIoF7W5g"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
       "id": "ananta-reddit-community-20261218",
       "date": "2026-12-18",
       "end_date": "2027-01-15",
@@ -459,92 +61,12 @@
       "region_label": "海外",
       "type": "community",
       "type_label": "社区活动",
-      "platforms": [
-        "Reddit (r/AnantaOfficial)"
-      ],
+      "platforms": ["Reddit (r/AnantaOfficial)"],
       "title": "Reddit r/AnantaOfficial 围绕角色物料、无抽卡商业化与倒计时高频讨论",
-      "summary": "海外官方 subreddit（2024-11 创立）近期密集沉淀官方角色物料帖（Mechanika、Mimiko 等）、“无抽卡与付费模式”解析讨论、战斗机制争议帖以及“距离公测还有 28 天”倒计时热梗。💡 策略拆解：核心玩家在 Reddit 已形成自发二创与机制辩论，官方需在公测前持续释放明确商业化与战斗深度信息以对冲质疑。",
+      "summary": "海外官方 subreddit（2024-11 创立）近期密集沉淀官方角色物料帖（Mechanika、Mimiko 等）、“无抽卡与付费模式”解析讨论、战斗机制争议帖以及倒计时热梗。💡 策略拆解：核心玩家在 Reddit 已形成自发讨论与机制辩论，给中东博主写 Brief 时可主动回应战斗与商业化细节以对冲质疑。",
       "sources": [
-        {
-          "name": "r/AnantaOfficial",
-          "url": "https://www.reddit.com/r/AnantaOfficial/"
-        }
+        {"name": "r/AnantaOfficial", "url": "https://www.reddit.com/r/AnantaOfficial/"}
       ]
-    },
-    {
-      "id": "ananta-action-2026-12-21-04",
-      "date": "2026-12-16",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "iammordant",
-      "views": "5,626",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "iammordant 盘点《Ananta》12月前两周全部动态：营销启动、PS5独占疑云与3000万预约",
-      "summary": "视频梳理《Ananta》12月前两周动态，包括营销正式启动、PS5独占传闻、3000万预约、预购付费包、广告投放与角色名公布等章节，播放量5,626。💡 策略拆解：社区型资讯聚合UP主以高频更新承接搜索流量，帮助观望玩家建立“营销已认真启动”的信任感。",
-      "sources": [
-        {
-          "name": "YouTube - iammordant",
-          "url": "https://www.youtube.com/watch?v=qFClfo1jq9c"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-20-12",
-      "date": "2026-12-16",
-      "end_date": "",
-      "region": "overseas",
-      "type": "community",
-      "platforms": [
-        "Facebook"
-      ],
-      "title": "Facebook 游戏群组与主页密集转发《无限大》3000万预约与上线信息",
-      "summary": "PS5 Game News、PS5 Gamers、GTA 6 Community 等 Facebook 群组及 GameHero、GTA 6 Daily Digest 等主页密集转发《无限大》3000万预约、无抽卡与1月15日上线信息，评论区围绕“免费预约 vs 付费预购”展开争论。💡 策略拆解：借 GTA 6 相关社群的高活跃讨论完成低成本扩散，用“免费 vs 付费”对比话题放大声量并触达主机与开放世界泛用户。",
-      "sources": [
-        {
-          "name": "Facebook - PS5 Game News",
-          "url": "https://www.facebook.com/groups/1922159275269618/posts/2409327673219440"
-        },
-        {
-          "name": "Facebook - GameHero",
-          "url": "https://www.facebook.com/TopWarzoneMoments/posts/over-30-million-players-have-already-pre-registered-for-ananta-an-upcoming-free/1868096948217330"
-        },
-        {
-          "name": "Facebook - GTA 6 Daily Digest",
-          "url": "https://www.facebook.com/gta6dailydigest/posts/ananta-the-free-open-world-game-everyone-calls-anime-gta-just-passed-30-million-/122125629375410046"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "社区活动"
-    },
-    {
-      "id": "ananta-action-2026-12-20-11",
-      "date": "2026-12-16",
-      "end_date": "",
-      "region": "overseas",
-      "type": "community",
-      "platforms": [
-        "Facebook"
-      ],
-      "title": "PS5 Game News / PS5 Gamers 群组转发《Ananta》全球上线信息",
-      "summary": "Sadhana Verma在PS5 Game News与PS5 Gamers两个Facebook群组发帖，列出《Ananta》免费游玩、PS5/PC/iOS/Android平台与2027年1月15日发售信息及核心玩法要点（帖文标题误写为1月14日）。💡 策略拆解：通过主机玩家群组的低成本转发覆盖PS5潜在用户，为平台预购导流。",
-      "sources": [
-        {
-          "name": "Facebook",
-          "url": "https://www.facebook.com/groups/1922159275269618/posts/2409327673219440"
-        },
-        {
-          "name": "Facebook",
-          "url": "https://www.facebook.com/groups/665865596237233/posts/1003450489145407"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "社区活动"
     },
     {
       "id": "ananta-x-worldview-20261216",
@@ -554,107 +76,39 @@
       "region_label": "海外",
       "type": "community",
       "type_label": "社区活动",
-      "platforms": [
-        "X (@Ananta_EN)"
-      ],
+      "platforms": ["X (@Ananta_EN)"],
       "title": "海外官方账号连载「混沌」世界观档案与新角色介绍",
-      "summary": "12月12日至16日，@Ananta_EN 在 X 平台接连释出“混沌（Chaos）”核心世界观基础档案及角色 Anonym 介绍，持续承接预告片流量并维持上线前日常讨论度。💡 策略拆解：公测前一个月用轻量化图文连载高频“喂料”，低成本维系海外核心粉丝活跃度并为二创提供人设素材。",
+      "summary": "12月12日至16日，@Ananta_EN 在 X 平台接连释出“混沌（Chaos）”核心世界观基础档案及角色 Anonym 介绍，持续承接预告片流量并维持上线前日常讨论度。💡 策略拆解：轻量化图文连载持续为创作者提供二创与资讯口播的人设素材。",
       "sources": [
-        {
-          "name": "Ananta Cafe 汇总",
-          "url": "https://ananta.cafe/news/"
-        }
+        {"name": "Ananta Cafe 汇总", "url": "https://ananta.cafe/news/"}
       ]
     },
     {
-      "id": "ananta-action-2026-12-20-10",
+      "id": "ananta-kol-ar-mobile-gta6-20261215",
       "date": "2026-12-15",
       "end_date": "",
-      "region": "overseas",
-      "type": "community",
-      "platforms": [
-        "Facebook",
-        "Instagram"
-      ],
-      "title": "海外社群与媒体账号密集转发3000万预约与「无角色抽卡」卖点",
-      "summary": "GameHero、GTA 6 Daily Digest、noobs 等账号在 Facebook/Instagram 转发3000万预约与「角色不锁抽卡」信息，评论区围绕「免费注册 vs GTA6 付费预售」展开对比讨论（单帖233赞、75评论）。💡 策略拆解：借 GTA6 话题流量做免费 vs 付费的对比叙事，把预约数字变成海外玩家自发争论的社交货币。",
-      "sources": [
-        {
-          "name": "Facebook - GameHero",
-          "url": "https://www.facebook.com/TopWarzoneMoments/posts/over-30-million-players-have-already-pre-registered-for-ananta-an-upcoming-free-/1868096948217330"
-        },
-        {
-          "name": "Facebook - GTA 6 Daily Digest",
-          "url": "https://www.facebook.com/gta6dailydigest/posts/ananta-the-free-open-world-game-everyone-calls-anime-gta-just-passed-30-million/122125629375410046"
-        },
-        {
-          "name": "Instagram - noobs",
-          "url": "https://www.instagram.com/reel/Dg5OHn3NZFr"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "社区活动"
-    },
-    {
-      "id": "ananta-action-2026-12-19-12",
-      "date": "2026-12-15",
-      "end_date": "",
-      "region": "overseas",
-      "type": "community",
-      "platforms": [
-        "Facebook"
-      ],
-      "title": "GTA 6 Daily Digest 社群转发《无限大》3000万预约并引发付费对比讨论",
-      "summary": "Facebook 群组 GTA 6 Daily Digest 转发《无限大》突破3000万预约、无抽卡与1月15日上线信息，获251赞、96评论、20分享；评论区出现“3000万免费预约 vs GTA6 3250万付费预购”的对比讨论。💡 策略拆解：借GTA社群的高活跃度实现跨圈层曝光，免费预约与付费预购的对比讨论反而强化了《无限大》的性价比认知。",
-      "sources": [
-        {
-          "name": "Facebook - GTA 6 Daily Digest",
-          "url": "https://www.facebook.com/gta6dailydigest/posts/ananta-the-free-open-world-game-everyone-calls-anime-gta-just-passed-30-million-/122125629375410046"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "社区活动"
-    },
-    {
-      "id": "ananta-action-2026-12-19-03",
-      "date": "2026-12-15",
-      "end_date": "",
-      "region": "overseas",
-      "type": "content",
-      "platforms": [
-        "YouTube",
-        "PlayStation Store"
-      ],
-      "title": "PlayStation Asia 发布《无限大》PS5实机预告并开启PS5预购",
-      "summary": "PlayStation Asia 官方频道发布《无限大》PS5 Gameplay Trailer，宣布PS5全球预购开启，视频播放量约23.6万、点赞3.8K；预告展示队长身份、影响力成长、武术战斗与角色切换等核心玩法。💡 策略拆解：借PlayStation第一方渠道背书强化主机端可信度，预购开启配合预告投放直接承接预约流量向付费转化。",
-      "sources": [
-        {
-          "name": "YouTube - PlayStation Asia",
-          "url": "https://www.youtube.com/watch?v=nzeg4tW_6U4"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "官方宣发"
-    },
-    {
-      "id": "ananta-action-2026-12-18-02",
-      "date": "2026-12-15",
-      "end_date": "",
-      "region": "overseas",
-      "type": "community",
-      "platforms": [
-        "Facebook"
-      ],
-      "title": "GTA 6 Daily Digest 发起“你会尝试吗”投票，评论区聚焦免费预约与付费预购对比",
-      "summary": "Facebook 账号 GTA 6 Daily Digest 发布《无限大》预约破3000万消息并提问“你会尝试吗”，帖文获233次反应、75条评论、17次分享；评论区围绕“免费注册 vs GTA6 付费预购”展开争论，并质疑预约留存率。💡 策略拆解：借 GTA6 话题流量池进行对比式曝光，将“免费+非抽卡”定位植入竞品受众讨论，但评论区争议也暴露预约数字与真实付费意愿的转化风险。",
-      "sources": [
-        {
-          "name": "Facebook - GTA 6 Daily Digest",
-          "url": "https://www.facebook.com/gta6dailydigest/posts/ananta-the-free-open-world-game-everyone-calls-anime-gta-just-passed-30-million/122125629375410046"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "社区活动"
+      "region": "mena",
+      "region_label": "中东/阿语",
+      "language": "ar",
+      "type": "influencer",
+      "type_label": "网红/KOL",
+      "creator": "阿语移动端博主（待抓取回填）",
+      "views": "待抓取",
+      "is_sponsored": false,
+      "platforms": ["YouTube", "阿语圈"],
+      "title": "أقوى لعبه تشبه GTA6 للموبايل قريبا ANANTA",
+      "summary": "阿语创作者发布移动端导向推介视频，以“最强类 GTA 6 手机端大作即将上线”切入城市飙车与动作玩法；由于担心观众误判为 GTA 6 手游版，博主在简介特意加入免责声明澄清其为独立游戏。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": ["GTA 6 对比", "手机端多端"],
+        "hook": "标题直打「类 GTA 6 + 手机端可玩」，强抓中东大众手游流量",
+        "audience": "中东 Android / iOS 泛开放世界手游玩家",
+        "sentiment": "正向期待",
+        "risk": "易误导评论区以为是 GTA 6 手游版，博主被迫在简介写免责澄清",
+        "cta": "结尾反问“你觉得它能成 GTA 强力对手吗？”，拉升评论区站队争论",
+        "mena_tip": "手机端可玩极契合中东大众手游盘；给阿语博主写 Brief 可保留多端开放世界与飙车钩子，但必须前置强调 ANANTA 独立 IP 身份防预期翻车。"
+      },
+      "sources": []
     },
     {
       "id": "ananta-kol-bluesquadron-ad-20261215",
@@ -662,308 +116,28 @@
       "end_date": "",
       "region": "overseas",
       "region_label": "海外",
+      "language": "en",
       "type": "influencer",
       "type_label": "网红/KOL",
       "creator": "Blue Squadron Live (@bluesquadronlive)",
       "views": "Shorts 推广",
       "is_sponsored": true,
-      "platforms": [
-        "YouTube Shorts"
-      ],
+      "platforms": ["YouTube Shorts"],
       "title": "付费商单 #ad：Blue Squadron Live 发布短视频预热《无限大》",
-      "summary": "YouTube 创作者 Blue Squadron Live 发布标明“Includes paid promotion”的短视频（#ANANTA #anantagame #anantapreorder #ad），以“玩家期待的二次元 GTA”作为切入点引导预约。💡 策略拆解：公测倒计时阶段配合长视频同步铺设 Shorts 商单，用强对比标签低成本抓取泛游戏短平快曝光。",
+      "summary": "YouTube 创作者 Blue Squadron Live 发布标明“Includes paid promotion”的短视频（#ANANTA #anantagame #anantapreorder #ad），以“玩家期待的二次元 GTA”切入引导预约。",
+      "content_insight": {
+        "format": "Shorts",
+        "hook_tags": ["GTA 6 对比", "公测/预约福利"],
+        "hook": "用「玩家期待的二次元 GTA」短平快切入，搭配 #anantapreorder #ad 标签",
+        "audience": "YouTube Shorts 泛游戏短视频受众",
+        "sentiment": "正向期待",
+        "risk": "短视频信息密度低，容易把游戏简单框死在「二次元 GTA」单一印象里",
+        "cta": "付费推广标识叠加预约话题标签，直接承接轻量化曝光转化",
+        "mena_tip": "公测倒计时可复用 15~30 秒 TikTok/Shorts 对比钩子脉冲铺量，中东版可配合阿语热曲与漂移/城市穿梭画面拉高完播。"
+      },
       "sources": [
-        {
-          "name": "YouTube Shorts",
-          "url": "https://www.youtube.com/shorts/ZV2_SxJYVTQ"
-        }
+        {"name": "YouTube Shorts", "url": "https://www.youtube.com/shorts/ZV2_SxJYVTQ"}
       ]
-    },
-    {
-      "id": "ananta-action-2026-12-19-08",
-      "date": "2026-12-14",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "비이퐁 BiiiPong (2.45K订阅)",
-      "views": "1,148",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "韩语频道 BiiiPong 将《无限大》列入2027年1月新作总览并确认韩语配音字幕",
-      "summary": "韩国频道 BiiiPong 在2027年1月新作游戏总览中介绍《无限大》1月15日上线、PC/PS5/安卓/iOS平台及韩语语音与字幕支持，播放量1,148。💡 策略拆解：韩语区新作盘点内容承担区域市场认知教育，韩语本地化信息是韩国玩家决策关键，属自然传播。",
-      "sources": [
-        {
-          "name": "YouTube - 비이퐁 BiiiPong",
-          "url": "https://www.youtube.com/watch?v=BmKNPYhYxbE"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-19-05",
-      "date": "2026-12-14",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "Kaixi",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Kaixi 周报预览：无抽卡机制与1月15日全球上线信息汇总",
-      "summary": "Kaixi 在周报预览视频中介绍《无限大》1月15日全球上线、无角色抽卡、扮演对策局局长并靠成为网红拯救世界等核心卖点，播放量未标注。💡 策略拆解：面向泛二次元用户的“信息汇总型”内容，以无抽卡为钩子降低入坑门槛认知，属于自然传播。",
-      "sources": [
-        {
-          "name": "YouTube - Kaixi",
-          "url": "https://www.youtube.com/watch?v=3B7dSDwwF_4"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-20-02",
-      "date": "2026-12-13",
-      "end_date": "",
-      "region": "global",
-      "type": "community",
-      "platforms": [
-        "官网",
-        "腾讯新闻",
-        "17173"
-      ],
-      "title": "全球预约突破3000万，解锁100万象券并冲刺3500万角色服装",
-      "summary": "官方宣布全球预约人数突破3000万，解锁对应里程碑的100万象券奖励，并将下一目标定为发售前3500万预约，达成后发放限定角色服装；预约增长轨迹为8月gamescom 1700万→11月1日2600万→12月8日2790万→12月13日3000万。💡 策略拆解：用阶梯式里程碑奖励制造社交传播与紧迫感，把预约数字转化为上线前的持续声量。",
-      "sources": [
-        {
-          "name": "腾讯新闻",
-          "url": "https://news.qq.com/rain/a/20261214A0FMEK00"
-        },
-        {
-          "name": "17173",
-          "url": "https://news.17173.com/content/12142026/110023362.shtml"
-        },
-        {
-          "name": "中华网",
-          "url": "https://tech.china.com/articles/20261214/202612141995882.html"
-        }
-      ],
-      "region_label": "全球同步",
-      "type_label": "社区活动"
-    },
-    {
-      "id": "ananta-action-2026-12-19-01",
-      "date": "2026-12-13",
-      "end_date": "",
-      "region": "global",
-      "type": "content",
-      "platforms": [
-        "官网",
-        "Steam",
-        "PlayStation Store",
-        "App Store",
-        "Google Play"
-      ],
-      "title": "《无限大》全球预约突破3000万，解锁100万象券并冲刺3500万角色服装档位",
-      "summary": "网易宣布《无限大》全球预约人数突破3000万，解锁100万象券奖励，并将下一目标定为3500万预约以解锁限定角色服装；游戏定档2027年1月15日全球上线，登陆PS5、PC、iOS和安卓，免费游玩。💡 策略拆解：以阶梯式预约里程碑制造社交传播与FOMO，将预约量转化为上线首日DAU蓄水池，同时用外观奖励强化“非抽卡”商业化认知。",
-      "sources": [
-        {
-          "name": "网易订阅",
-          "url": "https://www.163.com/dy/article/LE2I1ONO0526K1KN.html"
-        },
-        {
-          "name": "中华网",
-          "url": "https://tech.china.com/articles/20261214/202612141995882.html"
-        },
-        {
-          "name": "出海网",
-          "url": "https://www.yfchuhai.com/article/10229764.html"
-        }
-      ],
-      "region_label": "全球同步",
-      "type_label": "官方宣发"
-    },
-    {
-      "id": "ananta-action-2026-12-19-12",
-      "date": "2026-12-13",
-      "end_date": "",
-      "region": "overseas",
-      "type": "community",
-      "creator": "",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "X"
-      ],
-      "title": "Red 在 X 转发《无限大》预注册链接",
-      "summary": "用户 Red 在 X 发布《无限大》预注册链接，卡片显示官网“Urban Open World RPG，2027 年 1 月 15 日全球上线”信息。💡 策略拆解：KOC/普通用户自发转发预注册链接，属于低成本社交裂变触点。",
-      "sources": [
-        {
-          "name": "X",
-          "url": "https://x.com/redsolus/status/2132056383357165709"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "社区活动"
-    },
-    {
-      "id": "ananta-action-2026-12-19-09",
-      "date": "2026-12-13",
-      "end_date": "",
-      "region": "overseas",
-      "type": "community",
-      "creator": "",
-      "views": "",
-      "is_sponsored": false,
-      "platforms": [
-        "Facebook"
-      ],
-      "title": "GameHero 发布《无限大》3000 万预注册与“动漫版 GTA”社区帖",
-      "summary": "GameHero 在 Facebook 发帖称《无限大》预注册超 3000 万，强调双城灵感来自上海/东京/杭州、角色不锁抽卡、8 分钟实机预告 YouTube 播放超 500 万，并引导 2027 年 1 月 15 日免费上线。💡 策略拆解：借高热度社区页放大预注册里程碑与“无抽卡”卖点，触达 GTA/开放世界泛用户。",
-      "sources": [
-        {
-          "name": "Facebook",
-          "url": "https://www.facebook.com/TopWarzoneMoments/posts/over-30-million-players-have-already-pre-registered-for-ananta-an-upcoming-free-/1868096948217330"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "社区活动"
-    },
-    {
-      "id": "ananta-action-2026-12-19-03",
-      "date": "2026-12-13",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "Kratos1 (1.76K订阅)",
-      "views": "184",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "ANANTA The Next GTA Style Open World Game Coming to Mobile!",
-      "summary": "Kratos1 发布视频将《无限大》定位为“动漫版 GTA 风格开放世界手游”，强调 2027 年 1 月 15 日全球上线与免费游玩。💡 策略拆解：借 GTA 类比降低认知门槛，面向移动端泛用户做预注册转化。",
-      "sources": [
-        {
-          "name": "YouTube",
-          "url": "https://www.youtube.com/watch?v=UplbSRnASSI"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-18-05",
-      "date": "2026-12-13",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "GaminSapiens (3.87K订阅)",
-      "views": "91 views",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "GaminSapiens 制作“三年预告片并排对比”视频，梳理《无限大》从 Project Mugen 到 ANANTA 的演变",
-      "summary": "YouTube 频道 GaminSapiens 发布《Three Years of ANANTA Trailers, Side by Side》，将2023年 Project Mugen 首曝、2026年8月定档预告与12月8日游戏内容介绍并排对比，引用 Gcores、Famitsu、TechRadar 等采访与 B站战斗改版信息。💡 策略拆解：面向核心考据型玩家的长线内容，通过“三年演变”叙事强化项目可信度与期待管理，属于社区自发深度内容而非付费商单。",
-      "sources": [
-        {
-          "name": "YouTube - GaminSapiens",
-          "url": "https://www.youtube.com/watch?v=yLlmUFAe76A"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-18-04",
-      "date": "2026-12-13",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "TheGamingRevolution (Instagram)",
-      "views": "2 likes",
-      "is_sponsored": false,
-      "platforms": [
-        "Instagram"
-      ],
-      "title": "TheGamingRevolution 发布《无限大》预告拆解短视频，强调“100小时开放世界免费”",
-      "summary": "Instagram 创作者 TheGamingRevolution 发布 Reel 拆解《无限大》预告，突出“100小时开放世界在 PS5/PC/移动端免费”，并介绍队长成为网红拯救世界、Taffy 配送与巨型摩托锤、Richie 警察巡逻、Seymour 黑客等角色职业玩法，附预约链接。💡 策略拆解：以“免费+超长内容量”为钩子做短视频切片传播，用角色差异化职业吸引泛开放世界用户，预约链接直接承接转化。",
-      "sources": [
-        {
-          "name": "Instagram - TheGamingRevolution",
-          "url": "https://www.instagram.com/reel/Dg5bf5nBmEs"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
-    },
-    {
-      "id": "ananta-action-2026-12-18-03",
-      "date": "2026-12-13",
-      "end_date": "",
-      "region": "overseas",
-      "type": "community",
-      "platforms": [
-        "Discord"
-      ],
-      "title": "NTE Global 官方 Discord 社区热议《无限大》商业化担忧",
-      "summary": "NTE Global 官方 Discord 服务器（37.1万成员）的 nte-chat 频道出现“Monetization concerns for Ananta”讨论帖，玩家担忧网易过往运营（如《机动都市阿尔法》抽卡皮肤概率与关服历史）导致外观付费墙过重，同时肯定主角有独立人格而非失忆自设。💡 策略拆解：竞品社区成为负面口碑发酵场，网易需在上线前通过透明化外观定价与长期运营承诺来对冲“网易式商业化”信任赤字。",
-      "sources": [
-        {
-          "name": "Discord - NTE Global Official",
-          "url": "https://discord.com/topics/1224197062699126886/1581287503175090318"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "社区活动"
-    },
-    {
-      "id": "ananta-action-2026-12-18-01",
-      "date": "2026-12-13",
-      "end_date": "",
-      "region": "global",
-      "type": "community",
-      "platforms": [
-        "Facebook"
-      ],
-      "title": "《无限大》全球预约突破3000万，社区群组发起庆祝转发",
-      "summary": "《无限大》全球预约人数突破3000万，Facebook 社区群组“Ananta NA & Global Community”成员发帖庆祝并附官网预约链接，帖文获13次互动。💡 策略拆解：利用预约里程碑在核心社区制造庆祝氛围，以社交转发低成本拉动剩余预约缺口，瞄准已关注但未注册的潜在玩家。",
-      "sources": [
-        {
-          "name": "Facebook - Ali Rago / Ananta NA & Global Community",
-          "url": "https://www.facebook.com/groups/619931370375191/posts/1215898127445176"
-        }
-      ],
-      "region_label": "全球同步",
-      "type_label": "社区活动"
-    },
-    {
-      "id": "ananta-action-2026-12-19-01",
-      "date": "2026-12-12",
-      "end_date": "",
-      "region": "overseas",
-      "type": "influencer",
-      "creator": "Tashbunny ✨ (@_tashbunny)",
-      "views": "3 likes / 16 comments",
-      "is_sponsored": true,
-      "platforms": [
-        "Instagram"
-      ],
-      "title": "Anime GTA 6 IS HEEEREEEEEEEE!!! #ananta #ad",
-      "summary": "Instagram 网红 Tashbunny 发布《无限大》Reel 短视频，以“Anime GTA 6”为噱头并明确标注 #ad 付费合作标签，互动量较低（3 赞、16 评论）。💡 策略拆解：通过中小型网红以“动漫版 GTA”标签进行低成本付费种草，瞄准 GTA 与二次元交叉受众，但互动数据表明该条投放转化效率有限。",
-      "sources": [
-        {
-          "name": "Instagram",
-          "url": "https://www.instagram.com/reel/Dg2QVZnBcX2"
-        }
-      ],
-      "region_label": "海外",
-      "type_label": "网红/KOL"
     },
     {
       "id": "ananta-kol-duktv-ad-20261211",
@@ -971,22 +145,27 @@
       "end_date": "",
       "region": "overseas",
       "region_label": "海外",
+      "language": "en",
       "type": "influencer",
       "type_label": "网红/KOL",
       "creator": "DukTV (43.1万订阅)",
       "views": "34.9万+",
       "is_sponsored": true,
-      "platforms": [
-        "YouTube",
-        "Twitch"
-      ],
+      "platforms": ["YouTube", "Twitch"],
       "title": "付费商单 #ad：DukTV 预告 Reaction 达 34.9 万播放，附官方 KOL 专属短链",
-      "summary": "43.1 万订阅创作者 DukTV 发布《We Finally Have Grand Theft ANIME! | Ananta Reveal Trailer REACTION》，明确标注 #Ananta #ad 并挂载网易专属归因下载/预约短链（anantakol.onelink.me/3LF1/a981o1d5）。💡 策略拆解：网易海外投放已启用专属 KOL 归因短链精准考核转化，选择高感染力反应类博主强打“二次元 GTA”大众心智。",
+      "summary": "43.1 万订阅创作者 DukTV 发布《We Finally Have Grand Theft ANIME! | Ananta Reveal Trailer REACTION》，标注 #Ananta #ad 并挂载网易专属归因短链（anantakol.onelink.me/3LF1/a981o1d5）。",
+      "content_insight": {
+        "format": "预告 Reaction",
+        "hook_tags": ["GTA 6 对比", "公测/预约福利"],
+        "hook": "情绪化标题直喊「Grand Theft ANIME」，借助真实反应放大实机画面冲击",
+        "audience": "英语区泛动作游戏与 Reaction 娱乐向观众",
+        "sentiment": "正向期待",
+        "risk": "过度强化 GTA 预期，可能让部分主机玩家对实机物理细节和自由度挑刺",
+        "cta": "简介挂官方专属归因短链 anantakol.onelink.me 精准追踪预约转化",
+        "mena_tip": "极佳商单样板：高情绪感染力 Reaction + 专属 OneLink 归因短链，适合中东腰头部娱乐主播用来冲刺首轮下载转化。"
+      },
       "sources": [
-        {
-          "name": "DukTV 原视频",
-          "url": "https://www.youtube.com/watch?v=pi38UUgXHIk"
-        }
+        {"name": "DukTV 原视频", "url": "https://www.youtube.com/watch?v=pi38UUgXHIk"}
       ]
     },
     {
@@ -997,25 +176,13 @@
       "region_label": "全球同步",
       "type": "community",
       "type_label": "社区活动",
-      "platforms": [
-        "Discord",
-        "#ananta-global-vanguards"
-      ],
+      "platforms": ["Discord", "#ananta-global-vanguards"],
       "title": "官方 Discord 成员破 21.5 万，#ananta-global-vanguards 持续承接官方公告",
-      "summary": "公开邀请页显示官方 Discord 服务器已达 215,970 成员（12月10日快照为 212,699 成员、48,575 在线），公告集中于 #ananta-global-vanguards 频道；Discord 公开话题区同步热议其“GTA+黑道圣徒+蜘蛛侠”混合玩法及无抽卡机制。💡 策略拆解：超 21 万核心私域盘是公测首日冷启动和组队留存的关键蓄水池，无抽卡定位有效降低欧美主机/PC 玩家抵触。",
+      "summary": "公开邀请页显示官方 Discord 服务器已达 215,970 成员（12月10日快照为 212,699 成员、48,575 在线），公告集中于 #ananta-global-vanguards 频道；公开话题区同步热议其“GTA+黑道圣徒+蜘蛛侠”混合玩法及无抽卡机制。💡 策略拆解：超 21 万核心私域盘验证了“混合玩法+无抽卡”对海外核心受众的吸引力，可作为中东博主评论区引导加群的现成阵地。",
       "sources": [
-        {
-          "name": "Discord 官方邀请页",
-          "url": "https://discord.com/invite/ananta"
-        },
-        {
-          "name": "Discord 话题区",
-          "url": "https://discord.com/topics/1285681279295029358/1580727807997120656"
-        },
-        {
-          "name": "Ananta Run 社区核查",
-          "url": "https://ananta.run/community/"
-        }
+        {"name": "Discord 官方邀请页", "url": "https://discord.com/invite/ananta"},
+        {"name": "Discord 话题区", "url": "https://discord.com/topics/1285681279295029358/1580727807997120656"},
+        {"name": "Ananta Run 社区核查", "url": "https://ananta.run/community/"}
       ]
     },
     {
@@ -1024,22 +191,27 @@
       "end_date": "",
       "region": "overseas",
       "region_label": "海外",
+      "language": "en",
       "type": "influencer",
       "type_label": "网红/KOL",
       "creator": "Asmongold TV (@AsmonTV)",
-      "views": "93万",
+      "views": "93.8万",
       "is_sponsored": false,
-      "platforms": [
-        "YouTube",
-        "Twitch"
-      ],
-      "title": "顶流主播 Asmongold Reaction 视频播放破 93 万（2 万赞）",
-      "summary": "顶流主播 Asmongold 切片频道发布《If GTA 6 and Spider-Man were one game》观看 PlayStation 版《无限大》实机预告，获得约 93 万播放与 2 万点赞（页面未标注商单）。💡 策略拆解：切中欧美顶流主播关注的“GTA 6 替代/竞品”超级话题实现破圈自来水传播，极大拉高非二次元 PC/主机受众认知。",
+      "platforms": ["YouTube", "Twitch"],
+      "title": "顶流主播 Asmongold Reaction 视频播放达 93.8 万（2 万赞）",
+      "summary": "顶流主播 Asmongold 切片频道发布《If GTA 6 and Spider-Man were one game》观看 PlayStation 版《无限大》实机预告，页面未标注商单。",
+      "content_insight": {
+        "format": "预告 Reaction",
+        "hook_tags": ["GTA 6 对比", "蜘蛛侠/都市移动"],
+        "hook": "采用「GTA 6 + 蜘蛛侠合二为一」双重顶流 IP 类比制造破圈点击",
+        "audience": "欧美非二次元 PC / 主机核心与顶流主播泛受众",
+        "sentiment": "正向期待",
+        "risk": "泛主机观众并非传统二游受众，对后续二次元人设与皮肤付费的包容度待观察",
+        "cta": "无硬广自然切片传播，靠高争议度对比标题和主播即时反应撬动评论",
+        "mena_tip": "双 IP 拼接类比已获近百万播放验证，中东可改写为「قراند + سبايدرمان（GTA + 蜘蛛侠）」同款标题框架测试泛男性主机盘点击率。"
+      },
       "sources": [
-        {
-          "name": "Asmongold TV",
-          "url": "https://www.youtube.com/watch?v=_uR2wCFgkC0"
-        }
+        {"name": "Asmongold TV", "url": "https://www.youtube.com/watch?v=_uR2wCFgkC0"}
       ]
     },
     {
@@ -1048,30 +220,29 @@
       "end_date": "",
       "region": "overseas",
       "region_label": "海外",
+      "language": "en",
       "type": "influencer",
       "type_label": "网红/KOL",
       "creator": "Aliciaxdeath (VTuber)",
       "views": "7.5万+",
       "is_sponsored": false,
-      "platforms": [
-        "YouTube",
-        "Twitch"
-      ],
+      "platforms": ["YouTube", "Twitch"],
       "title": "VTuber Aliciaxdeath 连续跟进反应《无限大》8 分钟总览预告",
-      "summary": "海外 VTuber 创作者 Aliciaxdeath 发布总览预告 Reaction 视频获 7.5 万+ 播放与 2.4K 点赞；此前 10 月定档预告反应获 6.9 万播放、去年实机长预告反应获 3.5 万+ 播放，形成连续追更效应。💡 策略拆解：英语区 VTuber 圈层对高规格都市二次元题材具备强自发追更惯性，适合在公测期组织多场联播接力。",
+      "summary": "海外 VTuber 创作者 Aliciaxdeath 发布总览预告 Reaction 视频获 7.5 万+ 播放（2.4K 点赞）；此前 10 月定档预告获 6.9 万播放、去年实机长预告获 3.5 万+ 播放，形成连续追更效应。",
+      "content_insight": {
+        "format": "预告 Reaction",
+        "hook_tags": ["角色/世界观", "公测/预约福利"],
+        "hook": "依托角色人设与多期连续追更，与粉丝建立上线前共同期待感",
+        "audience": "英语区 VTuber 粉丝与高规格二次元核心受众",
+        "sentiment": "正向期待",
+        "risk": "单期跨圈层破圈能力偏弱，主要沉淀存量二次元核心盘",
+        "cta": "无付费外链，靠系列化追更维持频道与游戏话题的长尾粘性",
+        "mena_tip": "验证了「连续追更」的蓄水价值，中东可锁定高粘性动漫/游戏垂类博主签「公测前预热 + 开服试玩 + 首周体验」三连合作。"
+      },
       "sources": [
-        {
-          "name": "12月总览 Reaction",
-          "url": "https://www.youtube.com/watch?v=CzA-T0jmcW0"
-        },
-        {
-          "name": "10月定档 Reaction",
-          "url": "https://www.youtube.com/watch?v=0PrNdHJDrCk"
-        },
-        {
-          "name": "25年长实机 Reaction",
-          "url": "https://www.youtube.com/watch?v=i9qN_qSHp9o"
-        }
+        {"name": "12月总览 Reaction", "url": "https://www.youtube.com/watch?v=CzA-T0jmcW0"},
+        {"name": "10月定档 Reaction", "url": "https://www.youtube.com/watch?v=0PrNdHJDrCk"},
+        {"name": "25年长实机 Reaction", "url": "https://www.youtube.com/watch?v=i9qN_qSHp9o"}
       ]
     },
     {
@@ -1082,16 +253,11 @@
       "region_label": "国内",
       "type": "collab",
       "type_label": "跨界联动",
-      "platforms": [
-        "网易云游戏"
-      ],
+      "platforms": ["网易云游戏"],
       "title": "网易云游戏联动：上线新 PV 同款免费 4K 壁纸与云端秒玩入口",
-      "summary": "新 PV 与 8 分钟实机发布次日，网易云游戏推出免费 4K 壁纸下载与免下载云端秒玩专题，承接玩家讨论热度。💡 策略拆解：依托集团内部云游戏渠道做低门槛转化与桌面渗透，既放大美术卖点又提前铺垫低配机型玩家承接。",
+      "summary": "新 PV 与 8 分钟实机发布次日，网易云游戏推出免费 4K 壁纸下载与免下载云端秒玩专题，承接玩家讨论热度。💡 策略拆解：低门槛高颜值壁纸适合打包给中东博主做“评论区发福利/领壁纸”的互动钩子。",
       "sources": [
-        {
-          "name": "网易云游戏",
-          "url": "https://cg.163.com/static/content/6b19b440444ac23bf1bfc41d"
-        }
+        {"name": "网易云游戏", "url": "https://cg.163.com/static/content/6b19b440444ac23bf1bfc41d"}
       ]
     },
     {
@@ -1100,76 +266,30 @@
       "end_date": "",
       "region": "overseas",
       "region_label": "海外",
+      "language": "multi",
       "type": "influencer",
       "type_label": "网红/KOL",
-      "creator": "Liloush31 / Niche Gamer",
-      "views": "2万+ (合计)",
+      "creator": "Liloush31 / Niche Gamer / Vyncent",
+      "views": "2万+ (多篇)",
       "is_sponsored": false,
-      "platforms": [
-        "YouTube",
-        "Twitch"
-      ],
+      "platforms": ["YouTube", "Twitch"],
       "title": "多语种腰部创作者跟进拆解 8 分钟总览预告",
-      "summary": "12月8日预告发布次日，法语/英语区博主 Liloush31（1.5 万播放）、垂直媒体 Niche Gamer（5.3K 播放）及 Vyncent Remethar（系列视频 18 万+、8 万+播放）等密集输出解析内容。💡 策略拆解：8 分钟高信息密度实机降低了创作者二创门槛，带动英语与欧洲小语种垂类账号批量产出解读。",
+      "summary": "12月8日预告发布次日，法语/英语区博主 Liloush31（1.5 万播放）、Niche Gamer（5.3K 播放）及 Vyncent Remethar 等密集输出解读内容。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": ["隐藏细节/解析", "角色/世界观"],
+        "hook": "围绕 8 分钟高密度实机预告做逐段信息梳理与多语种解读",
+        "audience": "法语/英语等非单一大语种垂类核心玩家",
+        "sentiment": "中性观望",
+        "risk": "常规信息复述同质化严重，没有独家视角易被头部频道分流",
+        "cta": "自然内容输出，引导订阅持续关注公测节点",
+        "mena_tip": "非英语市场对母语拆解刚需稳定；给中东腰部博主提前打包高清分镜、角色卡和卖点摘要素材包能明显提升成片率与专业度。"
+      },
       "sources": [
-        {
-          "name": "Liloush31",
-          "url": "https://www.youtube.com/watch?v=rMzx0OLkzqE"
-        },
-        {
-          "name": "Niche Gamer",
-          "url": "https://www.youtube.com/watch?v=h3cRkj7nh0U"
-        },
-        {
-          "name": "Vyncent 频道",
-          "url": "https://www.youtube.com/@vyncentremethar"
-        }
+        {"name": "Liloush31", "url": "https://www.youtube.com/watch?v=rMzx0OLkzqE"},
+        {"name": "Niche Gamer", "url": "https://www.youtube.com/watch?v=h3cRkj7nh0U"},
+        {"name": "Vyncent 频道", "url": "https://www.youtube.com/@vyncentremethar"}
       ]
-    },
-    {
-      "id": "ananta-action-2026-12-20-04",
-      "date": "2026-12-08",
-      "end_date": "",
-      "region": "global",
-      "type": "content",
-      "platforms": [
-        "YouTube",
-        "PlayStation"
-      ],
-      "title": "官方游戏内容介绍视频与PS5预购补给包上线",
-      "summary": "官方发布约8-18分钟游戏内容介绍视频，展示新启、凌云（重霄）两座城市、飞索摆荡、翼装滑翔、载具驾驶与功夫战斗；PS5预购补给包自12月8日起在PlayStation Store发售（香港商店84港元），本体免费。💡 策略拆解：用长实机内容回应「画饼」质疑，并以低价可选补给包在免费本体之外测试核心玩家付费意愿。",
-      "sources": [
-        {
-          "name": "bilibili话题",
-          "url": "https://www.bilibili.com/v/topic/detail?topic_id=1352501"
-        },
-        {
-          "name": "Endgame Tools",
-          "url": "https://endgametools.com/zh-CN/ananta/release"
-        }
-      ],
-      "region_label": "全球同步",
-      "type_label": "官方宣发"
-    },
-    {
-      "id": "ananta-action-2026-12-20-01",
-      "date": "2026-12-08",
-      "end_date": "2027-01-14",
-      "region": "domestic",
-      "type": "community",
-      "platforms": [
-        "bilibili"
-      ],
-      "title": "B站「无限大1月15日全球公测」话题与创作者激励计划",
-      "summary": "B站上线《无限大》公测话题页，同步开启「做你想做，玩个大的」创作者激励计划，投稿截止2027-01-14；话题下已聚集官方内容介绍视频（919.7万播放）及多支UP主解读视频，评论区围绕「不抽卡」付费模式展开讨论。💡 策略拆解：以激励计划撬动UGC二创与口碑发酵，在公测前一个月把B站做成核心讨论场，锁定二次元核心用户。",
-      "sources": [
-        {
-          "name": "bilibili话题",
-          "url": "https://www.bilibili.com/v/topic/detail?topic_id=1352501"
-        }
-      ],
-      "region_label": "国内",
-      "type_label": "社区活动"
     },
     {
       "id": "ananta-kol-braxophone-20261208",
@@ -1177,26 +297,28 @@
       "end_date": "",
       "region": "overseas",
       "region_label": "海外",
+      "language": "en",
       "type": "influencer",
       "type_label": "网红/KOL",
       "creator": "Braxophone (43.1万订阅)",
       "views": "32.8万",
       "is_sponsored": false,
-      "platforms": [
-        "YouTube",
-        "Twitch"
-      ],
+      "platforms": ["YouTube", "Twitch"],
       "title": "头部二游博主 Braxophone 发布亲测长评《I actually played Ananta》达 32.8 万播放",
-      "summary": "以原神、星穹铁道闻名的头部二游博主 Braxophone 发布 12 分钟试玩点评视频，播放达 32.7 万～32.8 万（7.7K 点赞）；其 2025 年 9 月首轮实机拆解视频亦有 7.6 万播放。💡 策略拆解：头部米系二游创作者的正面长评能高效撬动海外存量二游核心付费群体迁移注意力。",
+      "summary": "以原神、星穹铁道闻名的头部二游博主 Braxophone 发布 12 分钟试玩点评视频，播放达 32.7 万～32.8 万（7.7K 点赞）；其 2025 年 9 月首轮实机拆解视频亦有 7.6 万播放。",
+      "content_insight": {
+        "format": "试玩评测",
+        "hook_tags": ["试玩/槽点评测", "角色/世界观"],
+        "hook": "标题主打「I actually played Ananta」亲测背书，与云看预告形成强区隔",
+        "audience": "原神/星穹铁道等头部二游存量高价值付费玩家",
+        "sentiment": "正向期待",
+        "risk": "硬核二游博主对战斗深度和日常循环更挑剔，试玩版本缺陷易被放大",
+        "cta": "依托垂类口碑和真实上手体验做高信任度软种草",
+        "mena_tip": "若拿到提前体验资格或试玩包，优先给中东存量米系二游头部评测博主出「亲测背书」，对高 ARPU 玩家说服力远高于纯口播。"
+      },
       "sources": [
-        {
-          "name": "Braxophone 试玩长评",
-          "url": "https://www.youtube.com/watch?v=Zp4cHdblUvs"
-        },
-        {
-          "name": "2025 实机拆解",
-          "url": "https://www.youtube.com/watch?v=azAPlQ44ZUI"
-        }
+        {"name": "Braxophone 试玩长评", "url": "https://www.youtube.com/watch?v=Zp4cHdblUvs"},
+        {"name": "2025 实机拆解", "url": "https://www.youtube.com/watch?v=azAPlQ44ZUI"}
       ]
     },
     {
@@ -1205,353 +327,25 @@
       "end_date": "2027-01-14",
       "region": "domestic",
       "region_label": "国内",
+      "language": "zh",
       "type": "influencer",
       "type_label": "网红/KOL",
       "creator": "B站腰尾部 UP 主生态",
       "views": "征集中",
       "is_sponsored": true,
-      "platforms": [
-        "B站",
-        "社区投稿"
-      ],
+      "platforms": ["B站", "社区投稿"],
       "title": "启动 B站「无限大 UP 主激励计划」创作者征集",
-      "summary": "主题为“做你想做，玩个大的”，活动时间为 2026-12-08 至 2027-01-14（公测前夕），创作者需带话题 #无限大1月15日全球公测# 投稿。💡 策略拆解：把腰尾部 UP 主和二创内容周期精准卡在上线前 37 天，集中制造实机解析与玩梗传播矩阵。",
+      "summary": "主题为“做你想做，玩个大的”，活动时间为 2026-12-08 至 2027-01-14（公测前夕），创作者需带话题 #无限大1月15日全球公测# 投稿。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": ["公测/预约福利", "网红人设/玩梗"],
+        "hook": "围绕「做你想做，玩个大的」主题鼓励玩法整活、实机解读与公测倒计时投稿",
+        "audience": "国内年轻二次元与泛主机社区用户",
+        "sentiment": "正向期待",
+        "risk": "海选稿件质量方差大，缺乏精选二推易沉底",
+        "cta": "统一话题标签 #无限大1月15日全球公测# 收拢搜索流量",
+        "mena_tip": "中东可改用门槛更低的 TikTok/Shorts 标签挑战赛（配简明剪辑模板与小额激励），调动当地素人扩散玩梗内容。"
+      },
       "sources": [
-        {
-          "name": "B站游戏活动",
-          "url": "https://game.bilibili.com/platform/activity"
-        },
-        {
-          "name": "巴哈姆特整理",
-          "url": "https://forum.gamer.com.tw/C.php?bsn=78332&snA=127"
-        }
-      ]
-    },
-    {
-      "id": "ananta-shanghai-playtest-20261208",
-      "date": "2026-12-08",
-      "end_date": "2026-12-18",
-      "region": "domestic",
-      "region_label": "国内",
-      "type": "offline",
-      "type_label": "线下与展会",
-      "platforms": [
-        "上海",
-        "官网招募"
-      ],
-      "title": "上海线下试玩会招募开启（2027年1月8日—9日实机体验）",
-      "summary": "官网与海内外社媒同步开放限量线下试玩报名，报名窗口为 2026年12月8日至12月18日，正式试玩定于公测前一周（2027年1月8日—9日）在上海举办。💡 策略拆解：用上线前最后一次线下实机闭门体验蓄力种子玩家与第一批实机口碑，直接为 1月15日公测造势。",
-      "sources": [
-        {
-          "name": "无限大官网",
-          "url": "https://ananta.163.com/news/activity/20261208/41315_1322250.html"
-        },
-        {
-          "name": "繁体官网",
-          "url": "https://www.anantagame.com/zh-cht/news/activity/20261208/43808_1322255.html"
-        },
-        {
-          "name": "什么值得买",
-          "url": "https://post.m.smzdm.com/p/aggooled/"
-        }
-      ]
-    },
-    {
-      "id": "ananta-overview-trailer-20261208",
-      "date": "2026-12-08",
-      "end_date": "",
-      "region": "global",
-      "region_label": "全球同步",
-      "type": "content",
-      "type_label": "官方宣发",
-      "platforms": [
-        "YouTube",
-        "PS5",
-        "X (@Ananta_EN)"
-      ],
-      "title": "发布 8 分钟实机总览预告，同步开启 PS5 预购及多平台社媒联动",
-      "summary": "官方释出 8 分钟 Game Overview 实机总览预告（GameSpot 同步转发获 3.1 万播放），PlayStation Blog 官宣 PS5 预购包上线，并依托 Facebook（ananta.en）、X、Instagram 与 TikTok 矩阵扩散。💡 策略拆解：在公测倒计时节点用超长实机打消观望疑虑，叠加主机商店预购与全球社媒矩阵动作收拢转化。",
-      "sources": [
-        {
-          "name": "PlayStation Blog",
-          "url": "https://blog.zh-hant.playstation.com/2026/12/08/20261208-ananta/"
-        },
-        {
-          "name": "GameSpot 转发",
-          "url": "https://www.youtube.com/watch?v=0o2RxCYn2OQ"
-        },
-        {
-          "name": "Gematsu",
-          "url": "https://www.gematsu.com/games/ananta"
-        }
-      ]
-    },
-    {
-      "id": "ananta-facebook-matrix-20261204",
-      "date": "2026-12-04",
-      "end_date": "",
-      "region": "overseas",
-      "region_label": "海外",
-      "type": "community",
-      "type_label": "社区活动",
-      "platforms": [
-        "Facebook (ananta.en)",
-        "Instagram",
-        "TikTok"
-      ],
-      "title": "Google Play 商店页更新，强化 Facebook 等海外社媒矩阵预约闭环",
-      "summary": "12月4日 Google Play 商店页更新并完整导流至 Facebook 官方主页（facebook.com/ananta.en）、Instagram、TikTok 与 Reddit；官网预约协议明确将通过 Facebook 粉丝页与 Discord 开展活动通知、问卷与福利互动。💡 策略拆解：Facebook 重点承接东南亚与港台泛手游受众，与偏欧美核心的 Discord/Reddit 形成区域人群互补。",
-      "sources": [
-        {
-          "name": "Facebook 官方主页",
-          "url": "https://www.facebook.com/ananta.en/"
-        },
-        {
-          "name": "Google Play 商店页",
-          "url": "https://play.google.com/store/apps/details?id=com.netease.anantana"
-        },
-        {
-          "name": "官网预注册页",
-          "url": "https://www.anantagame.com/fab/"
-        }
-      ]
-    },
-    {
-      "id": "ananta-gja-vote-20260927",
-      "date": "2026-09-27",
-      "end_date": "2026-10-31",
-      "region": "overseas",
-      "region_label": "海外",
-      "type": "community",
-      "type_label": "社区活动",
-      "platforms": [
-        "X (@Ananta_EN)",
-        "Golden Joystick"
-      ],
-      "title": "入围 2026 金摇杆奖「最受期待游戏」，发动海外社区拉票",
-      "summary": "官方账号 @Ananta_EN 宣布游戏获得 Golden Joystick Awards 2026“Most Wanted Game”提名，并贴出投票入口引导玩家参与投票。💡 策略拆解：借势欧美老牌玩家票选奖项背书，同时用“共同荣誉感”动员海外社区二次传播，巩固长线期待值。",
-      "sources": [
-        {
-          "name": "Ananta Cafe",
-          "url": "https://ananta.cafe/news/"
-        }
-      ]
-    },
-    {
-      "id": "ananta-x-giveaway-20260915",
-      "date": "2026-09-15",
-      "end_date": "",
-      "region": "overseas",
-      "region_label": "海外",
-      "type": "community",
-      "type_label": "社区活动",
-      "platforms": [
-        "X (@Ananta_EN)",
-        "官网公告"
-      ],
-      "title": "官方定档预告转发抽奖开奖（发放数字 Amazon 礼品卡）",
-      "summary": "官网发布“Launch Date Trailer Repost Giveaway”中奖名单，奖品为数字 Amazon 礼品卡，由 @Ananta_EN 私信联系且须在 7 个自然日内回复领取（约 30 个工作日发放）。此前 2025-10-09 也曾围绕实机预告举办 Amazon 礼品卡与现金抽奖。💡 策略拆解：大节点预告搭配低门槛社媒转发抽奖，高效拉升推文扩散率并用官网公示防诈骗保护品牌公信力。",
-      "sources": [
-        {
-          "name": "官方开奖公告",
-          "url": "https://www.anantagame.com/news/official/20260915/41397_1313976.html"
-        },
-        {
-          "name": "历次抽奖汇总",
-          "url": "https://anantabuilder.com/codes/"
-        }
-      ]
-    },
-    {
-      "id": "ananta-kol-ign-stix-20260829",
-      "date": "2026-08-29",
-      "end_date": "",
-      "region": "overseas",
-      "region_label": "海外",
-      "type": "influencer",
-      "type_label": "网红/KOL",
-      "creator": "IGN / Stix",
-      "views": "24.7万+ (合计)",
-      "is_sponsored": false,
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "科隆展后 IGN 试玩与制作人专访引爆讨论，Stix 等垂类博主跟进",
-      "summary": "IGN 放出 Gamescom 2026 试玩评价（14.7 万播放）并专访网易 GM 与市场负责人 Riten Huang 阐释“为何不做抽卡、仅靠外观付费”（8.1 万播放）；垂类博主 Stix 也发布多支解析视频跟进热度。💡 策略拆解：借助海外顶级媒体专访正面定调“非抽卡+外观变现”商业模型，提前完成核心卖点科普。",
-      "sources": [
-        {
-          "name": "IGN 试玩视频",
-          "url": "https://www.youtube.com/watch?v=iepsWxx2MBo"
-        },
-        {
-          "name": "IGN 专访视频",
-          "url": "https://www.youtube.com/watch?v=JQ7wnIVo-UY"
-        },
-        {
-          "name": "Stix 解析",
-          "url": "https://www.youtube.com/watch?v=HTWeUM-yXhg"
-        }
-      ]
-    },
-    {
-      "id": "ananta-kol-jp-pr-20260826",
-      "date": "2026-08-26",
-      "end_date": "",
-      "region": "overseas",
-      "region_label": "海外",
-      "type": "influencer",
-      "type_label": "网红/KOL",
-      "creator": "ぶいきゃす（日本 #PR 合作）",
-      "views": "直播ミラー",
-      "is_sponsored": true,
-      "platforms": [
-        "YouTube",
-        "日本 VTuber"
-      ],
-      "title": "日本付费推广 #PR：ぶいきゃす 同步镜像直播 Gamescom ONL 定档发布",
-      "summary": "日本频道 ぶいきゃす 在 YouTube 发起带 #無限大ANANTA 与 #PR 标签的 Gamescom Opening Night Live 2026 同步观看镜像直播，实时承接日本区观众讨论。💡 策略拆解：海外大展会节点配合本土 VTuber 同步转播，能把深夜时差发布转化为日区实时社媒热度。",
-      "sources": [
-        {
-          "name": "YouTube #PR 直播",
-          "url": "https://www.youtube.com/watch?v=RtK9Skcb4tY"
-        }
-      ]
-    },
-    {
-      "id": "ananta-gamescom-launch-date-20260825",
-      "date": "2026-08-25",
-      "end_date": "",
-      "region": "global",
-      "region_label": "全球同步",
-      "type": "offline",
-      "type_label": "线下与展会",
-      "platforms": [
-        "Gamescom",
-        "Steam",
-        "全平台预约"
-      ],
-      "title": "科隆游戏展开幕夜官宣定档 2027-01-15，开放全平台预约与里程碑奖励",
-      "summary": "在 Gamescom 2026 开幕夜发布定档预告片，明确 2027年1月15日全球多端上线（PC 官网/Steam、PS5、iOS、Android），同步上线 Steam 商店页并公布全平台预约里程碑奖励。💡 策略拆解：重返 2023 年首曝舞台完成闭环定档，借助全球顶流展会窗口集中开启全渠道预约漏斗。",
-      "sources": [
-        {
-          "name": "Gematsu",
-          "url": "https://www.gematsu.com/2026/08/ananta-launches-january-15-2027"
-        },
-        {
-          "name": "AnantaDex",
-          "url": "https://anantadex.com/guides/ananta-gamescom-2026/"
-        },
-        {
-          "name": "网易官网",
-          "url": "https://ananta.163.com/news/official/20260819/41313_1311616.html"
-        }
-      ]
-    },
-    {
-      "id": "ananta-nvidia-dlss-20260825",
-      "date": "2026-08-25",
-      "end_date": "",
-      "region": "global",
-      "region_label": "全球同步",
-      "type": "collab",
-      "type_label": "跨界联动",
-      "platforms": [
-        "NVIDIA",
-        "PC"
-      ],
-      "title": "与 NVIDIA 展开技术合作联动，发布 DLSS 4.5 与光线追踪宣传片",
-      "summary": "NVIDIA 在科隆展技术公告中宣布《无限大》首发支持光线追踪与 DLSS 4.5（含超分辨率与动态多帧生成），并同步释出定制技术预告片。💡 策略拆解：绑定全球头部显卡厂商背书，强化“高规格都市开放世界”的硬核技术心智并精准触达欧美 PC 核心玩家。",
-      "sources": [
-        {
-          "name": "AnantaDex",
-          "url": "https://anantadex.com/guides/ananta-gamescom-2026/"
-        },
-        {
-          "name": "Ananta Cafe",
-          "url": "https://ananta.cafe/news/"
-        }
-      ]
-    },
-    {
-      "id": "ananta-shanghai-hangzhou-tourism-20260825",
-      "date": "2026-08-25",
-      "end_date": "",
-      "region": "domestic",
-      "region_label": "国内",
-      "type": "collab",
-      "type_label": "跨界联动",
-      "platforms": [
-        "微博/社区",
-        "沪杭文旅"
-      ],
-      "title": "「重霄」上海/杭州真实地标取景逻辑曝光，引发文旅圈层联动讨论",
-      "summary": "新预告展示第二大城市“重霄”的现实地标映射（如东方明珠塔、西湖三潭印月等地标元素），带动上海与杭州文旅话题发酵与玩家考据。💡 策略拆解：利用现实熟悉地标制造“本地认同感”与打卡话题，有效把传播声量从二游圈层外溢至大众泛娱乐与文旅圈。",
-      "sources": [
-        {
-          "name": "360娱乐",
-          "url": "https://yule.360.com/detail/5171733"
-        },
-        {
-          "name": "Ananta Guides",
-          "url": "https://anantagameguides.com/guides/ananta-trailers/"
-        }
-      ]
-    },
-    {
-      "id": "ananta-tgs-2025",
-      "date": "2025-09-25",
-      "end_date": "2025-09-28",
-      "region": "overseas",
-      "region_label": "海外",
-      "type": "offline",
-      "type_label": "线下与展会",
-      "platforms": [
-        "TGS 2025",
-        "YouTube"
-      ],
-      "title": "亮相东京电玩展 TGS 2025 开放试玩，巨型物料出圈并获未来部门奖",
-      "summary": "展会前接连发布 7 分钟与 10 分钟实机演示，现场开放试玩，展台巨大气球与定制双肩包物料引发大量打卡传播，并斩获日本游戏大奖未来部门奖。💡 策略拆解：抢占日本核心二次元线下高地，用高辨识度实体周边放大展会现场人流与社媒自发拍照扩散效应。",
-      "sources": [
-        {
-          "name": "36氪",
-          "url": "https://m.36kr.com/p/4004405684850818"
-        },
-        {
-          "name": "Gematsu",
-          "url": "https://www.gematsu.com/games/ananta"
-        },
-        {
-          "name": "Ananta Guides",
-          "url": "https://anantagameguides.com/guides/ananta-trailers/"
-        }
-      ]
-    },
-    {
-      "id": "ananta-rename-20241204",
-      "date": "2024-12-04",
-      "end_date": "",
-      "region": "global",
-      "region_label": "全球同步",
-      "type": "content",
-      "type_label": "官方宣发",
-      "platforms": [
-        "X",
-        "TikTok",
-        "YouTube",
-        "Discord"
-      ],
-      "title": "正式更名为《无限大（ANANTA）》并建立海外全矩阵社媒",
-      "summary": "原代号 Project Mugen 正式定名为 ANANTA（无限大），发布官方公布预告片，同步启用 X、TikTok、YouTube 与 Discord 全球社区阵地。💡 策略拆解：统一简洁且具记忆点的全球品牌名，前置搭建跨平台社媒矩阵为后续多轮内容投放打地基。",
-      "sources": [
-        {
-          "name": "Gematsu",
-          "url": "https://www.gematsu.com/games/ananta"
-        },
-        {
-          "name": "ANANTA 官网",
-          "url": "https://www.anantagame.com/news/official/20250924/41397_1261256.html"
-        }
-      ]
-    }
-  ]
-}
+        {"name": "B站游戏活动", "url": "https://game.bilibili.com/platform/activity"},
+        {"name": "巴哈姆特整理", "url": "https
