@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -54,6 +54,181 @@
   ],
   "items": [
     {
+      "id": "ananta-action-2026-12-22-12",
+      "date": "2026-12-19",
+      "end_date": "",
+      "region": "overseas",
+      "language": "ja",
+      "type": "influencer",
+      "creator": "そーめん (@somen1922)",
+      "views": "4,971 views",
+      "is_sponsored": true,
+      "platforms": [
+        "X"
+      ],
+      "title": "『無限大ANANTA』の来年1月15日リリースまで、いよいよ1か月を切りました！ 公開中の新PVだけでもかなりワクワクして、早くプレイしたくなります。事前登録がまだの方はお忘れなく。 #PR #…",
+      "summary": "日本创作者配合官方PV发布倒计时与预注册引导，标注#PR。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "公测/预约福利",
+          "角色/世界观"
+        ],
+        "hook": "以“发售倒计时1个月”和官方PV为钩子，引导预注册。",
+        "audience": "日本二次元与开放世界玩家",
+        "sentiment": "正向期待",
+        "risk": "纯转发官方内容缺乏个人观点，互动率可能偏低。",
+        "cta": "引导预注册与转发抽奖",
+        "mena_tip": "中东可复制“倒计时+预注册”模板，但需加入本地化福利（如地区专属外观）提升转化。"
+      },
+      "sources": [
+        {
+          "name": "X",
+          "url": "https://x.com/somen1922/status/2134121541386551680"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-22-13",
+      "date": "2026-12-18",
+      "end_date": "",
+      "region": "overseas",
+      "language": "ja",
+      "type": "influencer",
+      "creator": "リーエ香澄 Kasumi Leigher(Rie)",
+      "views": "2 likes",
+      "is_sponsored": true,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "バイクは空へ、車は線路へ！？ 「#無限大ANANTA」の公式PVを観たよ～～！ 予想外の事が一杯でツッコミどころおおすぎた(´▽｀) 女の子主人公いいよねぇ...一気に興味深々なのです👀 2027…",
+      "summary": "日本创作者以“摩托车上天、汽车上轨道”等夸张玩法为切入点，表达对女主角色的兴趣，标注#pr。",
+      "content_insight": {
+        "format": "预告 Reaction",
+        "hook_tags": [
+          "漂移/载具",
+          "角色/世界观",
+          "网红人设/玩梗"
+        ],
+        "hook": "以“摩托车飞天、汽车上轨道”的夸张画面制造吐槽点，突出女主角可爱。",
+        "audience": "日本二次元与休闲玩家",
+        "sentiment": "正向期待",
+        "risk": "夸张玩法若实际受限，可能被指“预告骗”。",
+        "cta": "话题标签与表情互动",
+        "mena_tip": "阿语版可保留“夸张载具”钩子，但需用本地化梗（如沙漠漂移）替代日式吐槽，避免文化隔阂。"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DhEmEEfgJvd"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-22-10",
+      "date": "2026-12-18",
+      "end_date": "",
+      "region": "domestic",
+      "language": "zh",
+      "type": "content",
+      "platforms": [
+        "搜狐"
+      ],
+      "title": "网易管理层谈《无限大》",
+      "summary": "网易副总裁庞大智在中国游戏产业年会表示，《无限大》虚构都市借鉴上海、杭州特点，探索现代都市题材与文化表达。💡 策略拆解：官方定调“现代都市文化”，中东投放可借“城市生活模拟”而非“武侠”切入，降低文化距离感。",
+      "sources": [
+        {
+          "name": "搜狐",
+          "url": "https://www.sohu.com/a/1116690601_267123"
+        },
+        {
+          "name": "什么值得买",
+          "url": "https://post.m.smzdm.com/p/a5r09q63"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-22-09",
+      "date": "2026-12-18",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Ananta (@ananta_unlimited)",
+      "views": "767 likes",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "8 work days 8 characters with like 30 days left till release. how many characters are they planning …",
+      "summary": "粉丝账号讨论官方在发售前密集公布角色的节奏。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "角色/世界观",
+          "隐藏细节/解析"
+        ],
+        "hook": "以“8个工作日8个角色”为钩子，引发对角色数量的猜测与期待。",
+        "audience": "角色收集与世界观爱好者",
+        "sentiment": "正向期待",
+        "risk": "若角色数量或获取方式与预期不符，可能引发“挤牙膏”吐槽。",
+        "cta": "评论区猜测角色数量",
+        "mena_tip": "阿语版可结合中东玩家对角色设计的偏好，发起“最期待角色”投票，提升互动。"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/p/DhFT_ioMNe-"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-22-07",
+      "date": "2026-12-18",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "GameCrit Review",
+      "views": "2 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Ananta Is Free, Has No Gacha, and Looks Insane 😱",
+      "summary": "基于预告与官方数据，拆解PC配置、世界、战斗、城市功能与商业化。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "无抽卡/付费",
+          "角色/世界观",
+          "手机端多端"
+        ],
+        "hook": "以“免费+无抽卡+看起来疯狂”为钩子，全面拆解游戏系统与商业化。",
+        "audience": "关注游戏商业化与系统深度的核心玩家",
+        "sentiment": "正向期待",
+        "risk": "部分功能未确认，若上线后不符易被指“过度吹捧”。",
+        "cta": "评论区选择平台",
+        "mena_tip": "阿语版可重点强调“无角色抽卡”对中东玩家的吸引力，但需注明“外观付费”以免误解为完全免费。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=19gUzNtlyG0"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-reddit-community-20261218",
       "date": "2026-12-18",
       "end_date": "2027-01-15",
@@ -72,6 +247,80 @@
           "url": "https://www.reddit.com/r/AnantaOfficial/"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-22-14",
+      "date": "2026-12-17",
+      "end_date": "",
+      "region": "overseas",
+      "language": "ja",
+      "type": "influencer",
+      "creator": "なゆた (@nayutaizm)",
+      "views": "219 likes",
+      "is_sponsored": true,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "女の子可愛すぎだろ！【無限大ANANTA】 #pr #ananta",
+      "summary": "日本创作者以“女孩太可爱”为钩子，配合#pr标签推广ANANTA。",
+      "content_insight": {
+        "format": "Shorts",
+        "hook_tags": [
+          "角色/世界观",
+          "网红人设/玩梗"
+        ],
+        "hook": "以“女孩太可爱”直击角色魅力，短平快吸引二次元受众。",
+        "audience": "日本二次元与角色颜值向玩家",
+        "sentiment": "正向期待",
+        "risk": "内容过短且缺乏游戏信息，可能被视作纯广告。",
+        "cta": "话题标签与点赞引导",
+        "mena_tip": "中东阿语版需注意角色着装与本地审美，避免直接照搬“可爱”话术，可改为“角色设计惊艳”更稳妥。"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DhCzpbbhl6I"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-22-06",
+      "date": "2026-12-17",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Rhap (12.6K subscribers)",
+      "views": "2,421 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA! OFFICIAL MINIMUM REQUIREMENTS REVEALED! CAN YOUR PC HANDLE IT?",
+      "summary": "公布ANANTA官方最低PC配置要求，并讨论设备兼容性。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "手机端多端",
+          "隐藏细节/解析"
+        ],
+        "hook": "以“你的PC能跑吗”为钩子，拆解最低配置要求。",
+        "audience": "PC硬件关注者与配置焦虑玩家",
+        "sentiment": "中性观望",
+        "risk": "配置要求可能引发低配玩家负面情绪，需准确传达官方信息。",
+        "cta": "评论区晒配置",
+        "mena_tip": "中东PC玩家配置差异大，阿语版可补充“手机端也可玩”降低门槛焦虑。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=n2XvN6jRLQY"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
     },
     {
       "id": "ananta-action-2026-12-21-14",
@@ -463,6 +712,44 @@
       "type_label": "官方宣发"
     },
     {
+      "id": "ananta-action-2026-12-22-03",
+      "date": "2026-12-13",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Game is Life (6.23K subscribers)",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA MOBILE 🔥 NEW OPEN WORLD GAME FOR ANDROID 🎉 PRE-REGISTRATION IS LIVE!",
+      "summary": "面向安卓用户的预告拆解与预注册引导，强调手机端开放世界。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "手机端多端",
+          "公测/预约福利",
+          "GTA 6 对比"
+        ],
+        "hook": "以“安卓新开放世界”和预注册开启为钩子，拆解移动端玩法与载具探索。",
+        "audience": "安卓手游玩家，尤其是开放世界爱好者",
+        "sentiment": "正向期待",
+        "risk": "移动端实际画质与性能未验证，过度承诺易导致上线后落差。",
+        "cta": "引导点击预注册链接",
+        "mena_tip": "中东安卓占比高，阿语版应强调预注册奖励与设备兼容性，避免夸大画质。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=7QmtuGin2LA"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2026-12-21-03",
       "date": "2026-12-12",
       "end_date": "",
@@ -575,6 +862,44 @@
           "url": "https://www.youtube.com/watch?v=pi38UUgXHIk"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-22-01",
+      "date": "2026-12-10",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Nae (624 subscribers)",
+      "views": "2,162 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA - The \"Anime GTA 6\"",
+      "summary": "深度对比ANANTA与GTA 6的地图、移动、警察、角色和价格，并回顾Project Mugen历史。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "GTA 6 对比",
+          "角色/世界观",
+          "无抽卡/付费"
+        ],
+        "hook": "以“动漫版GTA 6”为钩子，逐项对比地图、移动、警察、角色和价格，突出免费无抽卡。",
+        "audience": "关注开放世界RPG与GTA 6替代品的核心玩家",
+        "sentiment": "中性观望",
+        "risk": "过度对比GTA 6可能引发“蹭热度”质疑，且未确认细节易被放大。",
+        "cta": "评论区提问站队“能否替代GTA 6”",
+        "mena_tip": "阿语版可强化“免费+手机端”对比GTA 6主机独占，但避免直接贬低GTA 6引发粉丝反感。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=9USMUjSCe0k"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
     },
     {
       "id": "ananta-discord-215k-20261210",
