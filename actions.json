@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -54,6 +54,44 @@
   ],
   "items": [
     {
+      "id": "ananta-action-2026-12-24-09",
+      "date": "2026-12-21",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "NextGen Play 4K (1.48K subscribers)",
+      "views": "1 view",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA Just Broke the Gacha Rule! 8-Min Gameplay Breakdown & PS5 Release Date (4K 60FPS)",
+      "summary": "4K拆解8分钟实机，强调无角色抽卡与PS5预购。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "无抽卡/付费",
+          "手机端多端",
+          "角色/世界观"
+        ],
+        "hook": "用“打破抽卡规则”吸引反感抽卡用户",
+        "audience": "主机与高画质玩家",
+        "sentiment": "正向期待",
+        "risk": "4K60FPS表述可能被误认为全平台画质承诺",
+        "cta": "评论区提问",
+        "mena_tip": "阿语版需注明画质以实际平台为准，避免预期过高"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=qVdPaU42GpM"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2026-12-22-12",
       "date": "2026-12-19",
       "end_date": "",
@@ -85,6 +123,82 @@
         {
           "name": "X",
           "url": "https://x.com/somen1922/status/2134121541386551680"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-24-10",
+      "date": "2026-12-18",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Nyx (3.64K subscribers)",
+      "views": "2,770 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "NEW Ananta Trailer Reaction (discovered it a bit late lol)",
+      "summary": "反应官方概览预告，关注角色切换与城市生活细节。",
+      "content_insight": {
+        "format": "预告 Reaction",
+        "hook_tags": [
+          "角色/世界观",
+          "隐藏细节/解析",
+          "网红人设/玩梗"
+        ],
+        "hook": "用“发现晚了”的自嘲人设做真实反应",
+        "audience": "喜欢反应类内容的泛玩家",
+        "sentiment": "正向期待",
+        "risk": "反应类内容信息密度低，转化弱",
+        "cta": "Discord与订阅",
+        "mena_tip": "阿语反应类可加入本地主播夸张表情与俚语，提升完播"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=8p818ojhbOw"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-24-07",
+      "date": "2026-12-18",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "iammordant",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "EVERY Ananta Update For December 2026's First 2 Weeks!",
+      "summary": "汇总营销启动、PS5独占传闻、3000万预约、付费包与广告活动。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "公测/预约福利",
+          "无抽卡/付费",
+          "隐藏细节/解析"
+        ],
+        "hook": "用“两周所有更新”做信息聚合",
+        "audience": "关注营销动态与预约进度的核心玩家",
+        "sentiment": "中性观望",
+        "risk": "提及PS5独占传闻可能误导平台预期",
+        "cta": "Discord与订阅",
+        "mena_tip": "阿语版应明确多端同步，避免独占传闻扩散"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=qFClfo1jq9c"
         }
       ],
       "region_label": "海外",
@@ -247,6 +361,27 @@
           "url": "https://www.reddit.com/r/AnantaOfficial/"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-24-14",
+      "date": "2026-12-17",
+      "end_date": "",
+      "region": "domestic",
+      "language": "zh",
+      "type": "community",
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "電獺大叔們：角色不用抽，那錢從哪來",
+      "summary": "讨论《无限大》无角色抽卡、以外观付费为主的商业模式，并提及全球预约破3000万。💡 策略拆解：中东玩家对抽卡敏感，无抽卡+外观付费可作为阿语投放的核心信任钩子，但需用本地案例解释付费点。",
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/p/DhDWP99qh_U"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "社区活动"
     },
     {
       "id": "ananta-action-2026-12-22-14",
@@ -1121,6 +1256,82 @@
           "url": "https://www.youtube.com/@vyncentremethar"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-24-06",
+      "date": "2026-12-08",
+      "end_date": "",
+      "region": "overseas",
+      "language": "other",
+      "type": "influencer",
+      "creator": "Evrial Gaming",
+      "views": "7,652 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "New ANANTA gameplay - anime GTA 6 - releases January 15, 2027",
+      "summary": "俄语实机拆解，涵盖剧情、开放世界、载具、战斗与角色切换。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "GTA 6 对比",
+          "漂移/载具",
+          "角色/世界观"
+        ],
+        "hook": "用“动漫GTA”标签串联实机看点",
+        "audience": "俄语区开放世界与动漫玩家",
+        "sentiment": "正向期待",
+        "risk": "语言非阿语，直接搬运需本地化字幕",
+        "cta": "订阅与评论",
+        "mena_tip": "可借鉴其章节结构，阿语版需替换为本地主播口播"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=94ibOT9vJ_I"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-24-04",
+      "date": "2026-12-08",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "MVP Sound Collective",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA - Open World, Combat, Driving & Exploration | New Extended Gameplay",
+      "summary": "拆解8分钟实机中的开放世界、战斗、载具与探索。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "漂移/载具",
+          "蜘蛛侠/都市移动",
+          "无抽卡/付费"
+        ],
+        "hook": "用8分钟实机展示载具与战斗多样性",
+        "audience": "关注玩法细节的开放世界玩家",
+        "sentiment": "正向期待",
+        "risk": "未提移动端性能与中东网络环境",
+        "cta": "订阅与话题标签",
+        "mena_tip": "阿语版可加入“手机端能否流畅运行”的本地关切点"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=jMOnFopsU2k"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
     },
     {
       "id": "ananta-action-2026-12-21-02",
