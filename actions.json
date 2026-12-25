@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -54,6 +54,158 @@
   ],
   "items": [
     {
+      "id": "ananta-action-2026-12-25-14",
+      "date": "2026-12-25",
+      "end_date": "",
+      "region": "domestic",
+      "language": "zh",
+      "type": "content",
+      "platforms": [
+        "什么值得买"
+      ],
+      "title": "《无限大》美区一单99.99美元！当年\"呼吸都要钱\"的雷火又回来了？",
+      "summary": "曝光ANANTA美区充值档位最高99.99美元，含随机物品，引发对网易雷火付费模式的争议。💡 策略拆解：中东博主需提前准备“本体免费+外观随机”的透明话术，避免社区负面情绪扩散。",
+      "sources": [
+        {
+          "name": "什么值得买",
+          "url": "https://post.smzdm.com/p/ad7ono0k"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-25-13",
+      "date": "2026-12-25",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "platforms": [
+        "endgametools.com"
+      ],
+      "title": "ANANTA release date and time: January 14, 6 PM PT / 9 PM ET",
+      "summary": "汇总ANANTA全球解锁时间、预注册里程碑奖励及PS5预购包信息，预注册数超3163万。💡 策略拆解：中东投放需注意时区换算，并利用里程碑剩余奖励制造紧迫感。",
+      "sources": [
+        {
+          "name": "endgametools.com",
+          "url": "https://endgametools.com/en/ananta/release"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-25-11",
+      "date": "2026-12-22",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "StarCrew HQ (@starcrewhq)",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "100 Jillion Vouchers unlocked Dec 13. The outfit is not. Every ANANTA milestone in one minute.",
+      "summary": "一分钟梳理ANANTA预注册里程碑奖励，指出服装奖励未解锁。",
+      "content_insight": {
+        "format": "Shorts",
+        "hook_tags": [
+          "公测/预约福利"
+        ],
+        "hook": "以“里程碑奖励速览”和“服装未解锁”制造紧迫感。",
+        "audience": "关注预注册福利的预约玩家。",
+        "sentiment": "中性观望",
+        "risk": "强调未解锁可能引发焦虑，但也可刺激分享。",
+        "cta": "话题标签与预注册引导。",
+        "mena_tip": "阿语博主可制作阿语版里程碑进度图，突出剩余奖励与截止时间，驱动中东玩家参与预注册。"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DhOuU4kI9Wl"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-25-09",
+      "date": "2026-12-22",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Mr Lime (@mrlime816)",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "ANANTA Turned Roasting Chestnuts Into a Minigame 🌰",
+      "summary": "展示ANANTA街头小游戏如烤栗子、棋盘、乒乓球，强调生活化细节。",
+      "content_insight": {
+        "format": "Shorts",
+        "hook_tags": [
+          "隐藏细节/解析",
+          "角色/世界观"
+        ],
+        "hook": "以“烤栗子小游戏”这一生活化细节制造新鲜感。",
+        "audience": "喜欢都市生活模拟与细节彩蛋的休闲玩家。",
+        "sentiment": "正向期待",
+        "risk": "小游戏可能被误解为核心玩法，实际为支线活动。",
+        "cta": "提问选择与预注册链接。",
+        "mena_tip": "阿语博主可挖掘中东本地生活小游戏（如咖啡、香料市场）类比，增强文化亲近感。"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DhPrvQoF9nV"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-25-10",
+      "date": "2026-12-21",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "NarutoBoy🍃 (@realnaruto__)",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "ANANTA is more than just an open-world game! 🔥",
+      "summary": "汇总角色定制、车展、烹饪、划船、桌游、武术等多元玩法。",
+      "content_insight": {
+        "format": "Shorts",
+        "hook_tags": [
+          "角色/世界观",
+          "漂移/载具"
+        ],
+        "hook": "以“不止开放世界”为钩子，展示丰富生活玩法。",
+        "audience": "动漫与开放世界游戏爱好者。",
+        "sentiment": "正向期待",
+        "risk": "功能罗列可能让观众误以为所有玩法深度十足，实际可能较浅。",
+        "cta": "提问最期待功能与关注引导。",
+        "mena_tip": "阿语博主可重点突出车展与载具，中东玩家对汽车文化兴趣高，但需避免过度承诺深度。"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DhN99LzI9PP"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2026-12-24-09",
       "date": "2026-12-21",
       "end_date": "",
@@ -86,6 +238,43 @@
         {
           "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=qVdPaU42GpM"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-25-06",
+      "date": "2026-12-20",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "THEONE - Gacha God (8.19K subscribers)",
+      "views": "188 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "[ANANTA] FIRST LOOK! | THIS GAME LOOKS INSANE!!",
+      "summary": "首次观看ANANTA预告并拆解，介绍反混沌局与Nova City设定。",
+      "content_insight": {
+        "format": "预告 Reaction",
+        "hook_tags": [
+          "角色/世界观",
+          "蜘蛛侠/都市移动"
+        ],
+        "hook": "以“首次观看”反应和“看起来疯狂”吸引抽卡游戏受众。",
+        "audience": "抽卡游戏玩家与动漫RPG爱好者。",
+        "sentiment": "正向期待",
+        "risk": "反应类内容信息密度低，可能被观众视为水视频。",
+        "cta": "订阅与深度覆盖承诺。",
+        "mena_tip": "阿语博主做反应视频需加入本地化解读，如对比中东城市生活，避免纯翻译式反应。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=qESw9u2NfVA"
         }
       ],
       "region_label": "海外",
