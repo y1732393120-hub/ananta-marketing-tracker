@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -96,6 +96,81 @@
       "type_label": "官方宣发"
     },
     {
+      "id": "ananta-action-2026-12-26-10",
+      "date": "2026-12-23",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Offscreen Loot（26 订阅）",
+      "views": "3 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Is ANANTA More Than Anime GTA? Full Game Preview",
+      "summary": "创作者 Offscreen Loot 以“病毒式传播能否拯救机构”为叙事线，预览双城、支线、战斗与付费内容。",
+      "content_insight": {
+        "format": "试玩评测",
+        "hook_tags": [
+          "角色/世界观",
+          "无抽卡/付费",
+          "试玩/槽点评测"
+        ],
+        "hook": "以“网红拯救机构”的剧情钩子串联玩法与付费说明",
+        "audience": "关注叙事与付费透明度的观望玩家",
+        "sentiment": "中性观望",
+        "risk": "明确提及“什么要花钱”可能放大付费争议，需确保信息与官方一致",
+        "cta": "章节分段+结尾 verdict",
+        "mena_tip": "中东博主可借鉴“付费透明”角度建立信任，但需用阿语准确转述官方口径"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=lNev00alfwU"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-26-12",
+      "date": "2026-12-22",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Blue Screen Of Tech",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "NetEase said no character gacha in ANANTA ; but the App Store lists loot boxes and the $100 pack pay…",
+      "summary": "创作者 Blue Screen Of Tech 指出官方称无角色抽卡，但 App Store 列出随机物品且 100 美元档性价比低于 4.59 美元档。",
+      "content_insight": {
+        "format": "Shorts",
+        "hook_tags": [
+          "无抽卡/付费",
+          "隐藏细节/解析"
+        ],
+        "hook": "以“官方说无抽卡但商店有随机物品”的矛盾点制造争议钩子",
+        "audience": "对付费模式敏感的欧美玩家",
+        "sentiment": "争议讨论",
+        "risk": "直接质疑官方口径，若被中东博主二次放大易演变为信任危机",
+        "cta": "预注册链接+话题标签",
+        "mena_tip": "中东投放应避免直接引用此类争议内容，改用“外观付费说明”正向口径"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DhQAMd2iWAJ"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2026-12-25-11",
       "date": "2026-12-22",
       "end_date": "",
@@ -163,6 +238,44 @@
         {
           "name": "Instagram",
           "url": "https://www.instagram.com/reel/DhPrvQoF9nV"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-26-11",
+      "date": "2026-12-21",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "GaminSapiens（3.94K 订阅）",
+      "views": "678 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "What Eight Months of NTE Tell Us About ANANTA",
+      "summary": "创作者 GaminSapiens 借同类都市开放世界 NTE 上线八个月的表现，推演《无限大》的战斗、付费与玩家口碑风险。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "试玩/槽点评测",
+          "无抽卡/付费",
+          "GTA 6 对比"
+        ],
+        "hook": "以“同类游戏八个月成绩单”做横向推演，制造理性观望视角",
+        "audience": "关注品类成败经验的策略型玩家",
+        "sentiment": "中性观望",
+        "risk": "用 NTE 数据推演《无限大》可能被误读为唱衰，引发粉丝对立",
+        "cta": "章节分段+评论区讨论",
+        "mena_tip": "中东 Brief 可借“品类对比”提升可信度，但需避免直接贬低竞品引发社区冲突"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=sso60Xi9LLo"
         }
       ],
       "region_label": "海外",
@@ -1447,6 +1560,44 @@
       ]
     },
     {
+      "id": "ananta-action-2026-12-26-01",
+      "date": "2026-12-08",
+      "end_date": "",
+      "region": "mena",
+      "language": "ar",
+      "type": "influencer",
+      "creator": "NKS（33.9K 订阅）",
+      "views": "12,538 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Everything You Need to Know About Ananta 🔥 Arabic Language and Online 👍",
+      "summary": "阿语创作者 NKS 发布《无限大》上线前全面解析，涵盖双城设定、机构招募、阿拉伯语支持、联机 PvP 及与 GTA 6 和蜘蛛侠的片段对比。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "GTA 6 对比",
+          "蜘蛛侠/都市移动",
+          "角色/世界观"
+        ],
+        "hook": "以阿拉伯语支持与联机 PvP 为核心卖点，辅以 GTA 6 和蜘蛛侠对比吸引阿语玩家",
+        "audience": "关注开放世界与联机玩法的阿语核心玩家",
+        "sentiment": "正向期待",
+        "risk": "标题强调阿拉伯语支持但未明确是否完整本地化，可能引发上线后语言体验落差",
+        "cta": "章节分段引导完播，结尾以“额外信息”留钩子",
+        "mena_tip": "优先复用其“阿语支持+联机”双钩子，但 Brief 中需明确本地化程度避免过度承诺"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=6uegmlpNYPQ"
+        }
+      ],
+      "region_label": "中东/阿语",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2026-12-24-06",
       "date": "2026-12-08",
       "end_date": "",
@@ -1702,6 +1853,27 @@
           "url": "https://www.gematsu.com/games/ananta"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-26-02",
+      "date": "2026-12-07",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA | Extended gameplay trailer December 2026",
+      "summary": "官方发布《无限大》12 月加长实机预告，展示都市开放世界、多角色与双城探索，确认 2027 年 1 月 15 日登陆 PS5、PC 与移动端。💡 策略拆解：官方素材是中东网红二创的基准锚点，投放前应统一截取“都市移动+多端”高光片段供阿语博主本地化配音。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=kwSAzKxVbNU"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
     },
     {
       "id": "ananta-facebook-matrix-20261204",
