@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -53,6 +53,48 @@
     }
   ],
   "items": [
+    {
+      "id": "ananta-action-2026-12-27-08",
+      "date": "2026-12-25",
+      "end_date": "",
+      "region": "overseas",
+      "language": "ja",
+      "type": "content",
+      "platforms": [
+        "X"
+      ],
+      "title": "無限大Ananta公式 on X: \"「どうも、凌雲市第21代局長、魏瓔瓏です！」――瓔瓏 █ 誕生日：1月22日 █ 年齢：18才 █ 出身地：重霄 *こちらはキャラクター紹介です。実際に体験できる内容は、ゲーム内の実装状況に準じます。…\"",
+      "summary": "《無限大ANANTA》日服官方 X 发布角色魏瓔瓏介绍，含生日、年龄与出身地重霄，并注明实际体验以游戏内实装为准。💡 策略拆解：日服角色介绍节奏稳定，中东阿语区可借角色人设做本地化二创，但需注意角色名与出身地的阿语转写统一。",
+      "sources": [
+        {
+          "name": "X",
+          "url": "https://x.com/Ananta_JP/status/2136296122385871350"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-27-07",
+      "date": "2026-12-25",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "AnantaOfficial on Instagram: \"ANANTA | Always wanted to do that No car? Get the ride you want. Stuck in traffic? Just take it to t…\"",
+      "summary": "《ANANTA》官方全球 Instagram 发布载具与空中移动玩法短片，强调自由获取载具与堵车时飞越城市。💡 策略拆解：官方素材已把都市移动与载具作为核心传播点，中东投放可直接二次剪辑为阿语字幕短视频。",
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DhXxu8UnYHr"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
+    },
     {
       "id": "ananta-action-2026-12-25-14",
       "date": "2026-12-25",
@@ -132,6 +174,27 @@
       ],
       "region_label": "海外",
       "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-27-12",
+      "date": "2026-12-22",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "community",
+      "platforms": [
+        "Facebook"
+      ],
+      "title": "Fannyy Lautt on Facebook: \"Ananta buatan NetEase ya? jangan berharap berumur panjang ya dek ya😂 ytta NetEase, kalau mau main ya…\"",
+      "summary": "印尼 Facebook 群组 ANANTA INDONESIA (ANTI EOS) 中出现对网易运营寿命的质疑帖，获 32 反应与 56 评论。💡 策略拆解：东南亚社区已出现对网易长线运营的负面情绪，中东投放需提前准备长线运营承诺与本地客服口径。",
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/groups/309418984124111/posts/1845686160497378"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "社区活动"
     },
     {
       "id": "ananta-action-2026-12-26-12",
@@ -429,6 +492,27 @@
       ],
       "region_label": "海外",
       "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-27-14",
+      "date": "2026-12-18",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "platforms": [
+        "Game8"
+      ],
+      "title": "Ananta Pre-Registrations Are Just 3M Away From Unlocking a Free Outfit｜Game8",
+      "summary": "Game8 报道《ANANTA》全球预注册逼近 3500 万，距解锁免费外观仅差 300 万，另有 700 万社媒关注目标奖励车漆选择器。💡 策略拆解：预注册里程碑是中东投放的现成转化钩子，可结合阿语区专属福利做本地化冲刺。",
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/articles/latest/ananta-pre-registrations-are-just-3m-away-from-unlocking-a-free-outfit"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
     },
     {
       "id": "ananta-action-2026-12-24-10",
@@ -896,6 +980,27 @@
           "url": "https://ananta.cafe/news/"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-27-11",
+      "date": "2026-12-15",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "platforms": [
+        "TikTok"
+      ],
+      "title": "TikTok - Make Your Day",
+      "summary": "TikTok 页面聚合《ANANTA》预告拆解与官方合作内容，含 IGN Entertainment 与 @ananta_en 呈现的玩法解析及 1 月 15 日发售信息。💡 策略拆解：TikTok 已形成官方与媒体共创的预告拆解内容池，中东投放可复用其结构做阿语本地化短视频。",
+      "sources": [
+        {
+          "name": "TikTok",
+          "url": "https://www.tiktok.com/@1thinkananta/video/7721363081217019158"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
     },
     {
       "id": "ananta-action-2026-12-21-12",
@@ -1558,6 +1663,27 @@
           "url": "https://www.youtube.com/@vyncentremethar"
         }
       ]
+    },
+    {
+      "id": "ananta-action-2026-12-27-02",
+      "date": "2026-12-08",
+      "end_date": "",
+      "region": "mena",
+      "language": "ar",
+      "type": "content",
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "Loco Moment on Instagram: \". تحدد موعد إصدار Ananta، لعبة RPG بعالم مفتوح في مدينة حديثة، يوم 15 يناير 2027 على PS5، والطلب الم…\"",
+      "summary": "阿语游戏资讯账号 Loco Moment 发布《ANANTA》发售日与预购信息，介绍新 gameplay 中的角色 Zhaozhao、武术战斗与城市活动，并引用 PlayStation Blog。💡 策略拆解：阿语区中小资讯号已自发搬运官方信息，可作为低成本铺量渠道，但需补充本地化卖点避免纯翻译。",
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/p/DgsZ2W2qXHO"
+        }
+      ],
+      "region_label": "中东/阿语",
+      "type_label": "官方宣发"
     },
     {
       "id": "ananta-action-2026-12-26-01",
