@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -53,6 +53,92 @@
     }
   ],
   "items": [
+    {
+      "id": "ananta-action-2026-12-28-14",
+      "date": "2026-12-25",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Facebook"
+      ],
+      "title": "IsengdudeGame on Facebook: \"Always wanted to do that - OFFICIAL ANANTA NEW TRAILER\"",
+      "summary": "社区帖汇总《无限大》上线信息：2027 年 1 月 15 日全球上线（02:00 UTC），PC/PS5/iOS/Android，免费且无角色抽卡，Unity 引擎并宣布支持 DLSS 4.5。💡 策略拆解：该帖可作为中东阿语博主 Brief 的“事实清单”底稿，尤其适合强调多端、免费与无抽卡三大转化钩子。",
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/isengdude.gamenia/posts/always-wanted-to-do-that-official-ananta-new-trailer-watch-the-latest-gameplay-t/3068336026837291"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-28-12",
+      "date": "2026-12-25",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "community",
+      "creator": "",
+      "views": "1776 reactions, 103 comments",
+      "is_sponsored": false,
+      "platforms": [
+        "Facebook"
+      ],
+      "title": "Ananta on Facebook: \"ANANTA | Always wanted to do that\"",
+      "summary": "《无限大》官方 Facebook 发布“Always Wanted To Do That”短片，展示抢车、堵车飞离等自由玩法，评论区出现对成熟内容、Watch Dogs 联想与蜘蛛侠主题的讨论。💡 策略拆解：官方社媒评论区是中东受众预期风向标，可监测“成人内容/GTA 式幽默”诉求，避免阿语投放过度承诺成熟度。",
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/ananta.en/posts/ananta-always-wanted-to-do-that-no-car-get-the-ride-you-want-stuck-in-traffic-ju/122169676892653573"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "社区活动"
+    },
+    {
+      "id": "ananta-action-2026-12-28-08",
+      "date": "2026-12-25",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Infinite ANANTA (26.8K, verified)",
+      "views": "10,178 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Infinite ANANTA | I’ve wanted to try this for so long - Part 2",
+      "summary": "官方认证频道发布“Always Wanted To Do That”系列短片第二弹，展示抢车、堵车时飞离等都市自由玩法。",
+      "content_insight": {
+        "format": "Shorts",
+        "hook_tags": [
+          "蜘蛛侠/都市移动",
+          "漂移/载具",
+          "网红人设/玩梗"
+        ],
+        "hook": "用“没车就抢、堵车就飞”的夸张都市自由片段制造短视频传播点。",
+        "audience": "泛娱乐短视频受众、开放世界轻度玩家。",
+        "sentiment": "正向期待",
+        "risk": "官方账号内容偏品牌向，缺少第三方真实体验背书，转化链路较弱。",
+        "cta": "通过话题标签 #ANANTA #ANANTA2027Jan15th 与系列化内容引导关注。",
+        "mena_tip": "可作为阿语博主二创的素材模板，Brief 可要求本地化配音复刻“堵车就飞”梗并挂预约短链。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=OySBdfSDheU"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
     {
       "id": "ananta-action-2026-12-27-08",
       "date": "2026-12-25",
@@ -136,6 +222,86 @@
       ],
       "region_label": "全球同步",
       "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-28-10",
+      "date": "2026-12-24",
+      "end_date": "",
+      "region": "domestic",
+      "language": "zh",
+      "type": "offline",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "《無限大》確認參展2027台北國際電玩展！",
+      "summary": "《无限大》确认参展 2027 台北国际电玩展，展位 M419，时间 1 月 21 日至 24 日，游戏于展前 1 月 15 日上线。💡 策略拆解：上线后紧接台北电玩展可形成“上线热度+线下体验”二次传播窗口，中东网红可借展会现场素材做“上线后实机”跟进内容。",
+      "sources": [
+        {
+          "name": "台北國際電玩展 Instagram",
+          "url": "https://www.instagram.com/p/DhUnbymiYEn"
+        },
+        {
+          "name": "Endgame Tools",
+          "url": "https://endgametools.com/zh-CN/ananta/news/ananta-taipei-game-show"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "线下与展会"
+    },
+    {
+      "id": "ananta-action-2026-12-28-11",
+      "date": "2026-12-23",
+      "end_date": "",
+      "region": "domestic",
+      "language": "zh",
+      "type": "content",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "什么值得买"
+      ],
+      "title": "《无限大》定档1月15日：角色全免费只卖外观，网易这张牌怎么打",
+      "summary": "《无限大》定档 2027 年 1 月 15 日全球上线，PS5/PC/手机三端互通，确认无角色卡池、角色随剧情免费解锁、仅卖外观，PS5 有 68 元预购补给包，预约奖励按 1500 万至 3500 万一档档排开。💡 策略拆解：无角色抽卡是中东阿语区最易传播的差异化卖点，但“免费的最贵”争议需在 Brief 中预置商业化解释话术。",
+      "sources": [
+        {
+          "name": "什么值得买",
+          "url": "https://post.smzdm.com/p/a2662gk7"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-28-09",
+      "date": "2026-12-23",
+      "end_date": "",
+      "region": "domestic",
+      "language": "zh",
+      "type": "offline",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "TapTap"
+      ],
+      "title": "《无限大》在 TapTap 独家开启线下试玩招募，1月10日上海见",
+      "summary": "《无限大》在 TapTap 独家开启上线前唯一一次移动端线下试玩招募，1 月 10 日上海落地，入选玩家可体验 2 小时、开放首发版本 80% 非商业化非核心剧情内容。💡 策略拆解：国内线下试玩是移动端手感与画质口碑的关键验证节点，中东投放可提前锁定试玩反馈作为阿语博主 Brief 的“实机可信度”素材。",
+      "sources": [
+        {
+          "name": "游戏茶馆",
+          "url": "https://youxichaguan.com/archives/227887"
+        },
+        {
+          "name": "17173",
+          "url": "https://news.17173.com/c/tg/content/12252026/133827550.shtml"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "线下与展会"
     },
     {
       "id": "ananta-action-2026-12-26-10",
@@ -1177,7 +1343,12 @@
         "cta": "结尾反问“你觉得它能成 GTA 强力对手吗？”，拉升评论区站队争论",
         "mena_tip": "手机端可玩极契合中东大众手游盘；给阿语博主写 Brief 可保留多端开放世界与飙车钩子，但必须前置强调 ANANTA 独立 IP 身份防预期翻车。"
       },
-      "sources": []
+      "sources": [
+        {
+          "name": "LDShop",
+          "url": "https://www.ldshop.gg/ru/blog/ananta/ananta-pre-registration.html"
+        }
+      ]
     },
     {
       "id": "ananta-kol-bluesquadron-ad-20261215",
