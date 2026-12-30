@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-30",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -53,6 +53,156 @@
     }
   ],
   "items": [
+    {
+      "id": "ananta-action-2026-12-30-11",
+      "date": "2026-12-28",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Pocket Tactics 相关视频（频道未标注）",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA Has No Character Gacha… So Why the Loot Boxes?",
+      "summary": "英文视频讨论 ANANTA 无角色抽卡但存在 loot box 的争议，引用 Pocket Tactics 关于粉丝数可解锁任务与角色的说法。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "无抽卡/付费",
+          "试玩/槽点评测"
+        ],
+        "hook": "以“无角色抽卡却仍有 loot box”的矛盾点制造质疑与讨论",
+        "audience": "英文区对商业化敏感的抽卡游戏受众与付费伦理关注者",
+        "sentiment": "争议讨论",
+        "risk": "商业化质疑若在中东发酵，可能削弱“免费无抽卡”核心卖点的可信度",
+        "cta": "评论区讨论加话题标签",
+        "mena_tip": "中东 Brief 应提前准备“无角色抽卡但含外观/道具付费”的清晰口径，避免达人误读为完全无内购"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=arFo-RLk4bA"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-30-10",
+      "date": "2026-12-28",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "NDL Gamer",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA Wants You to Become an Influencer to Save the World?! (New Trailer Breakdown)",
+      "summary": "英文频道 NDL Gamer 深度拆解 ANANTA 新预告，覆盖反混沌总部、社交媒体网红机制、功夫战斗、无角色抽卡与剧情选择。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "角色/世界观",
+          "无抽卡/付费",
+          "隐藏细节/解析"
+        ],
+        "hook": "以“当网红拯救世界”的反差设定切入，拆解社交媒体粉丝机制与剧情选择",
+        "audience": "英文区硬核解析受众，关注玩法机制与剧情深度的玩家",
+        "sentiment": "正向期待",
+        "risk": "深度拆解信息密度高，若部分机制为推测易被指过度解读",
+        "cta": "章节时间戳加预约短链引导",
+        "mena_tip": "“网红机制”与中东创作者生态天然契合，可邀请阿语达人用自身涨粉经历做类比二创"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=9l6meB5BwrY"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-30-08",
+      "date": "2026-12-28",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Jokinmo (3.7K)",
+      "views": "648",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Ananta Got Caught Using Ai",
+      "summary": "英文频道 Jokinmo 讨论 ANANTA 被指使用 AI 的争议，并对比其他游戏对 AI 的双重标准。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "隐藏细节/解析",
+          "试玩/槽点评测"
+        ],
+        "hook": "以“被抓包使用 AI”的争议钩子切入，制造负面讨论与站队",
+        "audience": "英文区关注游戏开发伦理与 AI 争议的硬核玩家",
+        "sentiment": "争议讨论",
+        "risk": "负面争议内容若被中东达人二次放大，可能影响品牌信任与预约转化",
+        "cta": "话题标签加 Discord 社群引导",
+        "mena_tip": "中东投放应避开此类争议内容做正向背书，但需监测阿语区是否出现同题负面搬运"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=SLThlZvXt9Y"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-30-07",
+      "date": "2026-12-27",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "RGG (332K)",
+      "views": "8",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA Gameplay New Open World GTA Anime-Like Game",
+      "summary": "大频道 RGG 发布 ANANTA 实机展示，强调高自由度都市开放世界、多角色切换、街区探索与夜生活。",
+      "content_insight": {
+        "format": "试玩评测",
+        "hook_tags": [
+          "角色/世界观",
+          "蜘蛛侠/都市移动",
+          "漂移/载具"
+        ],
+        "hook": "以“GTA 动漫版”实机画面直接展示都市自由度与角色切换",
+        "audience": "英文区泛主机玩家，偏好实机画面与高自由度都市题材",
+        "sentiment": "正向期待",
+        "risk": "播放量极低但订阅基数大，可能为搬运或低互动内容，需核实原创性",
+        "cta": "话题标签加订阅引导",
+        "mena_tip": "大订阅低播放账号需警惕数据异常，中东选人应优先看近期互动率而非粉丝量"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=UR2o9VGlu7Q"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
     {
       "id": "ananta-action-2026-12-28-14",
       "date": "2026-12-25",
@@ -224,6 +374,43 @@
       "type_label": "官方宣发"
     },
     {
+      "id": "ananta-action-2026-12-30-04",
+      "date": "2026-12-24",
+      "end_date": "",
+      "region": "overseas",
+      "language": "other",
+      "type": "influencer",
+      "creator": "VINAY GAMING (845)",
+      "views": "7",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA : GTA 6 LIKE OPEN WORLD GAME COMING TO MOBILE!",
+      "summary": "印地语频道 VINAY GAMING 以“手游版 GTA 6”为钩子介绍 ANANTA 的开放世界、动漫角色、载具与移动端上线信息。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "GTA 6 对比",
+          "手机端多端"
+        ],
+        "hook": "用“GTA 6 手游版”强对标吸引移动端玩家点击",
+        "audience": "印度及南亚手游玩家，关注免费开放世界与移动端画质",
+        "sentiment": "正向期待",
+        "risk": "“GTA 6 手游版”表述易被理解为官方授权或同质化承诺，存在误导",
+        "cta": "话题标签加订阅引导",
+        "mena_tip": "南亚手游受众与中东有重叠，可参考其“移动端 GTA”钩子，但阿语 Brief 需避免暗示与 GTA 官方关联"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=HGeSLPw9iXY"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2026-12-28-10",
       "date": "2026-12-24",
       "end_date": "",
@@ -250,6 +437,43 @@
       ],
       "region_label": "国内",
       "type_label": "线下与展会"
+    },
+    {
+      "id": "ananta-action-2026-12-30-12",
+      "date": "2026-12-23",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Admiral Trina (VTuber)",
+      "views": "61 likes",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "WAIT... HAVE YOU SEEN THIS?! 👀 Admiral Trina reporting in with a first look at ANANTA! 🫡⚓️ The chara…",
+      "summary": "VTuber Admiral Trina 在 Instagram 发布 ANANTA 首看短视频，以“报告长官”人设展示角色、城市与动漫氛围，并询问是否加入愿望单。",
+      "content_insight": {
+        "format": "Shorts",
+        "hook_tags": [
+          "角色/世界观",
+          "网红人设/玩梗"
+        ],
+        "hook": "以 VTuber 人设“报告长官”包装首看反应，用角色与城市氛围种草",
+        "audience": "英文区 VTuber 与动漫游戏受众，偏好人设化短内容",
+        "sentiment": "正向期待",
+        "risk": "互动量低（61 赞），人设受众与中东核心玩家重叠有限",
+        "cta": "提问是否加入愿望单，引导评论互动",
+        "mena_tip": "VTuber 人设在阿语区接受度上升，可考虑本地虚拟主播做“首看反应”短内容"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DhSckqbB8RA"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
     },
     {
       "id": "ananta-action-2026-12-28-11",
@@ -583,6 +807,44 @@
         }
       ],
       "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-30-01",
+      "date": "2026-12-20",
+      "end_date": "",
+      "region": "mena",
+      "language": "ar",
+      "type": "influencer",
+      "creator": "Gamers For Ever (1.15K)",
+      "views": "842",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "اللعبة دي هتنسف صناعة الألعاب… وأنتم مش مستعدين للي جاي! 😱 | ANANTA\". #ananta #gta6",
+      "summary": "阿语频道 Gamers For Ever 发布 ANANTA 前瞻视频，以“颠覆游戏行业”为钩子，拆解开放世界城市、战斗移动系统、剧情与传闻，并抛出能否对抗 GTA 与 Genshin Impact 的讨论。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "GTA 6 对比",
+          "角色/世界观",
+          "隐藏细节/解析"
+        ],
+        "hook": "用“颠覆行业”的强情绪标题拉高期待，再以 GTA 与 Genshin 双对标制造站队话题",
+        "audience": "阿语区泛主机/手游玩家，尤其关注开放世界与动漫风格新作的年轻男性用户",
+        "sentiment": "正向期待",
+        "risk": "标题过度承诺“颠覆行业”，若实机内容与预期不符易引发评论区反噬",
+        "cta": "评论区提问站队：能否挑战 GTA 与 Genshin",
+        "mena_tip": "阿语 Brief 可保留 GTA 对标钩子，但需明确标注“传闻/未证实”，避免被当地玩家视为标题党"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=bBNlnn9rTSM"
+        }
+      ],
+      "region_label": "中东/阿语",
       "type_label": "网红/KOL"
     },
     {
