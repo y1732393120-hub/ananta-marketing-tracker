@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -53,6 +53,105 @@
     }
   ],
   "items": [
+    {
+      "id": "ananta-action-2026-12-31-06",
+      "date": "2026-12-30",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "GENERAL VANSH (102K 订阅)",
+      "views": "140",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Ananta is in BIG TROUBLE....",
+      "summary": "英文创作者以“大麻烦”标题反应 ANANTA 相关负面讨论，但正文表示希望游戏成功并担忧实现度。",
+      "content_insight": {
+        "format": "预告 Reaction",
+        "hook_tags": [
+          "试玩/槽点评测",
+          "网红人设/玩梗"
+        ],
+        "hook": "用“大麻烦”负面悬念标题吸引点击，实际内容为理性担忧而非全盘否定。",
+        "audience": "关注游戏前景与争议的欧美泛玩家。",
+        "sentiment": "争议讨论",
+        "risk": "标题与内容情绪不一致，可能被截取为“ANANTA 要凉”的负面素材。",
+        "cta": "引导观众评论是否看好游戏。",
+        "mena_tip": "中东选人时应避开此类标题党争议向博主，或要求 Brief 明确正向框架，防止负面标题被二次传播。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=TVRjCZOKhU8"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-31-13",
+      "date": "2026-12-29",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "Game Burst on Instagram: \"ANANTA is less than three weeks away from its worldwide launch...\"",
+      "summary": "Game Burst 发布 ANANTA 上线倒计时，强调免费开放世界、角色切换、街头赛车、武术战斗与双城市，1月15日登陆 PC、PS5、iOS、Android。💡 策略拆解：倒计时内容适合中东博主做上线前最后一周的预约冲刺，突出免费与多端。",
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/p/DhjGaZPBNS3"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-31-05",
+      "date": "2026-12-29",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "HunterOnHive (57.6K 订阅)",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "EVERYTHING YOU CAN DO IN ANANTA! 🔥 THIS OPEN WORLD GAME IS INSANE!",
+      "summary": "英文创作者列举 ANANTA 的警察活动、配送职业、黑客能力、角色定制、餐厅商店、迷你游戏、街头赛车、多角色关系与社交媒体玩法。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "角色/世界观",
+          "漂移/载具",
+          "无抽卡/付费"
+        ],
+        "hook": "用“一切能做的事”清单式标题，把都市生活模拟与职业玩法作为差异化卖点。",
+        "audience": "喜欢都市沙盒与生活模拟玩法的欧美泛玩家。",
+        "sentiment": "正向期待",
+        "risk": "清单式罗列可能让观众误以为所有玩法在首发即完整可用，实际深度未知。",
+        "cta": "结尾提问最期待尝试哪项玩法，引导评论。",
+        "mena_tip": "中东阿语博主可改编为“在阿语城市能做什么”的本地化清单，但需注明首发内容以官方为准。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=DZc_OZrlEZ0"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
     {
       "id": "ananta-action-2026-12-30-11",
       "date": "2026-12-28",
@@ -166,6 +265,67 @@
       "type_label": "网红/KOL"
     },
     {
+      "id": "ananta-action-2026-12-31-12",
+      "date": "2026-12-27",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Gamsgo"
+      ],
+      "title": "ANANTA Codes 2027: Redeem Code Status and Launch Rewards",
+      "summary": "ANANTA 上线前无兑换码，预注册奖励按全球里程碑解锁，官方未发放代码，提醒玩家警惕售卖预注册奖励码的骗局。💡 策略拆解：中东博主做预约引导时应强调“无需代码、警惕诈骗”，避免粉丝被虚假兑换码收割。",
+      "sources": [
+        {
+          "name": "Gamsgo",
+          "url": "https://www.gamsgo.com/blog/ananta-codes"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-31-07",
+      "date": "2026-12-27",
+      "end_date": "",
+      "region": "domestic",
+      "language": "zh",
+      "type": "influencer",
+      "creator": "阿尘杂货铺 (534 订阅)",
+      "views": "6",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "【无限大】研究了半天，我还是没想明白网易怎么赢",
+      "summary": "国内创作者结合实机与采访，讨论取消角色抽卡后的探索动力与商业化设计，对网易如何盈利提出疑问。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "无抽卡/付费",
+          "试玩/槽点评测"
+        ],
+        "hook": "以“想不明白网易怎么赢”的质疑式标题，切入无角色抽卡后的商业化可持续性。",
+        "audience": "国内关注二游商业化与开放世界设计的核心玩家。",
+        "sentiment": "中性观望",
+        "risk": "对商业化模式的质疑可能被放大为“游戏难盈利”的负面预期。",
+        "cta": "引导观众讨论无抽卡模式能否成立。",
+        "mena_tip": "中东市场对免费制敏感，可借鉴其商业化讨论但需转化为“无抽卡对玩家友好”的正向表达。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=sXoGTtCiBMQ"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2026-12-30-07",
       "date": "2026-12-27",
       "end_date": "",
@@ -202,6 +362,64 @@
       ],
       "region_label": "海外",
       "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-31-14",
+      "date": "2026-12-26",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "community",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Facebook"
+      ],
+      "title": "Ananta Updates on Facebook: \"5 things to know before ANANTA 💙 1. Out January 15, free to play 2. 4 characters so far 3. 2 cities …\"",
+      "summary": "Ananta Updates 发布上线前五件事，评论区围绕首发仅4名角色与官方宣传角色数量不符展开争议，并出现对配置要求的吐槽。💡 策略拆解：首发角色数量是中东社区敏感点，博主 Brief 应避免过度承诺角色阵容，提前准备“后续更新”口径。",
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/AnantaUpdates/posts/5-things-to-know-before-ananta-1-out-january-15-free-to-play-2-4-characters-so-f/122354622224198088"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "社区活动"
+    },
+    {
+      "id": "ananta-action-2026-12-31-08",
+      "date": "2026-12-25",
+      "end_date": "",
+      "region": "domestic",
+      "language": "zh",
+      "type": "offline",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "TapTap",
+        "17173",
+        "游戏茶馆"
+      ],
+      "title": "《无限大》在 TapTap 独家开启线下试玩招募，1月10日上海见",
+      "summary": "TapTap 独家主办《无限大》移动端线下试玩，2027年1月10日上海举行，招募至1月5日，入选玩家可体验2小时首发版本80%非商业化内容。💡 策略拆解：上线前唯一移动端线下试玩是稀缺内容素材，中东博主无法到场但可借“首发内容曝光”做二次解读。",
+      "sources": [
+        {
+          "name": "游戏宝手游网",
+          "url": "https://m.youxibao.com/gonglue/42256.html"
+        },
+        {
+          "name": "17173",
+          "url": "https://news.17173.com/c/tg/content/12252026/133827550.shtml"
+        },
+        {
+          "name": "游戏茶馆",
+          "url": "https://youxichaguan.com/archives/227887"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "线下与展会"
     },
     {
       "id": "ananta-action-2026-12-28-14",
@@ -371,6 +589,30 @@
         }
       ],
       "region_label": "全球同步",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2026-12-31-09",
+      "date": "2026-12-24",
+      "end_date": "",
+      "region": "domestic",
+      "language": "zh",
+      "type": "content",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Endgame Tools"
+      ],
+      "title": "《无限大》有测试吗？上线前没有线上测试，只有两场上海线下试玩",
+      "summary": "《无限大》上线前无线上测试，仅1月8-9日网易与1月10日TapTap两场上海线下试玩，海外玩家基本需等上线当天。💡 策略拆解：中东博主无法参与线下测试，Brief 应引导其做预约引导与上线直播，而非“试玩评测”。",
+      "sources": [
+        {
+          "name": "Endgame Tools",
+          "url": "https://endgametools.com/zh-CN/ananta/news/ananta-beta-playtest"
+        }
+      ],
+      "region_label": "国内",
       "type_label": "官方宣发"
     },
     {
@@ -564,6 +806,30 @@
       ],
       "region_label": "海外",
       "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2026-12-31-11",
+      "date": "2026-12-22",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "creator": "",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Mappedia"
+      ],
+      "title": "Ananta Pre-Register: Rewards, Milestones & Platforms",
+      "summary": "ANANTA 预注册里程碑奖励公布：1500万至3500万档位含游戏币、染色、名片、代金券与角色服装，社交关注700万另有车漆奖励。💡 策略拆解：预注册里程碑是中东博主做“预约福利”内容的现成素材，可结合阿语区预约进度做本地化催约。",
+      "sources": [
+        {
+          "name": "Mappedia",
+          "url": "https://mappedia.app/ananta-pre-register"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
     },
     {
       "id": "ananta-action-2026-12-27-12",
