@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -54,6 +54,27 @@
   ],
   "items": [
     {
+      "id": "ananta-action-2027-01-01-01",
+      "date": "2027-01-01",
+      "end_date": "",
+      "region": "mena",
+      "language": "ar",
+      "type": "content",
+      "platforms": [
+        "Blog"
+      ],
+      "title": "موعد إطلاق Ananta والمنصات وهل يستحق الـ Reroll؟ كل ما تحتاج معرفته قبل 15 يناير",
+      "summary": "阿语站点 eloboost24 发布 Ananta 发售时间与平台指南，确认 2027 年 1 月 15 日全球上线，PC/PS5/iOS/Android 同步，PS5 商店标注 02:00 UTC 解锁，并讨论无角色抽卡机制下 Reroll 是否值得。💡 策略拆解：阿语市场缺乏本地化深度内容，此类实用指南可作为投放前教育素材，但需注意其 Reroll 话题可能误导玩家以为存在抽卡。",
+      "sources": [
+        {
+          "name": "eloboost24",
+          "url": "https://eloboost24.eu/ar/blog/ananta-release-time-platforms-reroll-before-jan-15"
+        }
+      ],
+      "region_label": "中东/阿语",
+      "type_label": "官方宣发"
+    },
+    {
       "id": "ananta-action-2026-12-31-06",
       "date": "2026-12-30",
       "end_date": "",
@@ -85,6 +106,43 @@
         {
           "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=TVRjCZOKhU8"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2027-01-01-06",
+      "date": "2026-12-29",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "THEONE - Gacha God (8.21K subscribers)",
+      "views": "270 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "[ANANTA] GACHA EXPLAINED! | EVERYTHING TO KNOW!!",
+      "summary": "THEONE 拆解 Ananta 的抽卡系统，解释其无角色抽卡机制与付费点。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "无抽卡/付费",
+          "角色/世界观"
+        ],
+        "hook": "以“抽卡解释”为钩子，澄清无角色抽卡但可能存在其他付费点。",
+        "audience": "对抽卡机制敏感的二次元玩家，尤其是从 Genshin 等游戏迁移的用户。",
+        "sentiment": "中性观望",
+        "risk": "标题含“GACHA”可能让观众误以为仍有角色抽卡，需在封面和简介中明确“无角色抽卡”。",
+        "cta": "引导观众加入 Discord 讨论抽卡系统。",
+        "mena_tip": "阿语博主可制作“无抽卡是否等于免费？”的对比视频，突出外观付费与本地支付习惯的适配性。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=htxfObwuYk0"
         }
       ],
       "region_label": "海外",
@@ -147,6 +205,65 @@
         {
           "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=DZc_OZrlEZ0"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2027-01-01-11",
+      "date": "2026-12-28",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "community",
+      "platforms": [
+        "Website"
+      ],
+      "title": "ANANTA Announces Game Overview Trailer Repost Giveaway Winners",
+      "summary": "Ananta 官方公布 Game Overview Trailer 转发抽奖 50 名获奖者，奖品为数字亚马逊礼品卡，并提醒防范冒充者。💡 策略拆解：官方抽奖活动可激励中东社区参与，但需注意本地化支付与礼品卡区域限制，避免获奖者无法兑换。",
+      "sources": [
+        {
+          "name": "TheNerdsList",
+          "url": "https://www.thenerdslist.com/2026/12/ananta-announces-game-overview-trailer.html"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "社区活动"
+    },
+    {
+      "id": "ananta-action-2027-01-01-03",
+      "date": "2026-12-28",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "LaserBolt (280K subscribers)",
+      "views": "450 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Ananta - Everything You Need To Know | Free Open World, No Character Gacha & Release Time",
+      "summary": "LaserBolt 梳理 Ananta 发售前所有关键信息：免费开放世界、无角色抽卡、解锁时间等。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "无抽卡/付费",
+          "手机端多端",
+          "公测/预约福利"
+        ],
+        "hook": "以“你需要知道的一切”为钩子，集中强调免费、无抽卡和发售时间。",
+        "audience": "关注游戏发售信息、对抽卡机制敏感的泛玩家群体。",
+        "sentiment": "正向期待",
+        "risk": "信息密度高但缺乏实机演示，可能被观众视为纯口播资讯，互动率偏低。",
+        "cta": "引导订阅频道并关注后续更新。",
+        "mena_tip": "阿语市场可复制此“发售前必知”格式，但需加入本地化支付方式与预注册奖励说明，提升转化。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=_B877rBb5iE"
         }
       ],
       "region_label": "海外",
@@ -265,6 +382,81 @@
       "type_label": "网红/KOL"
     },
     {
+      "id": "ananta-action-2027-01-01-14",
+      "date": "2026-12-27",
+      "end_date": "",
+      "region": "overseas",
+      "language": "ko",
+      "type": "influencer",
+      "creator": "픽넬 (pixelnation_official)",
+      "views": "0 likes",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "!! 사전등록 3,200만?! !! 가챠 없는 도시 오픈월드 무한대(ANANTA), 2027년 1월 15일 글로벌 출시! PC·PS5·모바일 무료, 지금 사전예약 중이에요.",
+      "summary": "韩国账号 픽넬 发布 Ananta 预注册突破 3200 万、无抽卡、2027 年 1 月 15 日全球上线的消息，引导至个人网站。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "无抽卡/付费",
+          "公测/预约福利",
+          "手机端多端"
+        ],
+        "hook": "以“预注册 3200 万”和“无抽卡”为卖点，强调免费多平台。",
+        "audience": "韩国泛游戏玩家，对预注册数据敏感的群体。",
+        "sentiment": "正向期待",
+        "risk": "互动数据为 0，账号影响力存疑，且引导至外部网站可能降低信任度。",
+        "cta": "引导点击个人简介链接查看日程。",
+        "mena_tip": "中东投放应避免使用此类低互动账号，可参考其“预注册数据+无抽卡”话术，但需本地化为阿语并加入沙特/阿联酋预约链接。"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/Dhcr92yOJjF"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2027-01-01-07",
+      "date": "2026-12-27",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "VGamingUK (14 subscribers)",
+      "views": "1 view",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ANANTA — Official Trailer 🔥",
+      "summary": "VGamingUK 转发 Ananta 官方预告片，附简短介绍。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "角色/世界观",
+          "手机端多端"
+        ],
+        "hook": "以官方预告片为核心，强调免费开放世界与多平台。",
+        "audience": "泛游戏观众，对预告片视觉感兴趣的人群。",
+        "sentiment": "正向期待",
+        "risk": "频道订阅数极低，传播力有限，且内容为纯转发缺乏原创观点。",
+        "cta": "引导点赞订阅。",
+        "mena_tip": "此类低粉账号不适合中东投放，建议选择本地阿语游戏博主进行二次创作。"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=eVSwe0_IzBY"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2026-12-31-12",
       "date": "2026-12-27",
       "end_date": "",
@@ -362,6 +554,27 @@
       ],
       "region_label": "海外",
       "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2027-01-01-08",
+      "date": "2026-12-26",
+      "end_date": "",
+      "region": "domestic",
+      "language": "zh",
+      "type": "content",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "免费＋无抽卡！无限大 ANANTA 定档2027年1月15日：双城、队长首公开、Steam页已上线｜都市开放世界RPG发售前追踪",
+      "summary": "国内频道“游戏双声道”汇总 Ananta 官方确认信息：2027 年 1 月 15 日全球同步上线，免费无角色抽卡，双城 Nova City 与凌云，PS5 预购补给包 $9.99，Steam 页上线，事前登录 3273 万。💡 策略拆解：该视频信息密度高且标注未确认项，可作为中东博主制作阿语版“发售前必知”的参考脚本，但需注意其未实玩属性，避免直接引用为评测。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=FbN58bjwOCI"
+        }
+      ],
+      "region_label": "国内",
+      "type_label": "官方宣发"
     },
     {
       "id": "ananta-action-2026-12-31-14",
