@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "launch_date": "2027-01-15",
   "community_channels": [
     {
@@ -54,6 +54,44 @@
   ],
   "items": [
     {
+      "id": "ananta-action-2027-01-02-08",
+      "date": "2027-01-01",
+      "end_date": "",
+      "region": "overseas",
+      "language": "ja",
+      "type": "influencer",
+      "creator": "店長すぐ (17.3K subscribers)",
+      "views": "4,238 views",
+      "is_sponsored": false,
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "【完全保存版】リリース前に知っておきたい100の情報！これ1本で徹底予習！【無限大ANANTA】",
+      "summary": "店長すぐ 整理 Ananta 上线前 100 条信息，涵盖无角色抽卡、角色、世界观、战斗、都市探索与多平台。",
+      "content_insight": {
+        "format": "深度拆解",
+        "hook_tags": [
+          "无抽卡/付费",
+          "角色/世界观",
+          "手机端多端"
+        ],
+        "hook": "以“100 条信息完全保存版”为钩子，做上线前全面预习",
+        "audience": "希望在上线前全面了解游戏的日本玩家",
+        "sentiment": "正向期待",
+        "risk": "信息量过大可能导致观众疲劳，需分段清晰",
+        "cta": "引导观众收藏视频并分享给朋友",
+        "mena_tip": "中东阿语博主可借鉴“100 条信息”格式，但需精简至 30 条以内，适配短视频节奏"
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=afTDqDNah_E"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
       "id": "ananta-action-2027-01-01-01",
       "date": "2027-01-01",
       "end_date": "",
@@ -73,6 +111,129 @@
       ],
       "region_label": "中东/阿语",
       "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2027-01-02-13",
+      "date": "2026-12-31",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "AnantaOfficial on Instagram: \"ANANTA Game Overview Trailer You're about to embark on an epic adventure in Story Mode, with a varie…\"",
+      "summary": "Ananta 官方发布游戏概览预告，展示故事模式与两座城市，确认 2027 年 1 月 15 日全球上线。💡 策略拆解：官方概览预告是中东网红做 Reaction 与解析的优质素材，可围绕“两座城市”与“故事模式”做阿语内容。",
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/Dgq4xVxlidT?hl=en"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2027-01-02-06",
+      "date": "2026-12-31",
+      "end_date": "",
+      "region": "global",
+      "language": "en",
+      "type": "content",
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "Ananta on Instagram: \"Finally we get to see the Captain!\"",
+      "summary": "Ananta 官方 Instagram 发布女队长昭昭形象，展示角色外观与设定。💡 策略拆解：官方角色揭晓帖是中东网红二次创作的优质素材，可围绕女队长做阿语配音反应或角色解析短视频。",
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/p/DhmPSVGsheK"
+        }
+      ],
+      "region_label": "全球同步",
+      "type_label": "官方宣发"
+    },
+    {
+      "id": "ananta-action-2027-01-02-11",
+      "date": "2026-12-30",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Game Burst",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Facebook"
+      ],
+      "title": "Game Burst on Facebook: \"ANANTA is less than three weeks away from its worldwide launch. The free-to-play open-world RPG comb…\"",
+      "summary": "Game Burst 强调 Ananta 融合 GTA 式自由与动漫角色，可能是 2027 年值得关注的开放世界游戏。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "GTA 6 对比",
+          "角色/世界观",
+          "手机端多端"
+        ],
+        "hook": "以“GTA 式自由+动漫角色”定位，突出免费开放世界",
+        "audience": "对开放世界与动漫风格感兴趣的玩家",
+        "sentiment": "正向期待",
+        "risk": "“GTA 式”对比可能引发与 GTA 6 的直接比较，需管理预期",
+        "cta": "引导观众分享和评论",
+        "mena_tip": "中东博主可强调“免费+多端”降低尝试门槛，适合手游用户"
+      },
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/GameBurstHQ/posts/ananta-is-less-than-three-weeks-away-from-its-worldwide-launch-the-free-to-play/1643125184164679"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2027-01-02-10",
+      "date": "2026-12-30",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Game Burst",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram",
+        "Facebook"
+      ],
+      "title": "Game Burst on Instagram: \"Just 16 days until ANANTA officially launches! 🔥 The countdown is now 89% complete, and after years …\"",
+      "summary": "Game Burst 发布上线倒计时，强调开放世界、载具、战斗与角色切换，并指出最大考验是开放世界是否如预告般生动。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "GTA 6 对比",
+          "手机端多端",
+          "公测/预约福利"
+        ],
+        "hook": "以倒计时和“最大考验”制造期待与悬念",
+        "audience": "关注开放世界游戏上线动态的泛玩家",
+        "sentiment": "中性观望",
+        "risk": "强调“考验”可能引发对游戏品质的质疑",
+        "cta": "引导观众评论是否期待上线",
+        "mena_tip": "中东博主可做阿语倒计时短视频，搭配预约链接，利用倒计时紧迫感提升转化"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/p/Dhk79apIlTJ"
+        },
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/GameBurstHQ/posts/just-16-days-until-ananta-officially-launches-the-countdown-is-now-89-complete-a/1643925957417935"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
     },
     {
       "id": "ananta-action-2026-12-31-06",
@@ -376,6 +537,44 @@
         {
           "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=SLThlZvXt9Y"
+        }
+      ],
+      "region_label": "海外",
+      "type_label": "网红/KOL"
+    },
+    {
+      "id": "ananta-action-2027-01-02-07",
+      "date": "2026-12-27",
+      "end_date": "",
+      "region": "overseas",
+      "language": "en",
+      "type": "influencer",
+      "creator": "Blue Screen Of Tech",
+      "views": "",
+      "is_sponsored": false,
+      "platforms": [
+        "Instagram"
+      ],
+      "title": "Blue Screen Of Tech on Instagram: \"Check out my YT channel: ▶️ ANANTA just dropped 5 big updat…\"",
+      "summary": "Blue Screen Of Tech 汇总 Ananta 五大更新：8 名新角色、混沌解释、跨平台联机、上线时间与 PS5 限时独占。",
+      "content_insight": {
+        "format": "资讯推介",
+        "hook_tags": [
+          "角色/世界观",
+          "手机端多端",
+          "公测/预约福利"
+        ],
+        "hook": "以“5 大更新”为钩子，快速罗列新角色、混沌设定与跨平台信息",
+        "audience": "关注游戏更新动态与角色设定的核心玩家",
+        "sentiment": "正向期待",
+        "risk": "信息密度高，可能让观众忽略关键细节，需确保准确性",
+        "cta": "引导观众点击 YouTube 频道观看完整解析",
+        "mena_tip": "中东博主可拆解为阿语短版“5 件事”，重点突出跨平台联机与手机端，适配当地多设备玩家"
+      },
+      "sources": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/reel/DhdTsopnDoS"
         }
       ],
       "region_label": "海外",
